@@ -10,7 +10,7 @@
     <message>
         <source>Version: %1 (%2-Bit)</source>
         <extracomment>%1 = version number, %2 = 32 or 64</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>版本：%1（%2 位）</translation>
     </message>
     <message>
         <source>Close</source>
@@ -18,69 +18,69 @@
     </message>
     <message>
         <source>MIT License - runs the models on this PC, downloaded on demand with its LICENSE.txt and ThirdPartyNotices.txt</source>
-        <translation type="unfinished"></translation>
+        <translation>MIT 许可证 — 在本机运行模型，按需下载并附带其 LICENSE.txt 和 ThirdPartyNotices.txt</translation>
     </message>
     <message>
         <source>Models</source>
         <comment>About dialog: heading</comment>
-        <translation type="unfinished"></translation>
+        <translation>模型</translation>
     </message>
     <message>
         <source>The models for MidiCreator, Song Plan and Transcribe are downloaded on demand and are licensed by their authors. The Native models window (Models...) shows each model&apos;s license; its Hugging Face page button opens the model&apos;s page.</source>
-        <translation type="unfinished"></translation>
+        <translation>MidiCreator、歌曲规划和转录所用的模型按需下载，并由其作者授权。本机模型窗口（模型…）会显示每个模型的许可证；其 Hugging Face 页面按钮会打开该模型页面。</translation>
     </message>
     <message>
         <source>AI-powered fork by %1</source>
-        <translation type="unfinished"></translation>
+        <translation>由 %1 开发的 AI 增强分支</translation>
     </message>
     <message>
         <source>the models converted for the editor and its ONNX Runtime</source>
-        <translation type="unfinished"></translation>
+        <translation>为编辑器转换的模型及其 ONNX Runtime</translation>
     </message>
     <message>
         <source>Based on MidiEditor by %1</source>
-        <translation type="unfinished"></translation>
+        <translation>基于 %1 的 MidiEditor</translation>
     </message>
     <message>
         <source>Original MidiEditor by</source>
         <comment>About dialog heading: the author&apos;s name follows</comment>
-        <translation type="unfinished"></translation>
+        <translation>原版 MidiEditor 作者：</translation>
     </message>
     <message>
         <source>Website: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>网站：%1</translation>
     </message>
     <message>
         <source>Fork Heritage</source>
         <comment>About dialog heading: the projects this one comes from</comment>
-        <translation type="unfinished"></translation>
+        <translation>分支渊源</translation>
     </message>
     <message>
         <source>Contributors</source>
         <comment>About dialog: heading</comment>
-        <translation type="unfinished"></translation>
+        <translation>贡献者</translation>
     </message>
     <message>
         <source>Credits</source>
         <comment>About dialog: heading</comment>
-        <translation type="unfinished"></translation>
+        <translation>致谢</translation>
     </message>
     <message>
         <source>3D icons by %1</source>
-        <translation type="unfinished"></translation>
+        <translation>3D 图标：%1</translation>
     </message>
     <message>
         <source>Flat icons designed by %1</source>
-        <translation type="unfinished"></translation>
+        <translation>扁平图标设计：%1</translation>
     </message>
     <message>
         <source>Metronome sound by %1</source>
-        <translation type="unfinished"></translation>
+        <translation>节拍器音效：%1</translation>
     </message>
     <message>
         <source>Third party Libraries</source>
         <comment>About dialog: heading</comment>
-        <translation type="unfinished"></translation>
+        <translation>第三方库</translation>
     </message>
 </context>
 <context>
@@ -146,271 +146,271 @@
     </message>
     <message numerus="yes">
         <source>%1 (after %n retry attempt(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1（重试 %n 次后）</numerusform>
         </translation>
     </message>
     <message>
         <source>Agent is already running.</source>
-        <translation type="unfinished"></translation>
+        <translation>代理已在运行。</translation>
     </message>
     <message>
         <source>Agent cancelled by user.</source>
-        <translation type="unfinished"></translation>
+        <translation>代理已被用户取消。</translation>
     </message>
     <message>
         <source>%1 [in %2]</source>
         <extracomment>a step of the Agent Steps pane, %2 = the title of the tab the step works in</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 [于 %2]</translation>
     </message>
     <message>
         <source>%1 (dry run)</source>
         <extracomment>a step label of a tool call that only reports what it would change</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1（试运行）</translation>
     </message>
     <message>
         <source>New track</source>
-        <translation type="unfinished"></translation>
+        <translation>新建轨道</translation>
     </message>
     <message>
         <source>New track — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>新建轨道 — %1</translation>
     </message>
     <message>
         <source>Write — bars %1-%2 (pick a variant in the window)</source>
-        <translation type="unfinished"></translation>
+        <translation>写入 — 第 %1-%2 小节（在窗口中挑选一个变体）</translation>
     </message>
     <message>
         <source>Write: %1 — bars %2-%3 (pick a variant in the window)</source>
-        <translation type="unfinished"></translation>
+        <translation>写入：%1 — 第 %2-%3 小节（在窗口中挑选一个变体）</translation>
     </message>
     <message>
         <source>Write — from bar %1 (pick a variant in the window)</source>
-        <translation type="unfinished"></translation>
+        <translation>写入 — 从第 %1 小节开始（在窗口中挑选一个变体）</translation>
     </message>
     <message>
         <source>Write: %1 — from bar %2 (pick a variant in the window)</source>
-        <translation type="unfinished"></translation>
+        <translation>写入：%1 — 从第 %2 小节开始（在窗口中挑选一个变体）</translation>
     </message>
     <message>
         <source>Write (pick a variant in the window)</source>
-        <translation type="unfinished"></translation>
+        <translation>写入（在窗口中挑选一个变体）</translation>
     </message>
     <message>
         <source>Write: %1 (pick a variant in the window)</source>
-        <translation type="unfinished"></translation>
+        <translation>写入：%1（在窗口中挑选一个变体）</translation>
     </message>
     <message>
         <source>Create track</source>
-        <translation type="unfinished"></translation>
+        <translation>创建轨道</translation>
     </message>
     <message>
         <source>Create track — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>创建轨道 — %1</translation>
     </message>
     <message numerus="yes">
         <source>Insert events — Track %1 (%n event(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>插入事件 — 轨道 %1（%n 个事件）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Replace events — Track %1 (%n event(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>替换事件 — 轨道 %1（%n 个事件）</numerusform>
         </translation>
     </message>
     <message>
         <source>Delete events — Track %1</source>
-        <translation type="unfinished"></translation>
+        <translation>删除事件 — 轨道 %1</translation>
     </message>
     <message numerus="yes">
         <source>Delete selected events — %n by index</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>删除选中事件 — 按索引 %n 个</numerusform>
         </translation>
     </message>
     <message>
         <source>Rename track — Track %1 → %2</source>
-        <translation type="unfinished"></translation>
+        <translation>重命名轨道 — 轨道 %1 → %2</translation>
     </message>
     <message>
         <source>Set channel — Track %1 → Ch %2</source>
-        <translation type="unfinished"></translation>
+        <translation>设置通道 — 轨道 %1 → 通道 %2</translation>
     </message>
     <message>
         <source>Remove track — Track %1</source>
-        <translation type="unfinished"></translation>
+        <translation>移除轨道 — 轨道 %1</translation>
     </message>
     <message>
         <source>Read selection</source>
-        <translation type="unfinished"></translation>
+        <translation>读取选区</translation>
     </message>
     <message>
         <source>Set tempo — %1 µs/quarter</source>
-        <translation type="unfinished"></translation>
+        <translation>设置速度 — %1 微秒/四分音符</translation>
     </message>
     <message>
         <source>Set tempo — %1 BPM</source>
-        <translation type="unfinished"></translation>
+        <translation>设置速度 — %1 BPM</translation>
     </message>
     <message>
         <source>Set tempo</source>
-        <translation type="unfinished"></translation>
+        <translation>设置速度</translation>
     </message>
     <message>
         <source>Read timing map</source>
-        <translation type="unfinished"></translation>
+        <translation>读取速度映射</translation>
     </message>
     <message>
         <source>Set time signature — %1/%2</source>
-        <translation type="unfinished"></translation>
+        <translation>设置拍号 — %1/%2</translation>
     </message>
     <message>
         <source>Set time signature</source>
-        <translation type="unfinished"></translation>
+        <translation>设置拍号</translation>
     </message>
     <message>
         <source>Move events — Track %1 → Track %2</source>
-        <translation type="unfinished"></translation>
+        <translation>移动事件 — 轨道 %1 → 轨道 %2</translation>
     </message>
     <message>
         <source>Search manual</source>
-        <translation type="unfinished"></translation>
+        <translation>搜索手册</translation>
     </message>
     <message>
         <source>Search manual — &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>搜索手册 — “%1”</translation>
     </message>
     <message>
         <source>Read manual — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>阅读手册 — %1</translation>
     </message>
     <message>
         <source>Read MidiCreator guide — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>阅读 MidiCreator 指南 — %1</translation>
     </message>
     <message>
         <source>Transpose %1 st + fold to C3-C6</source>
         <extracomment>%1 = semitones with sign (+3, -2); st = semitones</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>移调 %1 个半音 + 折叠到 C3-C6</translation>
     </message>
     <message>
         <source>Transpose %1 st</source>
         <extracomment>%1 = semitones with sign (+3, -2); st = semitones</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>移调 %1 个半音</translation>
     </message>
     <message>
         <source>Split chords — Track %1 → voice tracks</source>
-        <translation type="unfinished"></translation>
+        <translation>拆分和弦 — 轨道 %1 → 声部轨道</translation>
     </message>
     <message>
         <source>Copy notes — Track %1 → Track %2</source>
-        <translation type="unfinished"></translation>
+        <translation>复制音符 — 轨道 %1 → 轨道 %2</translation>
     </message>
     <message>
         <source>Convert tempo — %1 → %2 BPM</source>
-        <translation type="unfinished"></translation>
+        <translation>转换速度 — %1 → %2 BPM</translation>
     </message>
     <message>
         <source>Convert tempo — to %1 BPM</source>
-        <translation type="unfinished"></translation>
+        <translation>转换速度 — 转换为 %1 BPM</translation>
     </message>
     <message>
         <source>Convert tempo</source>
-        <translation type="unfinished"></translation>
+        <translation>转换速度</translation>
     </message>
     <message>
         <source>Thin tempo map</source>
-        <translation type="unfinished"></translation>
+        <translation>精简速度映射</translation>
     </message>
     <message>
         <source>Query events — Track %1</source>
-        <translation type="unfinished"></translation>
+        <translation>查询事件 — 轨道 %1</translation>
     </message>
     <message>
         <source>Get track info</source>
-        <translation type="unfinished"></translation>
+        <translation>获取轨道信息</translation>
     </message>
     <message>
         <source>Get editor state</source>
-        <translation type="unfinished"></translation>
+        <translation>获取编辑器状态</translation>
     </message>
     <message>
         <source>List open documents</source>
-        <translation type="unfinished"></translation>
+        <translation>列出已打开的文档</translation>
     </message>
     <message>
         <source>Read document overview — #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>读取文档概览 — #%1</translation>
     </message>
     <message numerus="yes">
         <source>Import %n track(s) — from document #%1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>导入 %n 条轨道 — 来自文档 #%1</numerusform>
         </translation>
     </message>
     <message>
         <source>Import tracks — from document #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>导入轨道 — 来自文档 #%1</translation>
     </message>
     <message>
         <source>Save document</source>
-        <translation type="unfinished"></translation>
+        <translation>保存文档</translation>
     </message>
     <message>
         <source>Save as new file</source>
-        <translation type="unfinished"></translation>
+        <translation>另存为新文件</translation>
     </message>
     <message>
         <source>Save as — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>另存为 — %1</translation>
     </message>
     <message>
         <source>New document</source>
-        <translation type="unfinished"></translation>
+        <translation>新建文档</translation>
     </message>
     <message>
         <source>Open document</source>
-        <translation type="unfinished"></translation>
+        <translation>打开文档</translation>
     </message>
     <message>
         <source>Open document — %1</source>
-        <translation type="unfinished"></translation>
+        <translation>打开文档 — %1</translation>
     </message>
     <message>
         <source>Close document — #%1</source>
-        <translation type="unfinished"></translation>
+        <translation>关闭文档 — #%1</translation>
     </message>
     <message>
         <source>⇄ SWITCH DOCUMENT → #%1</source>
         <extracomment>written in capitals on purpose - it stands out among the other steps</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>⇄ 切换文档 → #%1</translation>
     </message>
     <message>
         <source>Validate FFXIV constraints</source>
-        <translation type="unfinished"></translation>
+        <translation>验证 FFXIV 约束</translation>
     </message>
     <message>
         <source>Delete colliding notes (FFXIV)</source>
-        <translation type="unfinished"></translation>
+        <translation>删除冲突音符（FFXIV）</translation>
     </message>
     <message>
         <source>Setup channel pattern &amp; guitar switches</source>
-        <translation type="unfinished"></translation>
+        <translation>设置通道模式与吉他切换</translation>
     </message>
     <message>
         <source>Convert GM drums — Track %1</source>
-        <translation type="unfinished"></translation>
+        <translation>转换 GM 鼓组 — 轨道 %1</translation>
     </message>
     <message>
         <source>Clone document</source>
-        <translation type="unfinished"></translation>
+        <translation>克隆文档</translation>
     </message>
     <message numerus="yes">
         <source>Agent stopped at step limit (%n step(s)).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>代理在步数上限处停止（%n 步）。</numerusform>
         </translation>
     </message>
 </context>
@@ -632,8 +632,8 @@
     </message>
     <message numerus="yes">
         <source>Signed in - %n model(s) available on your plan.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已登录 — 你的套餐中有 %n 个可用模型。</numerusform>
         </translation>
     </message>
     <message>
@@ -642,7 +642,7 @@
     </message>
     <message>
         <source>ChatGPT plan - plan usage was not granted for this sign-in. Grant access in Settings &gt; MidiPilot AI.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — 此次登录未授予套餐用量权限。请在 设置 &gt; MidiPilot AI 中授予访问权限。</translation>
     </message>
     <message>
         <source>ChatGPT plan - your sign-in has expired. Sign in again in Settings &gt; MidiPilot AI.</source>
@@ -650,39 +650,39 @@
     </message>
     <message>
         <source>ChatGPT plan - the request was stopped because you signed out of ChatGPT.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — 由于你已退出 ChatGPT 登录，请求已停止。</translation>
     </message>
     <message>
         <source>Gemini ended without output (finishReason=%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemini 未输出任何内容即结束（finishReason=%1）</translation>
     </message>
     <message>
         <source>Gemini ended without output (finishReason=%1) (Gemini produced an invalid function call — try a different model or simpler prompt)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemini 未输出任何内容即结束（finishReason=%1）（Gemini 生成了无效的函数调用 — 请尝试其他模型或更简单的提示词）</translation>
     </message>
     <message>
         <source>Gemini ended without output (finishReason=%1) (response cut off — increase max tokens or reduce request size)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemini 未输出任何内容即结束（finishReason=%1）（响应被截断 — 请增大最大 token 数或减小请求规模）</translation>
     </message>
     <message>
         <source>Gemini ended without output (finishReason=%1) (blocked by Gemini safety filter)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemini 未输出任何内容即结束（finishReason=%1）（被 Gemini 安全过滤器拦截）</translation>
     </message>
     <message>
         <source>Gemini ended without output (finishReason=%1) (model spent its budget on hidden thinking — try disabling thinking or lowering reasoning effort)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemini 未输出任何内容即结束（finishReason=%1）（模型把额度都花在了隐藏思考上 — 请尝试关闭思考或降低推理强度）</translation>
     </message>
     <message>
         <source>Gemini ended without output (finishReason=%1) (the model returned no text and no tool call — try rephrasing the prompt)</source>
-        <translation type="unfinished"></translation>
+        <translation>Gemini 未输出任何内容即结束（finishReason=%1）（模型既未返回文本也未调用工具 — 请尝试换个说法重新表述提示词）</translation>
     </message>
     <message>
         <source>Your Hugging Face credits are used up (HTTP 402). Wait until the next month&apos;s free credits arrive, or add credits at %1</source>
-        <translation type="unfinished"></translation>
+        <translation>你的 Hugging Face 额度已用完（HTTP 402）。请等待下个月的免费额度到账，或在 %1 充值</translation>
     </message>
     <message>
         <source>Hugging Face refused the access token (HTTP 403). It needs the permission &quot;Make calls to Inference Providers&quot;. Edit the token at %1 and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hugging Face 拒绝了这个访问令牌（HTTP 403）。它需要“Make calls to Inference Providers”权限。请在 %1 编辑令牌后重试。</translation>
     </message>
 </context>
 <context>
@@ -1034,62 +1034,62 @@ Delete &quot;%2&quot; as well, so &quot;%1&quot; simply replaces it? Answer No t
     </message>
     <message numerus="yes">
         <source>%Ln token(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%Ln 个 token</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Signed in - %n model(s) available on your plan.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已登录 — 你的套餐中有 %n 个可用模型。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n day(s) ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 天前</numerusform>
         </translation>
     </message>
     <message>
         <source>Models from your ChatGPT plan, updated %1 — refresh recommended</source>
-        <translation type="unfinished"></translation>
+        <translation>来自你的 ChatGPT 套餐的模型，更新于 %1 — 建议刷新</translation>
     </message>
     <message>
         <source>Models from your ChatGPT plan, updated %1</source>
-        <translation type="unfinished"></translation>
+        <translation>来自你的 ChatGPT 套餐的模型，更新于 %1</translation>
     </message>
     <message>
         <source>Models updated %1 — refresh recommended</source>
-        <translation type="unfinished"></translation>
+        <translation>模型更新于 %1 — 建议刷新</translation>
     </message>
     <message>
         <source>Models updated %1</source>
-        <translation type="unfinished"></translation>
+        <translation>模型更新于 %1</translation>
     </message>
     <message>
         <source>%1 %2</source>
         <comment>two sentences in a row</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2</translation>
     </message>
     <message>
         <source>Plan usage is not granted yet - use &quot;Grant access&quot; above.</source>
-        <translation type="unfinished"></translation>
+        <translation>套餐用量尚未授权 — 请使用上方的“授予访问权限”。</translation>
     </message>
     <message>
         <source>The selected model &quot;%1&quot; is not on your plan&apos;s list.</source>
-        <translation type="unfinished"></translation>
+        <translation>所选模型“%1”不在你的套餐列表中。</translation>
     </message>
     <message>
         <source>⚠ %1 (Simple+Agent)</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ %1（简单+代理）</translation>
     </message>
     <message>
         <source>⚠ %1 (Simple)</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ %1（简单）</translation>
     </message>
     <message>
         <source>⚠ %1 (Agent)</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ %1（代理）</translation>
     </message>
     <message>
         <source>Ollama (local)</source>
@@ -1283,38 +1283,41 @@ Delete &quot;%2&quot; as well, so &quot;%1&quot; simply replaces it? Answer No t
     </message>
     <message>
         <source>MidiPilot AI</source>
-        <translation type="unfinished"></translation>
+        <translation>MidiPilot AI</translation>
     </message>
     <message>
         <source>Configure the AI API connection for MidiPilot. Select your provider, enter an API key (if required), and choose a model.</source>
-        <translation type="unfinished"></translation>
+        <translation>配置 MidiPilot 的 AI API 连接。选择服务商，输入 API 密钥（如需要），然后选择模型。</translation>
     </message>
     <message>
         <source>Stream agent responses live (text + tool-call arguments)</source>
-        <translation type="unfinished"></translation>
+        <translation>实时流式显示代理响应（文本 + 工具调用参数）</translation>
     </message>
     <message>
         <source>When enabled, MidiPilot streams the AI&apos;s response token-by-token instead of waiting for the full reply. Recommended; turn off only if your network is flaky or your provider&apos;s SSE implementation is buggy.
 The ChatGPT plan always streams - OpenAI requires it for plan requests - whatever this setting says.</source>
-        <translation type="unfinished"></translation>
+        <translation>启用后，MidiPilot 会逐 token 流式显示 AI 响应，而不是等待完整回复。推荐开启；仅当网络不稳定或服务商的 SSE 实现有问题时才关闭。
+无论此设置如何，ChatGPT 套餐始终使用流式传输 — OpenAI 对套餐请求有此要求。</translation>
     </message>
     <message numerus="yes">
         <source> measure(s)</source>
         <comment>spin box suffix</comment>
         <extracomment>spin box suffix after the number of measures (with its leading space)</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform> 小节</numerusform>
         </translation>
     </message>
     <message>
         <source>Off (no surrounding context)</source>
-        <translation type="unfinished"></translation>
+        <translation>关闭（无周围上下文）</translation>
     </message>
     <message>
         <source>Number of measures before and after the cursor to include as context.
 Higher values give the AI more musical context but cost more tokens.
 Set to 0 to disable surrounding context.</source>
-        <translation type="unfinished"></translation>
+        <translation>光标前后纳入上下文的小节数。
+数值越大，AI 获得的音乐上下文越多，但消耗的 token 也越多。
+设为 0 可禁用周围上下文。</translation>
     </message>
     <message>
         <source>When enabled, MidiPilot constrains output to FFXIV Bard Performance rules:
@@ -1323,28 +1326,36 @@ Set to 0 to disable surrounding context.</source>
 - Track names must match valid instrument names
 - Drums are separate tonal tracks (no GM drum kit)
 - Each track needs its own channel with program_change at tick 0</source>
-        <translation type="unfinished"></translation>
+        <translation>启用后，MidiPilot 会将输出限制为 FFXIV 吟游诗人演奏规则：
+- 所有音符都在 C3-C6（MIDI 48-84）范围内，由玩家自动移调
+- 每条轨道为单音（同一时间只有一个音符）
+- 轨道名称必须匹配有效的乐器名称
+- 鼓组使用独立的音高轨道（不使用 GM 鼓组）
+- 每条轨道需要自己的通道，并在 tick 0 处设置 program_change</translation>
     </message>
     <message>
         <source>Custom</source>
         <comment>system prompts: customised</comment>
-        <translation type="unfinished">自定义</translation>
+        <translation>自定义</translation>
     </message>
     <message>
         <source>Default</source>
         <comment>system prompts: the built-in ones</comment>
-        <translation type="unfinished">默认</translation>
+        <translation>默认</translation>
     </message>
     <message>
         <source>Off: the Agent keeps working until the task is done - Stop in the panel
 ends a run at any time. On: at the number set, the Agent asks whether
 to continue.</source>
-        <translation type="unfinished"></translation>
+        <translation>关闭：代理会持续工作直到任务完成 — 随时可在面板中按「停止」
+结束本次运行。开启：达到设定数值时，代理会询问
+是否继续。</translation>
     </message>
     <message>
         <source>Steps (rounds of tool calls) per request before the Agent asks whether
 to continue (1-999).</source>
-        <translation type="unfinished"></translation>
+        <translation>在代理询问是否继续之前，每次请求的步数（工具调用轮次，
+1-999）。</translation>
     </message>
     <message>
         <source>When MidiPilot or an MCP client saves a document you opened from a MIDI file:
@@ -1354,12 +1365,17 @@ to continue (1-999).</source>
 - Always overwrite: the file itself is saved, like Ctrl+S.
 Other files are never overwritten by the AI.</source>
         <extracomment>the three choices are the items of this list (Ask each time / Always save a copy / Always overwrite)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>当 MidiPilot 或 MCP 客户端要保存你从 MIDI 文件打开的文档时：
+- 每次询问：AI 会询问你是覆盖文件还是另存副本
+  （&lt;name&gt;.midipilot.mid / &lt;name&gt;.mcp.mid）；你的回答对该标签页生效。
+- 始终另存副本：原文件保持不变，标签页继续在副本上工作。
+- 始终覆盖：直接保存原文件，等同于 Ctrl+S。
+其他文件绝不会被 AI 覆盖。</translation>
     </message>
     <message numerus="yes">
         <source>±%n measure(s) around cursor</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>光标周围 ±%n 小节</numerusform>
         </translation>
     </message>
     <message>
@@ -1367,61 +1383,68 @@ Other files are never overwritten by the AI.</source>
 Model Context Protocol (MCP). Any MCP-compatible AI client
 (Claude Desktop, VS Code Copilot, Cursor, etc.) can connect
 and use the tools to edit MIDI files.</source>
-        <translation type="unfinished"></translation>
+        <translation>启用后，MidiEditor 会通过模型上下文协议（MCP）
+提供其 MIDI 编辑工具。任何兼容 MCP 的 AI 客户端
+（Claude Desktop、VS Code Copilot、Cursor 等）都可以连接
+并使用这些工具编辑 MIDI 文件。</translation>
     </message>
     <message>
         <source>(optional - leave empty for no auth)</source>
-        <translation type="unfinished"></translation>
+        <translation>（可选 — 留空表示不认证）</translation>
     </message>
     <message>
         <source>Optional Bearer token for authentication.
 If set, MCP clients must include it in the Authorization header.</source>
-        <translation type="unfinished"></translation>
+        <translation>可选的 Bearer 令牌，用于身份认证。
+设置后，MCP 客户端必须在 Authorization 头中包含它。</translation>
     </message>
     <message>
         <source>Copies the JSON config snippet that MCP clients need.
 Paste it into your client&apos;s MCP configuration file.</source>
-        <translation type="unfinished"></translation>
+        <translation>复制 MCP 客户端所需的 JSON 配置片段。
+将其粘贴到你的客户端 MCP 配置文件中。</translation>
     </message>
     <message>
         <source>Running on port %1</source>
-        <translation type="unfinished"></translation>
+        <translation>正在端口 %1 上运行</translation>
     </message>
     <message>
         <source>(enter model name)</source>
-        <translation type="unfinished"></translation>
+        <translation>（输入模型名称）</translation>
     </message>
     <message>
         <source>Enter a Hugging Face access token. Create one at %1 and give it the permission &quot;Make calls to Inference Providers&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>输入 Hugging Face 访问令牌。请在 %1 创建一个，并授予其“Make calls to Inference Providers”权限。</translation>
     </message>
     <message>
         <source>Task:</source>
-        <translation type="unfinished"></translation>
+        <translation>任务：</translation>
     </message>
     <message>
         <source>Instructions you write once for a recurring job. Choose a task, and from then on a
 short request is enough - MidiPilot and connected MCP clients know the rest.
 Tasks are written in the prompt profiles.</source>
-        <translation type="unfinished"></translation>
+        <translation>为反复出现的任务一次写好的指令。选择一个任务后，从此只需
+简短请求即可 — MidiPilot 和已连接的 MCP 客户端知道其余细节。
+任务在提示词配置文件中编写。</translation>
     </message>
     <message>
         <source>None</source>
         <comment>task</comment>
         <extracomment>no task chosen</extracomment>
-        <translation type="unfinished">无</translation>
+        <translation>无</translation>
     </message>
     <message>
         <source>(unnamed)</source>
-        <translation type="unfinished">（未命名）</translation>
+        <translation>（未命名）</translation>
     </message>
     <message>
         <source>The MIDI models (MidiCreator, Song Plan) run on the Spaces with the token entered below - chosen on the %1 page.</source>
-        <translation type="unfinished"></translation>
+        <translation>MIDI 模型（MidiCreator、歌曲规划）使用下面输入的令牌在 Space 上运行 — 在 %1 页面中选择。</translation>
     </message>
     <message>
         <source>The MIDI models (MidiCreator, Song Plan) can run on the Spaces with the token entered below: choose it on the %1 page.</source>
-        <translation type="unfinished"></translation>
+        <translation>MIDI 模型（MidiCreator、歌曲规划）可以使用下面输入的令牌在 Space 上运行：在 %1 页面中选择它。</translation>
     </message>
 </context>
 <context>
@@ -1456,57 +1479,57 @@ Tasks are written in the prompt profiles.</source>
     <message>
         <source>Default</source>
         <comment>colour preset</comment>
-        <translation type="unfinished">默认</translation>
+        <translation>默认</translation>
     </message>
     <message>
         <source>Rainbow</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>彩虹</translation>
     </message>
     <message>
         <source>Neon</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>霓虹</translation>
     </message>
     <message>
         <source>Fire</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>火焰</translation>
     </message>
     <message>
         <source>Ocean</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>海洋</translation>
     </message>
     <message>
         <source>Pastel</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>粉彩</translation>
     </message>
     <message>
         <source>Sakura</source>
         <comment>colour preset</comment>
-        <translation type="unfinished">樱花</translation>
+        <translation>樱花</translation>
     </message>
     <message>
         <source>AMOLED</source>
         <comment>colour preset</comment>
-        <translation type="unfinished">AMOLED</translation>
+        <translation>AMOLED</translation>
     </message>
     <message>
         <source>Emerald</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>翡翠</translation>
     </message>
     <message>
         <source>Punk</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>朋克</translation>
     </message>
     <message>
         <source>Unknown</source>
         <comment>colour preset</comment>
-        <translation type="unfinished"></translation>
+        <translation>未知</translation>
     </message>
 </context>
 <context>
@@ -1535,35 +1558,35 @@ Your current file will be saved and reopened automatically.</source>
     </message>
     <message>
         <source>The language changes at the next start.</source>
-        <translation type="unfinished"></translation>
+        <translation>语言将在下次启动时更改。</translation>
     </message>
     <message>
         <source>Languages...</source>
-        <translation type="unfinished"></translation>
+        <translation>语言…</translation>
     </message>
     <message>
         <source>Download or remove interface languages</source>
-        <translation type="unfinished"></translation>
+        <translation>下载或移除界面语言</translation>
     </message>
     <message>
         <source>The interface changes to %1 when the editor restarts.</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑器重启后，界面将切换为 %1。</translation>
     </message>
     <message>
         <source>%1 is installed and chosen as the interface language. It is used when the editor restarts.</source>
-        <translation type="unfinished"></translation>
+        <translation>已安装 %1 并选为界面语言。编辑器重启后生效。</translation>
     </message>
     <message>
         <source>The interface returns to English when the editor restarts.</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑器重启后，界面将恢复为英文。</translation>
     </message>
     <message>
         <source>Restart now</source>
-        <translation type="unfinished"></translation>
+        <translation>立即重启</translation>
     </message>
     <message>
         <source>Later</source>
-        <translation type="unfinished"></translation>
+        <translation>稍后</translation>
     </message>
     <message>
         <source>Appearance</source>
@@ -1687,11 +1710,11 @@ Your current file will be saved and reopened automatically.</source>
     </message>
     <message>
         <source>Channel Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>通道颜色</translation>
     </message>
     <message>
         <source>Track Colors</source>
-        <translation type="unfinished"></translation>
+        <translation>轨道颜色</translation>
     </message>
     <message>
         <source>Reset Colors</source>
@@ -1703,7 +1726,7 @@ Your current file will be saved and reopened automatically.</source>
     </message>
     <message>
         <source>General Events (affecting all channels)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用事件（影响所有通道）</translation>
     </message>
     <message>
         <source>Track %1</source>
@@ -1712,12 +1735,12 @@ Your current file will be saved and reopened automatically.</source>
     <message>
         <source>%1 (cannot be loaded)</source>
         <extracomment>A language in the interface language list whose file is damaged; %1 = the language&apos;s name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1（无法加载）</translation>
     </message>
     <message>
         <source>The language file for %1 is damaged and cannot be loaded. Download it again under Languages...</source>
         <extracomment>%1 = the language&apos;s name; &quot;Languages...&quot; is the button next to the language list</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 的语言文件已损坏，无法加载。请在「语言…」中重新下载。</translation>
     </message>
 </context>
 <context>
@@ -1896,70 +1919,70 @@ Your current file will be saved and reopened automatically.</source>
     </message>
     <message numerus="yes">
         <source>Thin ONLY the %n selected note(s) so they fit the FFXIV mixer limits - everything outside the selection stays untouched. Voices count notes that really sound at the same time.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>仅精简选中的 %n 个音符，使其符合 FFXIV 混音器限制 — 选区之外的内容保持不变。声部数按真正同时发声的音符计算。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Thin ONLY the %n selected note(s) - everything outside the selection stays untouched. Voices count notes that really sound at the same time.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>仅精简选中的 %n 个音符 — 选区之外的内容保持不变。声部数按真正同时发声的音符计算。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Skips %1 of every %n note(s) in a dense run (about %2% of the run)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>在一段密集音符中每 %n 个跳过 %1 个（约占该段的 %2%）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Peak %1/%2 sounding voices, %n overflow range(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>峰值 %1/%2 个同时发声的声部，%n 个溢出区间。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Will remove %1 of %n note(s) (%2%): %3, %4 chord limit, %5 voice ceiling, %6 note rate.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>将移除 %n 个音符中的 %1 个（%2%）：%3，%4 和弦限制，%5 声部上限，%6 音符密度。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n duplicate(s)</source>
         <comment>Will remove %1 of %n note(s) ...</comment>
         <extracomment>inserted as %3 into &quot;Will remove %1 of %n note(s) (%2%): %3, %4 chord limit, %5 voice ceiling, %6 note rate.&quot;</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个重复音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>not applied (%n note(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>未应用（%n 个音符）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>no removals (%n note(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>无需移除（%n 个音符）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>target %1% - -%2 of %n note(s) (%3%)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>目标 %1% — 移除 %n 个音符中的 %2 个（%3%）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Auto-fit voice load: %n note(s) selected - unchanged</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>自动适配声部负载：选中 %n 个音符 — 未更改</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Auto-fit voice load: removed %n note(s), peak %1 -&gt; %2 voices</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>自动适配声部负载：移除 %n 个音符，峰值 %1 -&gt; %2 个声部</numerusform>
         </translation>
     </message>
 </context>
@@ -1967,15 +1990,15 @@ Your current file will be saved and reopened automatically.</source>
     <name>AutoFitVoiceLoadService</name>
     <message>
         <source>No MIDI file.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有 MIDI 文件。</translation>
     </message>
     <message>
         <source>Empty tick range.</source>
-        <translation type="unfinished"></translation>
+        <translation>空的 tick 范围。</translation>
     </message>
     <message>
         <source>Auto-fit voice load</source>
-        <translation type="unfinished"></translation>
+        <translation>自动适配声部负载</translation>
     </message>
 </context>
 <context>
@@ -2066,8 +2089,8 @@ Please start %1 manually.</source>
     </message>
     <message numerus="yes">
         <source>Downloaded file is too small (%n byte(s)). The download may have failed.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>下载的文件太小（%n 字节）。下载可能失败了。</numerusform>
         </translation>
     </message>
 </context>
@@ -2075,8 +2098,8 @@ Please start %1 manually.</source>
     <name>BeatGrid</name>
     <message numerus="yes">
         <source>Only %n beat(s) were found - too few to tell a tempo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>仅找到 %n 个节拍 — 太少，无法判断速度。</numerusform>
         </translation>
     </message>
 </context>
@@ -2085,59 +2108,59 @@ Please start %1 manually.</source>
     <message>
         <source>%1 must be a positive number</source>
         <extracomment>why a beat tracker&apos;s beat_this.json is refused - quoted after a colon; %1 an entry of that file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 必须是正数</translation>
     </message>
     <message>
         <source>%1 must be at least the hop</source>
         <extracomment>why a beat tracker&apos;s beat_this.json is refused - quoted after a colon; %1 an entry of that file (the hop: the entry hop)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 必须不小于 hop</translation>
     </message>
     <message>
         <source>%1 must not be negative</source>
         <extracomment>why a beat tracker&apos;s beat_this.json is refused - quoted after a colon; %1 an entry of that file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 不能为负数</translation>
     </message>
     <message>
         <source>%1 must be longer than its two borders</source>
         <extracomment>why a beat tracker&apos;s beat_this.json is refused - quoted after a colon; %1 an entry of that file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 必须长于其两侧边界</translation>
     </message>
     <message>
         <source>No beat tracker in &quot;%1&quot; (it needs beat_frontend.onnx, beat_model.onnx and beat_this.json).</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中没有节拍跟踪器（需要 beat_frontend.onnx、beat_model.onnx 和 beat_this.json）。</translation>
     </message>
     <message>
         <source>&quot;%1&quot; does not describe a beat-this export for the editor.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”不是编辑器用的 beat-this 导出。</translation>
     </message>
     <message>
         <source>&quot;%1&quot; does not describe a beat-this export for the editor: %2.</source>
         <extracomment>%1 the file beat_this.json, %2 what is wrong in it (&quot;hop must be a positive number&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>“%1”不是编辑器用的 beat-this 导出：%2。</translation>
     </message>
     <message>
         <source>This build has no ONNX Runtime - tempo detection is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>此版本没有 ONNX Runtime — 速度检测不可用。</translation>
     </message>
     <message>
         <source>The graphics card failed during tempo detection - it ran on the processor.</source>
-        <translation type="unfinished"></translation>
+        <translation>速度检测时显卡出错 — 已改用处理器运行。</translation>
     </message>
     <message>
         <source>No beat tracker loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>未加载节拍跟踪器。</translation>
     </message>
     <message>
         <source>The recording is too short to tell a tempo.</source>
-        <translation type="unfinished"></translation>
+        <translation>录音太短，无法判断速度。</translation>
     </message>
     <message>
         <source>The beat tracker&apos;s front end returned an unexpected shape.</source>
-        <translation type="unfinished"></translation>
+        <translation>节拍跟踪器的前端返回了意外的形状。</translation>
     </message>
     <message>
         <source>The beat tracker&apos;s model returned an unexpected shape.</source>
-        <translation type="unfinished"></translation>
+        <translation>节拍跟踪器的模型返回了意外的形状。</translation>
     </message>
 </context>
 <context>
@@ -2314,11 +2337,11 @@ Plays imported SID tunes with real C64 timbres (needs a C64 .sf2 loaded).</sourc
     </message>
     <message>
         <source>Enter solo mode</source>
-        <translation type="unfinished"></translation>
+        <translation>进入独奏模式</translation>
     </message>
     <message>
         <source>Exited solo mode</source>
-        <translation type="unfinished"></translation>
+        <translation>已退出独奏模式</translation>
     </message>
 </context>
 <context>
@@ -2516,20 +2539,20 @@ MidiPilot 将停止使用你的 ChatGPT 套餐，登录授权会被撤销并从�
     </message>
     <message numerus="yes">
         <source>%1 request(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 次请求</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 token(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 个 token</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n day(s) ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 天前</numerusform>
         </translation>
     </message>
     <message>
@@ -2656,23 +2679,23 @@ MidiPilot 将停止使用你的 ChatGPT 套餐，登录授权会被撤销并从�
     </message>
     <message>
         <source>ChatGPT plan - the usage available to MidiEditor AI is used up for now. Manage usage in your ChatGPT settings, or switch MidiPilot to your OpenAI API key.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — MidiEditor AI 可用的用量目前已用完。请在 ChatGPT 设置中管理用量，或将 MidiPilot 切换为你的 OpenAI API 密钥。</translation>
     </message>
     <message>
         <source>ChatGPT plan - this account or workspace can&apos;t use its plan in MidiEditor AI (check your plan, or ask your workspace admin). You can switch to an OpenAI API key.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — 此账户或工作区无法在 MidiEditor AI 中使用其套餐（请检查你的套餐，或询问工作区管理员）。你可以切换为 OpenAI API 密钥。</translation>
     </message>
     <message>
         <source>ChatGPT plan - not supported for this request: %1. Remove the attachment and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — 此请求不受支持：%1。请移除附件后重试。</translation>
     </message>
     <message>
         <source>ChatGPT plan - not supported for this request: %1. Pick another model.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — 此请求不受支持：%1。请选择其他模型。</translation>
     </message>
     <message>
         <source>ChatGPT plan - not supported for this request: %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐 — 此请求不受支持：%1。</translation>
     </message>
     <message>
         <source>ChatGPT plan - your sign-in has expired. Sign in again in Settings &gt; MidiPilot AI.</source>
@@ -2791,26 +2814,26 @@ Uncheck &quot;Show only my commits&quot; to see contributions from other peers.<
     </message>
     <message numerus="yes">
         <source>%n min ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 分钟前</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n h ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小时前</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n d ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 天前</numerusform>
         </translation>
     </message>
     <message>
         <source>ch %1  trk %2  %3   +%4  ⋅%5  ~%6</source>
         <comment>a change in a list: channel, track, bars, notes added / removed / changed</comment>
-        <translation type="unfinished"></translation>
+        <translation>通道 %1  轨道 %2  %3   +%4  ⋅%5  ~%6</translation>
     </message>
 </context>
 <context>
@@ -3148,48 +3171,48 @@ ICE 超时后重试。</translation>
     <message>
         <source>None</source>
         <comment>drum kit</comment>
-        <translation type="unfinished">无</translation>
+        <translation>无</translation>
     </message>
     <message>
         <source>Standard</source>
         <comment>drum kit</comment>
-        <translation type="unfinished"></translation>
+        <translation>标准</translation>
     </message>
     <message>
         <source>Room</source>
         <comment>drum kit</comment>
-        <translation type="unfinished"></translation>
+        <translation>房间</translation>
     </message>
     <message>
         <source>Power</source>
         <comment>drum kit</comment>
-        <translation type="unfinished"></translation>
+        <translation>强力</translation>
     </message>
     <message>
         <source>Electric</source>
         <comment>drum kit</comment>
-        <translation type="unfinished"></translation>
+        <translation>电声</translation>
     </message>
     <message>
         <source>Jazz</source>
         <comment>drum kit</comment>
-        <translation type="unfinished"></translation>
+        <translation>爵士</translation>
     </message>
     <message>
         <source>Orchestra</source>
         <comment>drum kit</comment>
-        <translation type="unfinished"></translation>
+        <translation>管弦</translation>
     </message>
     <message>
         <source>auto</source>
         <comment>meter or key: the model chooses</comment>
-        <translation type="unfinished">自动</translation>
+        <translation>自动</translation>
     </message>
     <message>
         <source>Brush</source>
         <comment>drum kit</comment>
         <extracomment>the drum kit played with brushes (General MIDI&apos;s &quot;Brush&quot; kit)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>刷子</translation>
     </message>
 </context>
 <context>
@@ -3251,8 +3274,8 @@ ICE 超时后重试。</translation>
     </message>
     <message numerus="yes">
         <source>No track of the document plays the channel(s) %1 - nothing could be written there.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>文档中没有轨道演奏通道 %1 — 无法在该处写入内容。</numerusform>
         </translation>
     </message>
     <message>
@@ -3353,57 +3376,57 @@ ICE 超时后重试。</translation>
     </message>
     <message numerus="yes">
         <source>MidiPilot&apos;s Creator stopped: the empty track(s) %1 made for this part were removed again (Undo brings them back).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>MidiPilot 创作器已停止：为这部分创建的空轨道 %1 已被移除（撤销可恢复它们）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n voice(s)</source>
         <comment>the voices the model writes for</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个声部</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>the model writes about %n bar(s) per run for %1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>模型每次运行会为 %1 写入约 %n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>the model continues every instrument that plays before the bars (%1), not only the written channels, and writes about %n bar(s) of that per run</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>模型会续写这些小节之前演奏的每个乐器（%1），而不仅是已写入的通道，并且每次运行写入约 %n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s) are too many: %1, and a range is written in at most %2. Ask for %3, then for the next bars from there.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节太多了：%1，而单次最多写入 %2。请先请求 %3，再从那里请求接下来的小节。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s) are too many for one run: %1. Ask for %2, then for the next bars from there.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>一次运行无法处理 %n 小节：%1。请先请求 %2，再从那里请求接下来的小节。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>One run writes about %1 of these %n bar(s): after you use a variant, more runs continue it to bar %2.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>一次运行会写入这 %n 小节中的约 %1：采用一个变体后，更多运行会将其续写到第 %2 小节。</numerusform>
         </translation>
     </message>
     <message>
         <source>from its bar %1 (count-in skipped), %2</source>
-        <translation type="unfinished"></translation>
+        <translation>从其第 %1 小节开始（跳过预备拍），%2</translation>
     </message>
 </context>
 <context>
     <name>CreatorTools</name>
     <message>
         <source>%1 Creator: new track - %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 创作器：新建轨道 — %2</translation>
     </message>
 </context>
 <context>
@@ -3702,7 +3725,7 @@ Files will be saved to the soundfonts folder.</source>
     </message>
     <message>
         <source>%1 (Downloaded)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1（已下载）</translation>
     </message>
 </context>
 <context>
@@ -3723,14 +3746,14 @@ Files will be saved to the soundfonts folder.</source>
     <name>EventTool</name>
     <message numerus="yes">
         <source>Paste %n event(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>粘贴 %n 个事件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Paste %n event(s) from shared clipboard</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>从共享剪贴板粘贴 %n 个事件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -3745,15 +3768,15 @@ Files will be saved to the soundfonts folder.</source>
     </message>
     <message numerus="yes">
         <source>Pasted %n event(s) (%1 skipped)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已粘贴 %n 个事件（跳过 %1 个）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n already-present note(s)</source>
         <comment>Pasted %n event(s) (%1 skipped)</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个已存在的音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -3764,14 +3787,14 @@ Files will be saved to the soundfonts folder.</source>
     </message>
     <message numerus="yes">
         <source>Copy %n event(s) to track %1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>复制 %n 个事件到轨道 %1</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Copy %n event(s) to channel %1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>复制 %n 个事件到通道 %1</numerusform>
         </translation>
     </message>
 </context>
@@ -3903,39 +3926,39 @@ Files will be saved to the soundfonts folder.</source>
     </message>
     <message>
         <source>Tempo Change Event</source>
-        <translation type="unfinished"></translation>
+        <translation>速度变更事件</translation>
     </message>
     <message>
         <source>Edited on tick</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑起始 tick</translation>
     </message>
     <message>
         <source>Edited off tick</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑结束 tick</translation>
     </message>
     <message>
         <source>Edited duration</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑时值</translation>
     </message>
     <message>
         <source>Edited value</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑值</translation>
     </message>
     <message>
         <source>Edited channel</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑通道</translation>
     </message>
     <message>
         <source>Edited control</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑控制器</translation>
     </message>
     <message>
         <source>Edited note</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑音符</translation>
     </message>
     <message>
         <source>Edited key</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑键</translation>
     </message>
     <message>
         <source>Edited velocity</source>
@@ -3943,39 +3966,39 @@ Files will be saved to the soundfonts folder.</source>
     </message>
     <message>
         <source>Edited program</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑音色</translation>
     </message>
     <message>
         <source>Edited data</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑数据</translation>
     </message>
     <message>
         <source>Edited tempo</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑速度</translation>
     </message>
     <message>
         <source>Edited type</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑类型</translation>
     </message>
     <message>
         <source>Edited text</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑文本</translation>
     </message>
     <message>
         <source>Edited numerator</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑分子</translation>
     </message>
     <message>
         <source>Edited denominator</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑分母</translation>
     </message>
     <message>
         <source>Edited track</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑轨道</translation>
     </message>
     <message>
         <source>Edited event</source>
-        <translation type="unfinished"></translation>
+        <translation>已编辑事件</translation>
     </message>
 </context>
 <context>
@@ -3987,7 +4010,7 @@ Files will be saved to the soundfonts folder.</source>
     <message>
         <source>The entered type refers to known Meta Event (%1)</source>
         <extracomment>%1 is the event type&apos;s name as the MIDI file names it (English, e.g. &quot;Text Event&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>输入的类型指向已知的 Meta 事件（%1）</translation>
     </message>
     <message>
         <source>Error</source>
@@ -4079,22 +4102,23 @@ Files will be saved to the soundfonts folder.</source>
     <message numerus="yes">
         <source>Found %n chord group(s) with up to %1.
 Will create %2.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>找到 %n 组和弦，最多包含 %1 个音。
+将创建 %2。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n voice(s)</source>
         <comment>Found %n chord group(s) with up to %1.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个声部</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n new track(s)</source>
         <comment>Will create %2.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条新轨道</numerusform>
         </translation>
     </message>
 </context>
@@ -4286,8 +4310,8 @@ Will create %2.</source>
     </message>
     <message numerus="yes">
         <source>SoundFont: %1 (+%n more)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>SoundFont：%1（+%n 个）</numerusform>
         </translation>
     </message>
 </context>
@@ -4307,30 +4331,30 @@ Will create %2.</source>
     </message>
     <message>
         <source>No tracks in file.</source>
-        <translation type="unfinished"></translation>
+        <translation>文件中没有轨道。</translation>
     </message>
     <message>
         <source>%1 and %2 more</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 以及另外 %2 个</translation>
     </message>
     <message>
         <source>Track %1 is not an FFXIV instrument - rename it first.</source>
-        <translation type="unfinished"></translation>
+        <translation>轨道 %1 不是 FFXIV 乐器 — 请先重命名它。</translation>
     </message>
     <message>
         <source>Tracks %1 are not FFXIV instruments - rename them first.</source>
-        <translation type="unfinished"></translation>
+        <translation>轨道 %1 不是 FFXIV 乐器 — 请先重命名它们。</translation>
     </message>
     <message numerus="yes">
         <source>This file has melodic tracks with notes beyond track 16 (MIDI has only 16 channels) - %1 would merge them onto channel 15. Use %2 instead, or merge tracks first. (%n track(s) with notes)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>此文件中有第 16 条之后的旋律轨道带有音符（MIDI 只有 16 个通道）— %1 会将它们合并到通道 15。请改用 %2，或先合并轨道。（%n 条带音符的轨道）</numerusform>
         </translation>
     </message>
     <message>
         <source>%1 %2</source>
         <comment>a track in a list: its number, its name</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2</translation>
     </message>
 </context>
 <context>
@@ -4401,14 +4425,14 @@ Will create %2.</source>
     </message>
     <message numerus="yes">
         <source>%1  (%n note(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1（%n 个音符）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Other Percussion  (%n note(s), keeps channel 10)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>其他打击乐（%n 个音符，保留通道 10）</numerusform>
         </translation>
     </message>
 </context>
@@ -4489,75 +4513,82 @@ tracks and their channels stay as they are.</source>
 • Moves all events to correct channels
 • Inserts new program changes at tick 0
 Best for: New or unconfigured MIDI files.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>完整通道重新分配：
+• 将每条轨道映射到匹配的通道（T0→CH0、T1→CH1、…）
+• 打击乐轨道 → CH9
+• 移除所有现有的 %n 个音色切换事件
+• 移除控制器、弯音、触后和 SysEx（FFXIV 会忽略它们）
+• 将所有事件移动到正确的通道
+• 在 tick 0 插入新的音色切换事件
+最适合：新的或未配置的 MIDI 文件。</numerusform>
         </translation>
     </message>
     <message>
         <source>Tracks detected: &lt;b&gt;%1&lt;/b&gt;, FFXIV instruments recognized: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>检测到轨道：&lt;b&gt;%1&lt;/b&gt;，识别为 FFXIV 乐器：&lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <source>Tracks with notes: &lt;b&gt;%1&lt;/b&gt;, of them not FFXIV instruments: &lt;b&gt;%2&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>带音符的轨道：&lt;b&gt;%1&lt;/b&gt;，其中非 FFXIV 乐器：&lt;b&gt;%2&lt;/b&gt;</translation>
     </message>
     <message>
         <source>Existing program changes: &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>现有音色切换事件：&lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <source>Not FFXIV: &lt;b&gt;%1&lt;/b&gt;</source>
         <extracomment>%1 = track names</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>非 FFXIV：&lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <source>controller/pitch bend/aftertouch: %1</source>
         <comment>FFXIV fixer: a number of events</comment>
-        <translation type="unfinished"></translation>
+        <translation>控制器/弯音/触后：%1</translation>
     </message>
     <message>
         <source>SysEx: %1 (GM/GS/XG resets: %2)</source>
         <comment>FFXIV fixer: numbers of messages</comment>
-        <translation type="unfinished"></translation>
+        <translation>SysEx：%1（GM/GS/XG 重置：%2）</translation>
     </message>
     <message>
         <source>SysEx: %1</source>
         <comment>FFXIV fixer: a number of messages</comment>
-        <translation type="unfinished"></translation>
+        <translation>SysEx：%1</translation>
     </message>
     <message>
         <source>Events FFXIV ignores: &lt;b&gt;%1&lt;/b&gt; - both modes remove them</source>
-        <translation type="unfinished"></translation>
+        <translation>FFXIV 忽略的事件：&lt;b&gt;%1&lt;/b&gt; — 两种模式都会移除它们</translation>
     </message>
     <message>
         <source>Guitar variants: &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>吉他变体：&lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <source>%1 %2 (CH%3)</source>
         <comment>FFXIV fixer: track number, track name, channel</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2（CH%3）</translation>
     </message>
     <message>
         <source>Guitar tracks without a guitar program: &lt;b&gt;%1&lt;/b&gt; - the program is taken from the track name</source>
-        <translation type="unfinished"></translation>
+        <translation>没有吉他音色的吉他轨道：&lt;b&gt;%1&lt;/b&gt; — 音色将根据轨道名称获取</translation>
     </message>
     <message>
         <source>%1 %2 (CH%3, %4)</source>
         <comment>FFXIV fixer: track number, track name, channel, the other instrument</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2（CH%3，%4）</translation>
     </message>
     <message>
         <source>Guitar tracks on another instrument&apos;s channel: &lt;b&gt;%1&lt;/b&gt; - Preserve leaves these channels to that instrument; move the guitar notes onto a guitar channel</source>
-        <translation type="unfinished"></translation>
+        <translation>位于其他乐器通道上的吉他轨道：&lt;b&gt;%1&lt;/b&gt; — “保留”模式会把这些通道留给该乐器；请将吉他音符移到吉他通道</translation>
     </message>
     <message>
         <source>Percussion: &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>打击乐：&lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
     <message>
         <source>Auto-detected: &lt;b&gt;%1&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>自动检测：&lt;b&gt;%1&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -4728,19 +4759,19 @@ Best for: New or unconfigured MIDI files.</source>
     </message>
     <message numerus="yes">
         <source>Saved &quot;%1&quot; with %n mapping(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已保存“%1”，包含 %n 个映射。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Playing %n mapped %1 pitch(es) in drum order.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在按鼓组顺序播放 %n 个已映射的 %1 音高。</numerusform>
         </translation>
     </message>
     <message>
         <source>The built-in synthesizer is not running - select &quot;%1&quot; as the MIDI output to hear previews.</source>
-        <translation type="unfinished"></translation>
+        <translation>内置合成器未运行 — 请选择“%1”作为 MIDI 输出以试听。</translation>
     </message>
 </context>
 <context>
@@ -4787,8 +4818,8 @@ Best for: New or unconfigured MIDI files.</source>
     </message>
     <message numerus="yes">
         <source>A kit must carry exactly the %n FFXIV percussion group(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>鼓组必须恰好包含这 %n 个 FFXIV 打击乐组。</numerusform>
         </translation>
     </message>
 </context>
@@ -4896,7 +4927,7 @@ Best for: New or unconfigured MIDI files.</source>
     </message>
     <message>
         <source>FFXIV Default</source>
-        <translation type="unfinished"></translation>
+        <translation>FFXIV 默认</translation>
     </message>
 </context>
 <context>
@@ -5123,41 +5154,41 @@ Best for: New or unconfigured MIDI files.</source>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;File is FFXIV-playable.&lt;/b&gt; %n note(s) on %1 checked with the selected checks - nothing found.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;此文件可在 FFXIV 中演奏。&lt;/b&gt;已用所选检查项检查 %1 上的 %n 个音符 — 未发现问题。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n track(s)</source>
         <comment>File is FFXIV-playable. %n note(s) on %1 checked</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;%n finding(s)&lt;/b&gt; in %1 on %2. A performer plays one note at a time: chords are rolled as a fast arpeggio, stacked notes waste the duplicate.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;%n 个问题&lt;/b&gt;，位于 %2 的 %1 中。演奏者一次只能演奏一个音符：和弦会被快速琶音滚奏，堆叠的音符会浪费重复音。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n note(s)</source>
         <comment>%n finding(s) in %1 on %2</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n track(s)</source>
         <comment>%n finding(s) in %1 on %2</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Delete selected (%n note(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>删除选中项（%n 个音符）</numerusform>
         </translation>
     </message>
 </context>
@@ -5165,23 +5196,23 @@ Best for: New or unconfigured MIDI files.</source>
     <name>FfxivPlayabilityValidator</name>
     <message>
         <source>one tempo, repeated over and over</source>
-        <translation type="unfinished"></translation>
+        <translation>单一速度，不断重复</translation>
     </message>
     <message>
         <source>continuous ramp up</source>
-        <translation type="unfinished"></translation>
+        <translation>持续渐快</translation>
     </message>
     <message>
         <source>continuous ramp down</source>
-        <translation type="unfinished"></translation>
+        <translation>持续渐慢</translation>
     </message>
     <message>
         <source>dense automation</source>
-        <translation type="unfinished"></translation>
+        <translation>密集自动化</translation>
     </message>
     <message>
         <source>%1, %2 distinct tempos</source>
-        <translation type="unfinished"></translation>
+        <translation>%1，%2 个不同速度</translation>
     </message>
     <message>
         <source>No file loaded.</source>
@@ -5189,104 +5220,104 @@ Best for: New or unconfigured MIDI files.</source>
     </message>
     <message>
         <source>Track name &apos;%1&apos; doesn&apos;t match any FFXIV instrument</source>
-        <translation type="unfinished"></translation>
+        <translation>轨道名称“%1”不匹配任何 FFXIV 乐器</translation>
     </message>
     <message>
         <source>Track &apos;%1&apos; is named like an instrument but has no notes</source>
-        <translation type="unfinished"></translation>
+        <translation>轨道“%1”名称像乐器，但没有音符</translation>
     </message>
     <message>
         <source>Note %1 (%2) outside C3-C6 (MIDI 48-84) at tick %3</source>
-        <translation type="unfinished"></translation>
+        <translation>音符 %1（%2）超出 C3-C6（MIDI 48-84），位于 tick %3</translation>
     </message>
     <message>
         <source>Duplicate %1 stacked on tick %2</source>
-        <translation type="unfinished"></translation>
+        <translation>重复的 %1 堆叠在 tick %2</translation>
     </message>
     <message>
         <source>%1 x%2 stacked on tick %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 x%2 堆叠在 tick %3</translation>
     </message>
     <message>
         <source>%1 - FFXIV ignores them, the editor plays them; Fix X|V Channels removes them</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — FFXIV 会忽略它们，编辑器会播放它们；“修复 X|V 通道”会移除它们</translation>
     </message>
     <message>
         <source>Program change to %1 (%2) at tick %3 on CH%4 - the editor plays it from here, in game the track name stays the instrument</source>
-        <translation type="unfinished"></translation>
+        <translation>在 CH%4 的 tick %3 处音色切换为 %1（%2）— 编辑器从此处开始按此演奏，而在游戏中轨道名称决定乐器</translation>
     </message>
     <message numerus="yes">
         <source>Track &apos;%1&apos; has notes on %n channel(s) - editor playback will use different sounds for them (in game the track name decides; run the channel fixer to tidy up)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>轨道“%1”的音符分布在 %n 个通道上 — 编辑器播放时会使用不同音色（游戏中由轨道名称决定；请运行通道修复以整理）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n simultaneous note(s) at tick %1 (%2)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>在 tick %1 处有 %n 个同时发声的音符（%2）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Tempo map: %1 event(s) (%2), about %3 per bar - every one of them costs time in the editor and in game; Thin Tempo Map reduces the map while keeping the timing</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>速度映射：%1 个事件（%2），每小节约 %3 个 — 每一个都会在编辑器和游戏中消耗时间；「精简速度映射」可在保持时值的同时缩减映射</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n SysEx (%1 - played from the start, every channel becomes a piano)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个 SysEx（%1 — 从开头播放，每个通道都会变成钢琴）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n GM/GS/XG reset(s)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个 GM/GS/XG 重置</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n SysEx</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个 SysEx</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n controller(s) (%1)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个控制器（%1）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bank select(s)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个音色库选择</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n controller(s)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个控制器</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n pitch bend(s)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个弯音事件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n aftertouch event(s)</source>
         <comment>editor-only events of a track</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个触后事件</numerusform>
         </translation>
     </message>
 </context>
@@ -5344,21 +5375,21 @@ Open the SoundFont download dialog now?</source>
     </message>
     <message numerus="yes">
         <source>Max in piece: %n voice(s) (overflow: %1)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>全曲最大：%n 个声部（溢出：%1）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n event(s)</source>
         <comment>Max in piece: %n voice(s) (overflow: %1)</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个事件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Max in piece: %n voice(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>全曲最大：%n 个声部</numerusform>
         </translation>
     </message>
 </context>
@@ -5383,7 +5414,7 @@ Open the SoundFont download dialog now?</source>
     <message>
         <source>max %1</source>
         <comment>voice-load lane: the top of the scale</comment>
-        <translation type="unfinished"></translation>
+        <translation>最大 %1</translation>
     </message>
 </context>
 <context>
@@ -5613,26 +5644,26 @@ Open the SoundFont download dialog now?</source>
     </message>
     <message numerus="yes">
         <source>Invalid track index %1 (the document has %n track(s)).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>无效的轨道索引 %1（文档有 %n 条轨道）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Variant %1 does not exist (the job has %n variant(s)).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>变体 %1 不存在（该任务有 %n 个变体）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>MidiCreator: re-pitch v%1 (%n note(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>MidiCreator：重新音高 v%1（%n 个音符）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1: MidiCreator re-pitch v%2 (%n note(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1：MidiCreator 重新音高 v%2（%n 个音符）</numerusform>
         </translation>
     </message>
 </context>
@@ -5763,35 +5794,35 @@ Open the SoundFont download dialog now?</source>
     </message>
     <message>
         <source>The connection failed. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>连接失败。%1</translation>
     </message>
     <message>
         <source>HTTP %1 - the server refused the Hugging Face token (Settings &gt; MIDI Models &gt; Hugging Face account: check the profile&apos;s token). %2</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP %1 — 服务器拒绝了这个 Hugging Face 令牌（设置 &gt; MIDI 模型 &gt; Hugging Face 账户：请检查配置中的令牌）。%2</translation>
     </message>
     <message>
         <source>HTTP %1 - the server refuses access without a login. %2</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP %1 — 服务器拒绝未登录的访问。%2</translation>
     </message>
     <message>
         <source>HTTP 404 - not found (check the server address; a Space that was renamed or deleted answers this way too). %1</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP 404 — 未找到（请检查服务器地址；被重命名或删除的 Space 也会这样回应）。%1</translation>
     </message>
     <message>
         <source>HTTP 429 - too many requests; wait a moment and try again. %1</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP 429 — 请求过多；请稍等片刻再试。%1</translation>
     </message>
     <message>
         <source>HTTP %1 - the server is busy or starting (a sleeping Space takes about a minute to wake up); try again shortly. %2</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP %1 — 服务器繁忙或正在启动（休眠的 Space 唤醒约需一分钟）；请稍后重试。%2</translation>
     </message>
     <message>
         <source>HTTP %1 - the server ran into an error of its own. %2</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTP %1 — 服务器自身出错。%2</translation>
     </message>
     <message>
         <source>The server named a file address that is not fetched. Generated files are fetched only over https from the server itself, or over http from a server on this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>服务器给出了一个不予获取的文件地址。生成的文件只会通过 https 从服务器本身获取，或通过 http 从本机上的服务器获取。</translation>
     </message>
 </context>
 <context>
@@ -5822,7 +5853,7 @@ Open the SoundFont download dialog now?</source>
     </message>
     <message>
         <source>Choose Instrument for Channel %1</source>
-        <translation type="unfinished"></translation>
+        <translation>为通道 %1 选择乐器</translation>
     </message>
 </context>
 <context>
@@ -5877,123 +5908,123 @@ Open the SoundFont download dialog now?</source>
     <message>
         <source>C major</source>
         <extracomment>a key: the root, then major or minor (a lower-case root is a minor key)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>C大调</translation>
     </message>
     <message>
         <source>G major</source>
-        <translation type="unfinished"></translation>
+        <translation>G大调</translation>
     </message>
     <message>
         <source>D major</source>
-        <translation type="unfinished"></translation>
+        <translation>D大调</translation>
     </message>
     <message>
         <source>A major</source>
-        <translation type="unfinished"></translation>
+        <translation>A大调</translation>
     </message>
     <message>
         <source>E major</source>
-        <translation type="unfinished"></translation>
+        <translation>E大调</translation>
     </message>
     <message>
         <source>B major</source>
-        <translation type="unfinished"></translation>
+        <translation>B大调</translation>
     </message>
     <message>
         <source>F sharp major</source>
-        <translation type="unfinished"></translation>
+        <translation>升F大调</translation>
     </message>
     <message>
         <source>F major</source>
-        <translation type="unfinished"></translation>
+        <translation>F大调</translation>
     </message>
     <message>
         <source>B flat major</source>
-        <translation type="unfinished"></translation>
+        <translation>降B大调</translation>
     </message>
     <message>
         <source>E flat major</source>
-        <translation type="unfinished"></translation>
+        <translation>降E大调</translation>
     </message>
     <message>
         <source>A flat major</source>
-        <translation type="unfinished"></translation>
+        <translation>降A大调</translation>
     </message>
     <message>
         <source>D flat major</source>
-        <translation type="unfinished"></translation>
+        <translation>降D大调</translation>
     </message>
     <message>
         <source>G flat major</source>
-        <translation type="unfinished"></translation>
+        <translation>降G大调</translation>
     </message>
     <message>
         <source>C sharp major</source>
-        <translation type="unfinished"></translation>
+        <translation>升C大调</translation>
     </message>
     <message>
         <source>C flat major</source>
-        <translation type="unfinished"></translation>
+        <translation>降C大调</translation>
     </message>
     <message>
         <source>a minor</source>
-        <translation type="unfinished"></translation>
+        <translation>a小调</translation>
     </message>
     <message>
         <source>e minor</source>
-        <translation type="unfinished"></translation>
+        <translation>e小调</translation>
     </message>
     <message>
         <source>b minor</source>
-        <translation type="unfinished"></translation>
+        <translation>b小调</translation>
     </message>
     <message>
         <source>f sharp minor</source>
-        <translation type="unfinished"></translation>
+        <translation>升f小调</translation>
     </message>
     <message>
         <source>c sharp minor</source>
-        <translation type="unfinished"></translation>
+        <translation>升c小调</translation>
     </message>
     <message>
         <source>g sharp minor</source>
-        <translation type="unfinished"></translation>
+        <translation>升g小调</translation>
     </message>
     <message>
         <source>d sharp minor</source>
-        <translation type="unfinished"></translation>
+        <translation>升d小调</translation>
     </message>
     <message>
         <source>d minor</source>
-        <translation type="unfinished"></translation>
+        <translation>d小调</translation>
     </message>
     <message>
         <source>g minor</source>
-        <translation type="unfinished"></translation>
+        <translation>g小调</translation>
     </message>
     <message>
         <source>c minor</source>
-        <translation type="unfinished"></translation>
+        <translation>c小调</translation>
     </message>
     <message>
         <source>f minor</source>
-        <translation type="unfinished"></translation>
+        <translation>f小调</translation>
     </message>
     <message>
         <source>b flat minor</source>
-        <translation type="unfinished"></translation>
+        <translation>降b小调</translation>
     </message>
     <message>
         <source>e flat minor</source>
-        <translation type="unfinished"></translation>
+        <translation>降e小调</translation>
     </message>
     <message>
         <source>a sharp minor</source>
-        <translation type="unfinished"></translation>
+        <translation>升a小调</translation>
     </message>
     <message>
         <source>a flat minor</source>
-        <translation type="unfinished"></translation>
+        <translation>降a小调</translation>
     </message>
 </context>
 <context>
@@ -6289,98 +6320,98 @@ Please resolve these conflicts before saving.</source>
     </message>
     <message>
         <source>host</source>
-        <translation type="unfinished"></translation>
+        <translation>主机</translation>
     </message>
     <message>
         <source>(anonymous)</source>
-        <translation type="unfinished"></translation>
+        <translation>（匿名）</translation>
     </message>
     <message numerus="yes">
         <source>Peer %1 reconnected, fast-forwarded by %n commit(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>对端 %1 已重新连接，已快进 %n 个提交。</numerusform>
         </translation>
     </message>
     <message>
         <source>Peer %1 has unmerged commits — awaiting their bundle…</source>
-        <translation type="unfinished"></translation>
+        <translation>对端 %1 有未合并的提交 — 正在等待其捆绑包…</translation>
     </message>
     <message numerus="yes">
         <source>Live edits paused for review: %n hunk(s) waiting from %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>实时编辑已暂停以供审阅：有 %n 个差异块等待处理，来自 %1。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Live sync from %1: %n hunk(s) applied, %2 skipped.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>来自 %1 的实时同步：已应用 %n 个差异块，跳过 %2 个。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Warning: host&apos;s file has more tracks (%1) than yours (%2). %n event(s) will be skipped — open the same .mid on both PCs.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>警告：主机的文件轨道数（%1）比你的（%2）多。将跳过 %n 个事件 — 请在两台电脑上打开同一个 .mid 文件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>✓ %1 accepted %n change(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>✓ %1 已接受 %n 项更改。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>⚠ %1 rejected all %n change(s) — see log.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠ %1 拒绝了全部 %n 项更改 — 请查看日志。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>⚠ %1 accepted %2 of %n change(s) — %3 skipped.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠ %1 接受了 %n 项更改中的 %2 项 — 跳过 %3 项。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Collaboration history synced from host (%n entry(ies)).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已从主机同步协作历史（%n 条记录）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Host has %n collaboration entry(ies) but Collaboration is disabled in your Settings — entries not adopted.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主机有 %n 条协作记录，但你的设置中已禁用协作 — 未采用这些记录。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Could not adopt host&apos;s %n collaboration entry(ies) — see midieditor_ai.log for details.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>无法采用主机的 %n 条协作记录 — 详情请查看 midieditor_ai.log。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Welcome back — fast-forwarded %n change(s) from %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>欢迎回来 — 已快进 %n 项更改，来自 %1。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>✓ The peer accepted %n change(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>✓ 对端已接受 %n 项更改。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>⚠ The peer rejected all %n change(s) — see log.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠ 对端拒绝了全部 %n 项更改 — 请查看日志。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>⚠ The peer accepted %1 of %n change(s) — %2 skipped.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠ 对端接受了 %n 项更改中的 %1 项 — 跳过 %2 项。</numerusform>
         </translation>
     </message>
 </context>
@@ -6449,11 +6480,11 @@ Code: %1
     <name>LanguagesDialog</name>
     <message>
         <source>Languages</source>
-        <translation type="unfinished"></translation>
+        <translation>语言</translation>
     </message>
     <message>
         <source>English is built in. Other languages are downloaded here when you want them. A downloaded language is chosen in the Language list and is used after a restart of the editor.</source>
-        <translation type="unfinished"></translation>
+        <translation>英文已内置。其他语言可在需要时从此处下载。下载的语言会在「语言」列表中选择，并在编辑器重启后生效。</translation>
     </message>
     <message>
         <source>Language</source>
@@ -6461,7 +6492,7 @@ Code: %1
     </message>
     <message>
         <source>Texts</source>
-        <translation type="unfinished"></translation>
+        <translation>文本</translation>
     </message>
     <message>
         <source>Size</source>
@@ -6493,47 +6524,47 @@ Code: %1
     </message>
     <message>
         <source>This is a development build (version %1): languages are offered for released versions only. Languages put into the languages folder by hand are listed below.</source>
-        <translation type="unfinished"></translation>
+        <translation>这是开发版本（版本 %1）：仅已发布版本提供语言下载。手动放入 languages 文件夹的语言列于下方。</translation>
     </message>
     <message>
         <source>Asking which languages version %1 offers...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在查询版本 %1 提供哪些语言…</translation>
     </message>
     <message>
         <source>the list is larger than allowed</source>
-        <translation type="unfinished"></translation>
+        <translation>列表超出允许的大小</translation>
     </message>
     <message>
         <source>the server sent the request on to a place that is not allowed</source>
-        <translation type="unfinished"></translation>
+        <translation>服务器将请求转发到了不允许的位置</translation>
     </message>
     <message>
         <source>No languages are offered for version %1 - a version that is not released, or a release without languages. Languages put into the languages folder by hand are listed below.</source>
-        <translation type="unfinished"></translation>
+        <translation>版本 %1 未提供任何语言 — 可能是尚未发布的版本，或该发布不含语言。手动放入 languages 文件夹的语言列于下方。</translation>
     </message>
     <message>
         <source>the server answered %1</source>
-        <translation type="unfinished"></translation>
+        <translation>服务器返回了 %1</translation>
     </message>
     <message>
         <source>Version %1 offers no other language yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>版本 %1 暂未提供其他语言。</translation>
     </message>
     <message>
         <source>Languages offered for version %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>版本 %1 提供的语言：</translation>
     </message>
     <message>
         <source>the list of languages is not valid (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>语言列表无效（%1）</translation>
     </message>
     <message>
         <source>The list of languages could not be loaded: %1. Languages that are installed are listed below.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法加载语言列表：%1。已安装的语言列于下方。</translation>
     </message>
     <message>
         <source>%L1 of %L2 texts</source>
-        <translation type="unfinished"></translation>
+        <translation>%L2 条文本中的 %L1 条</translation>
     </message>
     <message>
         <source>available</source>
@@ -6545,19 +6576,19 @@ Code: %1
     </message>
     <message>
         <source>update available</source>
-        <translation type="unfinished"></translation>
+        <translation>有可用更新</translation>
     </message>
     <message>
         <source>installed by hand</source>
-        <translation type="unfinished"></translation>
+        <translation>手动安装</translation>
     </message>
     <message>
         <source>%1, in use</source>
-        <translation type="unfinished"></translation>
+        <translation>%1，正在使用</translation>
     </message>
     <message>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>更新</translation>
     </message>
     <message>
         <source>Downloading %1...</source>
@@ -6565,27 +6596,27 @@ Code: %1
     </message>
     <message>
         <source>the languages folder %1 cannot be created</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建 languages 文件夹 %1</translation>
     </message>
     <message>
         <source>%1 cannot be replaced</source>
-        <translation type="unfinished"></translation>
+        <translation>无法替换 %1</translation>
     </message>
     <message>
         <source>%1 cannot be written</source>
-        <translation type="unfinished"></translation>
+        <translation>无法写入 %1</translation>
     </message>
     <message>
         <source>not an allowed file name: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>不允许的文件名：%1</translation>
     </message>
     <message>
         <source>%1 cannot be written: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>无法写入 %1：%2</translation>
     </message>
     <message>
         <source>%1 is larger than the list says</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 比列表所标明的大</translation>
     </message>
     <message>
         <source>could not write to the disk</source>
@@ -6593,7 +6624,7 @@ Code: %1
     </message>
     <message>
         <source>%1 is not the expected file (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 不是预期的文件（%2）</translation>
     </message>
     <message>
         <source>%1 is installed.</source>
@@ -6601,27 +6632,27 @@ Code: %1
     </message>
     <message>
         <source>%1 was not installed: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 未安装：%2</translation>
     </message>
     <message>
         <source>Remove language</source>
-        <translation type="unfinished"></translation>
+        <translation>移除语言</translation>
     </message>
     <message>
         <source>Remove %1 from the languages folder?</source>
-        <translation type="unfinished"></translation>
+        <translation>要从 languages 文件夹中移除 %1 吗？</translation>
     </message>
     <message>
         <source>%1 was removed.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 已移除。</translation>
     </message>
     <message>
         <source>%1 could not be removed completely: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 未能完全移除：%2</translation>
     </message>
     <message>
         <source>The languages folder %1 cannot be created.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建 languages 文件夹 %1。</translation>
     </message>
 </context>
 <context>
@@ -6629,7 +6660,7 @@ Code: %1
     <message>
         <source>%1 (Essential)</source>
         <extracomment>%1 = the name of a toolbar action that cannot be removed</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1（基础）</translation>
     </message>
     <message>
         <source>Customize Toolbar</source>
@@ -7151,8 +7182,8 @@ open the Tap-to-Sync dialog.</source>
     </message>
     <message numerus="yes">
         <source>Preview: %n phrase(s) detected</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>预览：检测到 %n 个乐句</numerusform>
         </translation>
     </message>
 </context>
@@ -7160,35 +7191,35 @@ open the Tap-to-Sync dialog.</source>
     <name>LyricManager</name>
     <message>
         <source>Edit Lyric Metadata</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑歌词元数据</translation>
     </message>
     <message>
         <source>Add Lyric Block</source>
-        <translation type="unfinished"></translation>
+        <translation>添加歌词块</translation>
     </message>
     <message>
         <source>Remove Lyric Block</source>
-        <translation type="unfinished"></translation>
+        <translation>移除歌词块</translation>
     </message>
     <message>
         <source>Move Lyric Block</source>
-        <translation type="unfinished"></translation>
+        <translation>移动歌词块</translation>
     </message>
     <message>
         <source>Edit Lyric Text</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑歌词文本</translation>
     </message>
     <message>
         <source>Import Lyrics from Text</source>
-        <translation type="unfinished"></translation>
+        <translation>从文本导入歌词</translation>
     </message>
     <message>
         <source>Import Lyrics from SRT</source>
-        <translation type="unfinished"></translation>
+        <translation>从 SRT 导入歌词</translation>
     </message>
     <message>
         <source>Export Lyrics to MIDI</source>
-        <translation type="unfinished"></translation>
+        <translation>导出歌词到 MIDI</translation>
     </message>
     <message>
         <source>Clear All Lyrics</source>
@@ -7334,8 +7365,8 @@ Press = phrase starts    Release = phrase ends</source>
     </message>
     <message numerus="yes">
         <source>Synced: %1 / %n phrase(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已同步：%1 / %n 个乐句</numerusform>
         </translation>
     </message>
 </context>
@@ -7383,7 +7414,7 @@ Press = phrase starts    Release = phrase ends</source>
     </message>
     <message>
         <source>No lyrics — add Text or Lyric events to see them here</source>
-        <translation type="unfinished"></translation>
+        <translation>没有歌词 — 添加文本或歌词事件即可在此查看</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -7391,19 +7422,19 @@ Press = phrase starts    Release = phrase ends</source>
     </message>
     <message>
         <source>Edit Lyric Block</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑歌词块</translation>
     </message>
     <message>
         <source>Delete Lyric Blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>删除歌词块</translation>
     </message>
     <message>
         <source>Split Lyric Block</source>
-        <translation type="unfinished"></translation>
+        <translation>拆分歌词块</translation>
     </message>
     <message>
         <source>Merge Lyric Blocks</source>
-        <translation type="unfinished"></translation>
+        <translation>合并歌词块</translation>
     </message>
 </context>
 <context>
@@ -9751,50 +9782,50 @@ Check that SoundFonts are loaded and the output path is writable.</source>
     <message numerus="yes">
         <source>%n pending review</source>
         <comment>live session status: hunks waiting for review</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个待审阅</numerusform>
         </translation>
     </message>
     <message>
         <source>🎩 PRESENTING</source>
-        <translation type="unfinished"></translation>
+        <translation>🎩 正在演示</translation>
     </message>
     <message>
         <source>👀 Watching %1</source>
-        <translation type="unfinished"></translation>
+        <translation>👀 正在观看 %1</translation>
     </message>
     <message>
         <source>%1  •  %2</source>
         <comment>live session status: two parts of the label</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1  •  %2</translation>
     </message>
     <message numerus="yes">
         <source>%1: hosting (%2) — %n peer(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1：主持中（%2）— %n 个对端</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Only the first of the %n files opens.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个文件中只打开第一个。</numerusform>
         </translation>
     </message>
     <message>
         <source>The editor opens MIDI files (.mid, .midi, .kar), Guitar Pro, MusicXML, MuseScore, MML and SID files, and recordings for Transcribe.</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑器可打开 MIDI 文件（.mid、.midi、.kar）、Guitar Pro、MusicXML、MuseScore、MML 和 SID 文件，以及供「转录」使用的录音。</translation>
     </message>
     <message>
         <source>The editor opens MIDI files (.mid, .midi, .kar), Guitar Pro, MusicXML, MuseScore, MML and SID files.</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑器可打开 MIDI 文件（.mid、.midi、.kar）、Guitar Pro、MusicXML、MuseScore、MML 和 SID 文件。</translation>
     </message>
     <message>
         <source>%1 v%2 - Untitled Document[*]</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 v%2 - 未命名文档[*]</translation>
     </message>
     <message>
         <source>The file [%1] does not exist!</source>
-        <translation type="unfinished"></translation>
+        <translation>文件 [%1] 不存在！</translation>
     </message>
     <message>
         <source>Track %1: %2</source>
@@ -9802,61 +9833,61 @@ Check that SoundFonts are loaded and the output path is writable.</source>
     </message>
     <message>
         <source>Track name (Track %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>轨道名称（轨道 %1）</translation>
     </message>
     <message>
         <source>Split %1 into %2 (%3 moved)</source>
         <comment>split channels: channels, tracks, events</comment>
-        <translation type="unfinished"></translation>
+        <translation>将 %1 拆分为 %2（移动 %3）</translation>
     </message>
     <message numerus="yes">
         <source>%n channel(s)</source>
         <comment>Split %1 into %2 (%3 moved)</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个通道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n track(s)</source>
         <comment>Split %1 into %2 (%3 moved)</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n event(s)</source>
         <comment>Split %1 into %2 (%3 moved)</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个事件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n percussion track(s)</source>
         <comment>FFXIV drum split: created ...</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条打击乐轨道</numerusform>
         </translation>
     </message>
     <message>
         <source>FFXIV drum split: created %1</source>
-        <translation type="unfinished"></translation>
+        <translation>FFXIV 鼓组拆分：已创建 %1</translation>
     </message>
     <message numerus="yes">
         <source>FFXIV drum split: created %1, moved %n overlapping note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>FFXIV 鼓组拆分：已创建 %1，移动 %n 个重叠音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>FFXIV drum split: created %1, removed %n overlapping note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>FFXIV 鼓组拆分：已创建 %1，移除 %n 个重叠音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Raw peak %1/16 voices in %n overflow range(s) - more notes sound at once than the game mixes; Auto-Fit can thin them</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>原始峰值 %1/16 声部，%n 个溢出区间 — 同时发声的音符数超过游戏混音能力；「自动适配」可精简它们</numerusform>
         </translation>
     </message>
     <message>
@@ -9865,143 +9896,144 @@ Check that SoundFonts are loaded and the output path is writable.</source>
     </message>
     <message numerus="yes">
         <source>Spread %n event(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>分散 %n 个事件</numerusform>
         </translation>
     </message>
     <message>
         <source>Note: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>注意：%1</translation>
     </message>
     <message numerus="yes">
         <source>Stripped hunk data from %n commit(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已从 %n 个提交中剥离差异块数据。</numerusform>
         </translation>
     </message>
     <message>
         <source>%1th note</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 分音符</translation>
     </message>
     <message>
         <source>Toggle MidiPilot AI assistant panel (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>切换 MidiPilot AI 助手面板（%1）</translation>
     </message>
     <message>
         <source>Toggle the MidiPilot dock - the AI chat and the Song Plan, MidiCreator, Transcribe and Monitor tabs (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>切换 MidiPilot 停靠面板 — AI 对话以及歌曲规划、MidiCreator、转录和监视器标签页（%1）</translation>
     </message>
     <message numerus="yes">
         <source>Would keep &lt;b&gt;%1&lt;/b&gt; of %Ln event(s) (removing %2). Largest timing shift anywhere in the piece: %L3 ms, end of the file: %L4 ms.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>将保留 %Ln 个事件中的 &lt;b&gt;%1&lt;/b&gt; 个（移除 %2）。全曲最大时值偏移：%L3 毫秒，文件末尾：%L4 毫秒。</numerusform>
         </translation>
     </message>
     <message>
         <source>This tempo map has already been thinned in this session and sits %L1 ms away from the file as opened - the figures above count from there, not from now.</source>
-        <translation type="unfinished"></translation>
+        <translation>此速度映射在本次会话中已被精简过，与打开时的文件相比偏移了 %L1 毫秒 — 上述数字是从那时算起，而不是从现在算起。</translation>
     </message>
     <message>
         <source>The piece is already further away than %L1 ms and the earlier thinning cannot be taken back from here - undo it first if the timing has to stay closer than that.</source>
-        <translation type="unfinished"></translation>
+        <translation>这首曲子已偏离超过 %L1 毫秒，之前的精简无法从这里撤回 — 如果时值必须保持更接近，请先撤销它。</translation>
     </message>
     <message numerus="yes">
         <source>Tempo map thinned: %1 -&gt; %Ln event(s), largest timing shift %L2 ms from the file as opened.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>速度映射已精简：%1 -&gt; %Ln 个事件，与打开时的文件相比最大时值偏移 %L2 毫秒。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Imported %n lyric block(s) from SRT file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已从 SRT 文件导入 %n 个歌词块。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Imported %n lyric phrase(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已导入 %n 个歌词乐句。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Exported %n lyric block(s) to SRT file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将 %n 个歌词块导出到 SRT 文件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Imported %n lyric block(s) from LRC file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已从 LRC 文件导入 %n 个歌词块。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Exported %n lyric block(s) to LRC file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将 %n 个歌词块导出到 LRC 文件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Exported %n part(s) to MusicXML: %1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将 %n 个声部导出为 MusicXML：%1</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Embedded %n lyric event(s) into the MIDI file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将 %n 个歌词事件嵌入 MIDI 文件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Are you sure you want to remove all %n lyric block(s)?
 This action can be undone with Ctrl+Z.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>确定要移除全部 %n 个歌词块吗？
+此操作可用 Ctrl+Z 撤销。</numerusform>
         </translation>
     </message>
     <message>
         <source>Remove all events from channel %1</source>
-        <translation type="unfinished"></translation>
+        <translation>移除通道 %1 的所有事件</translation>
     </message>
     <message>
         <source>Move selected events to channel %1</source>
-        <translation type="unfinished"></translation>
+        <translation>将选中事件移动到通道 %1</translation>
     </message>
     <message>
         <source>Move selected events to track %1</source>
-        <translation type="unfinished"></translation>
+        <translation>将选中事件移动到轨道 %1</translation>
     </message>
     <message numerus="yes">
         <source>This file&apos;s tempo map holds &lt;b&gt;%Ln&lt;/b&gt; tempo event(s). Thinning keeps the events that carry the timing and drops the rest, so the music stays where it is while the editor and the game have far less to read. The timing shift is counted from the file as it was opened, so running this tool a second time cannot move the music twice.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>此文件的速度映射包含 &lt;b&gt;%Ln&lt;/b&gt; 个速度事件。精简会保留承载时值的事件并丢弃其余事件，因此音乐位置保持不变，而编辑器和游戏需要读取的内容大大减少。时值偏移以打开时的文件为基准计算，所以第二次运行此工具不会让音乐再次移动。</numerusform>
         </translation>
     </message>
     <message>
         <source>Monitor</source>
         <comment>tab name: the resource monitor</comment>
-        <translation type="unfinished">监视器</translation>
+        <translation>监视器</translation>
     </message>
     <message>
         <source>Sync</source>
         <comment>toggle: this view follows the left one</comment>
-        <translation type="unfinished"></translation>
+        <translation>同步</translation>
     </message>
     <message>
         <source>Split</source>
         <comment>verb: split the editor area</comment>
-        <translation type="unfinished">拆分</translation>
+        <translation>拆分</translation>
     </message>
     <message>
         <source>Clone</source>
         <comment>verb: duplicate the document into a new tab</comment>
-        <translation type="unfinished"></translation>
+        <translation>克隆</translation>
     </message>
     <message>
         <source>Thin</source>
         <comment>verb: thin out the tempo map</comment>
-        <translation type="unfinished"></translation>
+        <translation>精简</translation>
     </message>
     <message>
         <source>Single mode</source>
@@ -10018,205 +10050,205 @@ This action can be undone with Ctrl+Z.</source>
     <message>
         <source>Action not yet implemented: %1</source>
         <extracomment>%1 = the identifier of an unknown toolbar action</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>操作尚未实现：%1</translation>
     </message>
     <message>
         <source>● LIVE</source>
         <comment>live session status</comment>
-        <translation type="unfinished"></translation>
+        <translation>● 实时</translation>
     </message>
     <message>
         <source>● LIVE [%1]</source>
         <comment>live session status; %1 = Local or Online</comment>
-        <translation type="unfinished"></translation>
+        <translation>● 实时 [%1]</translation>
     </message>
     <message>
         <source>Music Files (%1 %2 %3 %4 %5 %6);;MIDI Files (%1);;Guitar Pro Files (%2);;MML Files (%3);;MusicXML Files (%4);;MuseScore Files (%5);;C64 SID Files (%6);;All Files (*)</source>
         <extracomment>the file type list of the Open dialog: names before the brackets, &quot;;;&quot; between the types; %1-%6 = the file patterns</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>音乐文件 (%1 %2 %3 %4 %5 %6);;MIDI 文件 (%1);;Guitar Pro 文件 (%2);;MML 文件 (%3);;MusicXML 文件 (%4);;MuseScore 文件 (%5);;C64 SID 文件 (%6);;所有文件 (*)</translation>
     </message>
     <message>
         <source>Success</source>
         <comment>Fix X|V Channels result: heading</comment>
-        <translation type="unfinished"></translation>
+        <translation>成功</translation>
     </message>
     <message>
         <source>Mode:</source>
         <comment>Fix X|V Channels result</comment>
-        <translation type="unfinished"></translation>
+        <translation>模式：</translation>
     </message>
     <message>
         <source>Tracks processed:</source>
         <comment>Fix X|V Channels result</comment>
-        <translation type="unfinished"></translation>
+        <translation>已处理轨道：</translation>
     </message>
     <message>
         <source>Track</source>
         <comment>Fix X|V Channels result: column</comment>
-        <translation type="unfinished">轨道</translation>
+        <translation>轨道</translation>
     </message>
     <message>
         <source>Instrument</source>
         <comment>Fix X|V Channels result: column</comment>
-        <translation type="unfinished"></translation>
+        <translation>乐器</translation>
     </message>
     <message>
         <source>Channel</source>
         <comment>Fix X|V Channels result: column</comment>
-        <translation type="unfinished">通道</translation>
+        <translation>通道</translation>
     </message>
     <message>
         <source>Program</source>
         <comment>Fix X|V Channels result: column</comment>
-        <translation type="unfinished">音色</translation>
+        <translation>音色</translation>
     </message>
     <message numerus="yes">
         <source>Removed &lt;b&gt;%n&lt;/b&gt; old program change(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已移除 &lt;b&gt;%n&lt;/b&gt; 个旧音色切换事件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Removed &lt;b&gt;%n&lt;/b&gt; controller, pitch bend and aftertouch event(s) - FFXIV ignores them</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已移除 &lt;b&gt;%n&lt;/b&gt; 个控制器、弯音和触后事件 — FFXIV 会忽略它们</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Removed &lt;b&gt;%n&lt;/b&gt; SysEx message(s) - FFXIV ignores them</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已移除 &lt;b&gt;%n&lt;/b&gt; 条 SysEx 消息 — FFXIV 会忽略它们</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Moved the notes of &lt;b&gt;%n&lt;/b&gt; track(s) off guitar channels:</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将 &lt;b&gt;%n&lt;/b&gt; 条轨道的音符移出吉他通道：</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>T%1 %2: %n note(s) &amp;rarr; CH%3 (new channel, was CH%4)</source>
         <extracomment>T = track, CH = channel; %1 = track number, %2 = track name, %3/%4 = channels</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>T%1 %2：%n 个音符 &amp;rarr; CH%3（新通道，原为 CH%4）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>T%1 %2: %n note(s) &amp;rarr; CH%3</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>T%1 %2：%n 个音符 &amp;rarr; CH%3</numerusform>
         </translation>
     </message>
     <message>
         <source>No free channel left for these tracks - they still play on a guitar channel:</source>
-        <translation type="unfinished"></translation>
+        <translation>这些轨道没有剩余的空闲通道 — 它们仍在吉他通道上播放：</translation>
     </message>
     <message numerus="yes">
         <source>T%1 %2: %n note(s) on CH%3</source>
         <extracomment>T = track, CH = channel; %1 = track number, %2 = track name, %3 = channel</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>T%1 %2：%n 个音符位于 CH%3</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Inserted &lt;b&gt;%n&lt;/b&gt; mid-song guitar switch(es)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已插入 &lt;b&gt;%n&lt;/b&gt; 个曲中吉他切换</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Set the velocity of &lt;b&gt;%n&lt;/b&gt; note(s) to 127</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将 &lt;b&gt;%n&lt;/b&gt; 个音符的力度设为 127</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Renamed &lt;b&gt;%n&lt;/b&gt; track(s):</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已重命名 &lt;b&gt;%n&lt;/b&gt; 条轨道：</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Program taken from the track name on &lt;b&gt;%n&lt;/b&gt; channel(s):</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已根据轨道名称在 &lt;b&gt;%n&lt;/b&gt; 个通道上设置音色：</numerusform>
         </translation>
     </message>
     <message>
         <source>T%1 %2 &amp;rarr; CH%3 program %4</source>
         <extracomment>T = track, CH = channel; %1 = track number, %2 = track name, %3 = channel, %4 = program number</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>T%1 %2 &amp;rarr; CH%3 音色 %4</translation>
     </message>
     <message>
         <source>Guitar notes on a channel without a guitar program - no switch was written for them; move them onto a guitar channel:</source>
-        <translation type="unfinished"></translation>
+        <translation>吉他音符位于没有吉他音色的通道上 — 未为它们写入切换；请将它们移到吉他通道：</translation>
     </message>
     <message numerus="yes">
         <source>T%1 %2: %n note(s) on CH%3 (%4)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>T%1 %2：%n 个音符位于 CH%3（%4）</numerusform>
         </translation>
     </message>
     <message>
         <source>Press Ctrl+Z to undo all changes.</source>
-        <translation type="unfinished"></translation>
+        <translation>按 Ctrl+Z 撤销所有更改。</translation>
     </message>
     <message>
         <source>Select all events from channel %1</source>
-        <translation type="unfinished"></translation>
+        <translation>选择通道 %1 的所有事件</translation>
     </message>
     <message>
         <source>Select all events from track %1</source>
-        <translation type="unfinished"></translation>
+        <translation>选择轨道 %1 的所有事件</translation>
     </message>
     <message>
         <source>M:%1 B:%2 | T:%3</source>
         <comment>status bar: measure, beat, tick</comment>
-        <translation type="unfinished"></translation>
+        <translation>M:%1 B:%2 | T:%3</translation>
     </message>
     <message numerus="yes">
         <source>%n event(s)</source>
         <comment>status bar: the selected events</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个事件</numerusform>
         </translation>
     </message>
     <message>
         <source>Import Lyrics (LRC)</source>
-        <translation type="unfinished"></translation>
+        <translation>导入歌词（LRC）</translation>
     </message>
     <message>
         <source>%1 (Drums)</source>
         <comment>a channel in a menu: the drum channel</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1（鼓组）</translation>
     </message>
     <message numerus="yes">
         <source>All %n of them were GM/GS/XG resets that switched every channel to piano in playback</source>
         <extracomment>the line below &quot;Removed N SysEx messages&quot;: every removed message was a reset</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>全部 %n 个都是 GM/GS/XG 重置，会在播放时把所有通道切换为钢琴</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n of them were GM/GS/XG resets that switched every channel to piano in playback</source>
         <extracomment>the line below &quot;Removed N SysEx messages&quot;: %n of those messages were resets</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>其中 %n 个是 GM/GS/XG 重置，会在播放时把所有通道切换为钢琴</numerusform>
         </translation>
     </message>
     <message>
         <source>Play / Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>播放 / 停止</translation>
     </message>
     <message>
         <source>%1 cloned %2 into a new tab</source>
         <extracomment>%1 = MidiPilot or the MCP client, %2 = the title of the duplicated document</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 已将 %2 克隆到新标签页</translation>
     </message>
     <message>
         <source>%1 (%2)</source>
         <extracomment>A peer name that occurs more than once in the list; %1 = the name, %2 = a running number</extracomment>
-        <translation type="unfinished">%1（%2）</translation>
+        <translation>%1（%2）</translation>
     </message>
 </context>
 <context>
@@ -10375,12 +10407,12 @@ This action can be undone with Ctrl+Z.</source>
     </message>
     <message>
         <source>Measure %1</source>
-        <translation type="unfinished"></translation>
+        <translation>第 %1 小节</translation>
     </message>
     <message>
         <source>%1 (Drums)</source>
         <comment>a channel in a menu: the drum channel</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1（鼓组）</translation>
     </message>
 </context>
 <context>
@@ -10398,19 +10430,19 @@ This action can be undone with Ctrl+Z.</source>
     <name>MeasureTool</name>
     <message>
         <source>Insert Measures</source>
-        <translation type="unfinished"></translation>
+        <translation>插入小节</translation>
     </message>
     <message>
         <source>Number of measures:</source>
-        <translation type="unfinished"></translation>
+        <translation>小节数：</translation>
     </message>
     <message>
         <source>Insert measures</source>
-        <translation type="unfinished"></translation>
+        <translation>插入小节</translation>
     </message>
     <message>
         <source>Remove measures</source>
-        <translation type="unfinished"></translation>
+        <translation>移除小节</translation>
     </message>
 </context>
 <context>
@@ -10521,14 +10553,14 @@ This action can be undone with Ctrl+Z.</source>
     </message>
     <message numerus="yes">
         <source>Downloading %n variant(s)...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在下载 %n 个变体…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 of %n variant(s) could not be downloaded (%2) - the other %3 are kept.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个变体中有 %1 个无法下载（%2）— 其余 %3 个已保留。</numerusform>
         </translation>
     </message>
 </context>
@@ -11010,1208 +11042,1208 @@ The GPU quota of your Hugging Face account is used up for now.</source>
     </message>
     <message numerus="yes">
         <source>Configuration read: %n model(s), %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已读取配置：%n 个模型，%1。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n instrument(s)</source>
         <comment>Configuration read: %n model(s), %1.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 种乐器</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>The %n selected note(s) get new pitches; Orpheus hears %1 before them and everything that plays along.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>选中的 %n 个音符将获得新音高；Orpheus 会听到它们之前的 %1 以及同时演奏的一切。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>Orpheus hears %1 before them</comment>
         <extracomment>inserted as %1 into &quot;The %n selected note(s) get new pitches; Orpheus hears %1 before them and everything that plays along.&quot;</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>The %n selected note(s) are the prompt; the model continues after them.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>选中的 %n 个音符是提示；模型会在它们之后续写。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Cursor in bar %1: the %n bar(s) before it are the prompt (move the cursor or right-click the ruler to choose the position).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>光标位于第 %1 小节：其之前的 %n 小节作为提示（移动光标或右键点击标尺以选择位置）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 of max. %n instrument(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>最多 %n 种乐器，当前 %1 种</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>At most %n instrument(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>最多 %n 种乐器。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>The prompt was shortened by %n bar(s) to fit the model.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>为适应模型，提示已缩短 %n 小节。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Only %1 of the %n selected note(s) reach the model: the selection is longer than one run reads, so the first %2 keep their pitches. Select fewer bars to re-pitch them too.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>选中的 %n 个音符中只有 %1 个进入模型：选区长度超过单次运行读取的范围，因此前 %2 个保留原音高。请选择更少的小节以便也重新音高它们。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>The model hears %n bar(s) less before the selection than asked for: more did not fit into one run.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>模型在选区之前听到的小节比要求的少 %n 小节：再多就无法装入单次运行。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Job #%1 (%2) is done: %n variant(s) - choose it in the job list to see them.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>任务 #%1（%2）已完成：%n 个变体 — 在任务列表中选择它即可查看。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Job #%1: %n variant(s) in %2 s (seed %3) with %4.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>任务 #%1：%n 个变体，用时 %2 秒（种子 %3），使用 %4。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Job #%1: %n variant(s) in %2 s with %3.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>任务 #%1：%n 个变体，用时 %2 秒，使用 %3。</numerusform>
         </translation>
     </message>
     <message>
         <source>Started by %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>由 %1 发起。</translation>
     </message>
     <message>
         <source>Insert one into the source (Ctrl+Z removes it again) or open it as a tab.</source>
-        <translation type="unfinished"></translation>
+        <translation>将一个插入源文档（Ctrl+Z 可再次移除），或作为新标签页打开。</translation>
     </message>
     <message>
         <source>Apply one to the source (Ctrl+Z restores the pitches) or open it as a tab to listen.</source>
-        <translation type="unfinished"></translation>
+        <translation>将一个应用到源文档（Ctrl+Z 可恢复音高），或作为标签页打开以试听。</translation>
     </message>
     <message>
         <source>Open one as a tab.</source>
-        <translation type="unfinished"></translation>
+        <translation>将一个作为标签页打开。</translation>
     </message>
     <message numerus="yes">
         <source>v%1 - %2 of %n pitch(es) changed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>v%1 — %n 个音高中的 %2 个已更改</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>v%1 - %n new note(s), bars %2-%3</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>v%1 — %n 个新音符，第 %2-%3 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>v%1 - %n note(s), bars %2-%3</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>v%1 — %n 个音符，第 %2-%3 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>v%1 - %n new note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>v%1 — %n 个新音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>v%1 - %n note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>v%1 — %n 个音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n variant(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个变体</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Applied v%1: %n note(s) got new pitches. Ctrl+Z restores them in one step.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已应用 v%1：%n 个音符获得了新音高。按一次 Ctrl+Z 即可全部恢复。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n note(s) were changed or removed since and were left alone.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>此后有 %n 个音符被更改或移除，已保持不动。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>into %1 and %n new track(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>写入 %1 并新建 %n 条轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>in %n new track(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>新建 %n 条轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Inserted v%1: %n note(s) %2, bars %3-%4. Ctrl+Z removes them in one step.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已插入 v%1：%n 个音符 %2，第 %3-%4 小节。按一次 Ctrl+Z 即可全部移除。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n note(s) on instruments the prompt does not have were left out.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已略去提示中没有的乐器上的 %n 个音符。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n note(s) were left out: a note of the same key starts there already.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已略去 %n 个音符：相同键位处已有音符开始。</numerusform>
         </translation>
     </message>
     <message>
         <source>Space: %1 - the first run wakes it up (can take a minute)</source>
-        <translation type="unfinished"></translation>
+        <translation>Space：%1 — 首次运行会将其唤醒（可能需要一分钟）</translation>
     </message>
     <message>
         <source>Space: %1 - the owner has paused it, generation is not possible</source>
-        <translation type="unfinished"></translation>
+        <translation>Space：%1 — 所有者已暂停它，无法生成</translation>
     </message>
     <message>
         <source>%1 %2</source>
         <comment>two sentences in a row</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2</translation>
     </message>
     <message>
         <source>The new part starts before bar %1, where the prompt ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>新部分从第 %1 小节之前开始，即提示结束的位置。</translation>
     </message>
 </context>
 <context>
     <name>MidiFile</name>
     <message>
         <source>undefined</source>
-        <translation type="unfinished"></translation>
+        <translation>未定义</translation>
     </message>
     <message>
         <source>File opened</source>
-        <translation type="unfinished"></translation>
+        <translation>已打开文件</translation>
     </message>
     <message>
         <source>Acoustic Grand Piano</source>
-        <translation type="unfinished"></translation>
+        <translation>原声大钢琴</translation>
     </message>
     <message>
         <source>Bright Acoustic Piano</source>
-        <translation type="unfinished"></translation>
+        <translation>亮音钢琴</translation>
     </message>
     <message>
         <source>Electric Grand Piano</source>
-        <translation type="unfinished"></translation>
+        <translation>电大钢琴</translation>
     </message>
     <message>
         <source>Honky-tonk Piano</source>
-        <translation type="unfinished"></translation>
+        <translation>酒吧钢琴</translation>
     </message>
     <message>
         <source>Electric Piano 1</source>
-        <translation type="unfinished"></translation>
+        <translation>电钢琴 1</translation>
     </message>
     <message>
         <source>Electric Piano 2</source>
-        <translation type="unfinished"></translation>
+        <translation>电钢琴 2</translation>
     </message>
     <message>
         <source>Harpsichord</source>
-        <translation type="unfinished"></translation>
+        <translation>羽管键琴</translation>
     </message>
     <message>
         <source>Clavinet (Clavi)</source>
-        <translation type="unfinished"></translation>
+        <translation>击弦古钢琴（Clavinet）</translation>
     </message>
     <message>
         <source>Celesta</source>
-        <translation type="unfinished"></translation>
+        <translation>钢片琴</translation>
     </message>
     <message>
         <source>Glockenspiel</source>
-        <translation type="unfinished"></translation>
+        <translation>钟琴</translation>
     </message>
     <message>
         <source>Music Box</source>
-        <translation type="unfinished"></translation>
+        <translation>音乐盒</translation>
     </message>
     <message>
         <source>Vibraphone</source>
-        <translation type="unfinished"></translation>
+        <translation>颤音琴</translation>
     </message>
     <message>
         <source>Marimba</source>
-        <translation type="unfinished"></translation>
+        <translation>马林巴</translation>
     </message>
     <message>
         <source>Xylophone</source>
-        <translation type="unfinished"></translation>
+        <translation>木琴</translation>
     </message>
     <message>
         <source>Tubular Bells</source>
-        <translation type="unfinished"></translation>
+        <translation>管钟</translation>
     </message>
     <message>
         <source>Dulcimer</source>
-        <translation type="unfinished"></translation>
+        <translation>扬琴</translation>
     </message>
     <message>
         <source>Drawbar Organ</source>
-        <translation type="unfinished"></translation>
+        <translation>拉杆风琴</translation>
     </message>
     <message>
         <source>Percussive Organ</source>
-        <translation type="unfinished"></translation>
+        <translation>打击风琴</translation>
     </message>
     <message>
         <source>Rock Organ</source>
-        <translation type="unfinished"></translation>
+        <translation>摇滚风琴</translation>
     </message>
     <message>
         <source>Church Organ</source>
-        <translation type="unfinished"></translation>
+        <translation>教堂风琴</translation>
     </message>
     <message>
         <source>Reed Organ</source>
-        <translation type="unfinished"></translation>
+        <translation>簧风琴</translation>
     </message>
     <message>
         <source>Accordion</source>
-        <translation type="unfinished"></translation>
+        <translation>手风琴</translation>
     </message>
     <message>
         <source>Harmonica</source>
-        <translation type="unfinished"></translation>
+        <translation>口琴</translation>
     </message>
     <message>
         <source>Tango Accordion</source>
-        <translation type="unfinished"></translation>
+        <translation>探戈手风琴</translation>
     </message>
     <message>
         <source>Acoustic Guitar (nylon)</source>
-        <translation type="unfinished"></translation>
+        <translation>原声吉他（尼龙弦）</translation>
     </message>
     <message>
         <source>Acoustic Guitar (steel)</source>
-        <translation type="unfinished"></translation>
+        <translation>原声吉他（钢弦）</translation>
     </message>
     <message>
         <source>Electric Guitar (jazz)</source>
-        <translation type="unfinished"></translation>
+        <translation>电吉他（爵士）</translation>
     </message>
     <message>
         <source>Electric Guitar (clean)</source>
-        <translation type="unfinished"></translation>
+        <translation>电吉他（清音）</translation>
     </message>
     <message>
         <source>Electric Guitar (muted)</source>
-        <translation type="unfinished"></translation>
+        <translation>电吉他（闷音）</translation>
     </message>
     <message>
         <source>Overdriven Guitar</source>
-        <translation type="unfinished"></translation>
+        <translation>过载吉他</translation>
     </message>
     <message>
         <source>Distortion Guitar</source>
-        <translation type="unfinished"></translation>
+        <translation>失真吉他</translation>
     </message>
     <message>
         <source>Guitar harmonics</source>
-        <translation type="unfinished"></translation>
+        <translation>吉他泛音</translation>
     </message>
     <message>
         <source>Acoustic Bass</source>
-        <translation type="unfinished"></translation>
+        <translation>原声贝斯</translation>
     </message>
     <message>
         <source>Electric Bass (finger)</source>
-        <translation type="unfinished"></translation>
+        <translation>电贝斯（指弹）</translation>
     </message>
     <message>
         <source>Electric Bass (pick)</source>
-        <translation type="unfinished"></translation>
+        <translation>电贝斯（拨片）</translation>
     </message>
     <message>
         <source>Fretless Bass</source>
-        <translation type="unfinished"></translation>
+        <translation>无品贝斯</translation>
     </message>
     <message>
         <source>Slap Bass 1</source>
-        <translation type="unfinished"></translation>
+        <translation>击勾贝斯 1</translation>
     </message>
     <message>
         <source>Slap Bass 2</source>
-        <translation type="unfinished"></translation>
+        <translation>击勾贝斯 2</translation>
     </message>
     <message>
         <source>Synth Bass 1</source>
-        <translation type="unfinished"></translation>
+        <translation>合成贝斯 1</translation>
     </message>
     <message>
         <source>Synth Bass 2</source>
-        <translation type="unfinished"></translation>
+        <translation>合成贝斯 2</translation>
     </message>
     <message>
         <source>Violin</source>
-        <translation type="unfinished"></translation>
+        <translation>小提琴</translation>
     </message>
     <message>
         <source>Viola</source>
-        <translation type="unfinished"></translation>
+        <translation>中提琴</translation>
     </message>
     <message>
         <source>Cello</source>
-        <translation type="unfinished"></translation>
+        <translation>大提琴</translation>
     </message>
     <message>
         <source>Contrabass</source>
-        <translation type="unfinished"></translation>
+        <translation>低音提琴</translation>
     </message>
     <message>
         <source>Tremolo Strings</source>
-        <translation type="unfinished"></translation>
+        <translation>震音弦乐</translation>
     </message>
     <message>
         <source>Pizzicato Strings</source>
-        <translation type="unfinished"></translation>
+        <translation>拨弦弦乐</translation>
     </message>
     <message>
         <source>Orchestral Harp</source>
-        <translation type="unfinished"></translation>
+        <translation>管弦竖琴</translation>
     </message>
     <message>
         <source>Timpani</source>
-        <translation type="unfinished"></translation>
+        <translation>定音鼓</translation>
     </message>
     <message>
         <source>String Ensemble 1</source>
-        <translation type="unfinished"></translation>
+        <translation>弦乐合奏 1</translation>
     </message>
     <message>
         <source>String Ensemble 2</source>
-        <translation type="unfinished"></translation>
+        <translation>弦乐合奏 2</translation>
     </message>
     <message>
         <source>Synth Strings 1</source>
-        <translation type="unfinished"></translation>
+        <translation>合成弦乐 1</translation>
     </message>
     <message>
         <source>Synth Strings 2</source>
-        <translation type="unfinished"></translation>
+        <translation>合成弦乐 2</translation>
     </message>
     <message>
         <source>Choir Aahs</source>
-        <translation type="unfinished"></translation>
+        <translation>合唱“啊”</translation>
     </message>
     <message>
         <source>Voice Oohs</source>
-        <translation type="unfinished"></translation>
+        <translation>人声“哦”</translation>
     </message>
     <message>
         <source>Synth Choir</source>
-        <translation type="unfinished"></translation>
+        <translation>合成合唱</translation>
     </message>
     <message>
         <source>Orchestra Hit</source>
-        <translation type="unfinished"></translation>
+        <translation>管弦乐重击</translation>
     </message>
     <message>
         <source>Trumpet</source>
-        <translation type="unfinished"></translation>
+        <translation>小号</translation>
     </message>
     <message>
         <source>Trombone</source>
-        <translation type="unfinished"></translation>
+        <translation>长号</translation>
     </message>
     <message>
         <source>Tuba</source>
-        <translation type="unfinished"></translation>
+        <translation>大号</translation>
     </message>
     <message>
         <source>Muted Trumpet</source>
-        <translation type="unfinished"></translation>
+        <translation>弱音小号</translation>
     </message>
     <message>
         <source>French Horn</source>
-        <translation type="unfinished"></translation>
+        <translation>圆号</translation>
     </message>
     <message>
         <source>Brass Section</source>
-        <translation type="unfinished"></translation>
+        <translation>铜管组</translation>
     </message>
     <message>
         <source>Synth Brass 1</source>
-        <translation type="unfinished"></translation>
+        <translation>合成铜管 1</translation>
     </message>
     <message>
         <source>Synth Brass 2</source>
-        <translation type="unfinished"></translation>
+        <translation>合成铜管 2</translation>
     </message>
     <message>
         <source>Soprano Sax</source>
-        <translation type="unfinished"></translation>
+        <translation>高音萨克斯</translation>
     </message>
     <message>
         <source>Alto Sax</source>
-        <translation type="unfinished"></translation>
+        <translation>中音萨克斯</translation>
     </message>
     <message>
         <source>Tenor Sax</source>
-        <translation type="unfinished"></translation>
+        <translation>次中音萨克斯</translation>
     </message>
     <message>
         <source>Baritone Sax</source>
-        <translation type="unfinished"></translation>
+        <translation>上低音萨克斯</translation>
     </message>
     <message>
         <source>Oboe</source>
-        <translation type="unfinished"></translation>
+        <translation>双簧管</translation>
     </message>
     <message>
         <source>English Horn</source>
-        <translation type="unfinished"></translation>
+        <translation>英国管</translation>
     </message>
     <message>
         <source>Bassoon</source>
-        <translation type="unfinished"></translation>
+        <translation>巴松管</translation>
     </message>
     <message>
         <source>Clarinet</source>
-        <translation type="unfinished"></translation>
+        <translation>单簧管</translation>
     </message>
     <message>
         <source>Piccolo</source>
-        <translation type="unfinished"></translation>
+        <translation>短笛</translation>
     </message>
     <message>
         <source>Flute</source>
-        <translation type="unfinished"></translation>
+        <translation>长笛</translation>
     </message>
     <message>
         <source>Recorder</source>
-        <translation type="unfinished"></translation>
+        <translation>竖笛</translation>
     </message>
     <message>
         <source>Pan Flute</source>
-        <translation type="unfinished"></translation>
+        <translation>排箫</translation>
     </message>
     <message>
         <source>Blown Bottle</source>
-        <translation type="unfinished"></translation>
+        <translation>吹瓶</translation>
     </message>
     <message>
         <source>Shakuhachi</source>
-        <translation type="unfinished"></translation>
+        <translation>尺八</translation>
     </message>
     <message>
         <source>Whistle</source>
-        <translation type="unfinished"></translation>
+        <translation>口哨</translation>
     </message>
     <message>
         <source>Ocarina</source>
-        <translation type="unfinished"></translation>
+        <translation>陶笛</translation>
     </message>
     <message>
         <source>Lead 1 (square)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 1（方波）</translation>
     </message>
     <message>
         <source>Lead 2 (sawtooth)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 2（锯齿波）</translation>
     </message>
     <message>
         <source>Lead 3 (calliope)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 3（汽笛风琴）</translation>
     </message>
     <message>
         <source>Lead 4 (chiff)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 4（气声）</translation>
     </message>
     <message>
         <source>Lead 5 (charang)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 5（查朗格）</translation>
     </message>
     <message>
         <source>Lead 6 (voice)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 6（人声）</translation>
     </message>
     <message>
         <source>Lead 7 (fifths)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 7（五度）</translation>
     </message>
     <message>
         <source>Lead 8 (bass + lead)</source>
-        <translation type="unfinished"></translation>
+        <translation>主音 8（贝斯+主音）</translation>
     </message>
     <message>
         <source>Pad 1 (new age)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 1（新世纪）</translation>
     </message>
     <message>
         <source>Pad 2 (warm)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 2（温暖）</translation>
     </message>
     <message>
         <source>Pad 3 (polysynth)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 3（复音合成）</translation>
     </message>
     <message>
         <source>Pad 4 (choir)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 4（合唱）</translation>
     </message>
     <message>
         <source>Pad 5 (bowed)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 5（拉弦）</translation>
     </message>
     <message>
         <source>Pad 6 (metallic)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 6（金属）</translation>
     </message>
     <message>
         <source>Pad 7 (halo)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 7（光环）</translation>
     </message>
     <message>
         <source>Pad 8 (sweep)</source>
-        <translation type="unfinished"></translation>
+        <translation>铺底 8（扫弦）</translation>
     </message>
     <message>
         <source>FX 1 (rain)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 1（雨声）</translation>
     </message>
     <message>
         <source>FX 2 (soundtrack)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 2（原声带）</translation>
     </message>
     <message>
         <source>FX 3 (crystal)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 3（水晶）</translation>
     </message>
     <message>
         <source>FX 4 (atmosphere)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 4（氛围）</translation>
     </message>
     <message>
         <source>FX 5 (brightness)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 5（明亮）</translation>
     </message>
     <message>
         <source>FX 6 (goblins)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 6（妖灵）</translation>
     </message>
     <message>
         <source>FX 7 (echoes)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 7（回声）</translation>
     </message>
     <message>
         <source>FX 8 (sci-fi)</source>
-        <translation type="unfinished"></translation>
+        <translation>音效 8（科幻）</translation>
     </message>
     <message>
         <source>Sitar</source>
-        <translation type="unfinished"></translation>
+        <translation>西塔琴</translation>
     </message>
     <message>
         <source>Banjo</source>
-        <translation type="unfinished"></translation>
+        <translation>班卓琴</translation>
     </message>
     <message>
         <source>Shamisen</source>
-        <translation type="unfinished"></translation>
+        <translation>三味线</translation>
     </message>
     <message>
         <source>Koto</source>
-        <translation type="unfinished"></translation>
+        <translation>古筝</translation>
     </message>
     <message>
         <source>Kalimba</source>
-        <translation type="unfinished"></translation>
+        <translation>卡林巴</translation>
     </message>
     <message>
         <source>Bag pipe</source>
-        <translation type="unfinished"></translation>
+        <translation>风笛</translation>
     </message>
     <message>
         <source>Fiddle</source>
-        <translation type="unfinished"></translation>
+        <translation>提琴</translation>
     </message>
     <message>
         <source>Shanai</source>
-        <translation type="unfinished"></translation>
+        <translation>唢呐</translation>
     </message>
     <message>
         <source>Tinkle Bell</source>
-        <translation type="unfinished"></translation>
+        <translation>铃铛</translation>
     </message>
     <message>
         <source>Agogo</source>
-        <translation type="unfinished"></translation>
+        <translation>阿戈戈</translation>
     </message>
     <message>
         <source>Steel Drums</source>
-        <translation type="unfinished"></translation>
+        <translation>钢鼓</translation>
     </message>
     <message>
         <source>Woodblock</source>
-        <translation type="unfinished"></translation>
+        <translation>木鱼</translation>
     </message>
     <message>
         <source>Taiko Drum</source>
-        <translation type="unfinished"></translation>
+        <translation>太鼓</translation>
     </message>
     <message>
         <source>Melodic Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>旋律通鼓</translation>
     </message>
     <message>
         <source>Synth Drum</source>
-        <translation type="unfinished"></translation>
+        <translation>合成鼓</translation>
     </message>
     <message>
         <source>Reverse Cymbal</source>
-        <translation type="unfinished"></translation>
+        <translation>反向镲</translation>
     </message>
     <message>
         <source>Guitar Fret Noise</source>
-        <translation type="unfinished"></translation>
+        <translation>吉他品丝噪音</translation>
     </message>
     <message>
         <source>Breath Noise</source>
-        <translation type="unfinished"></translation>
+        <translation>呼吸噪音</translation>
     </message>
     <message>
         <source>Seashore</source>
-        <translation type="unfinished"></translation>
+        <translation>海浪</translation>
     </message>
     <message>
         <source>Bird Tweet</source>
-        <translation type="unfinished"></translation>
+        <translation>鸟鸣</translation>
     </message>
     <message>
         <source>Telephone Ring</source>
-        <translation type="unfinished"></translation>
+        <translation>电话铃</translation>
     </message>
     <message>
         <source>Helicopter</source>
-        <translation type="unfinished"></translation>
+        <translation>直升机</translation>
     </message>
     <message>
         <source>Applause</source>
-        <translation type="unfinished"></translation>
+        <translation>掌声</translation>
     </message>
     <message>
         <source>Gunshot</source>
-        <translation type="unfinished"></translation>
+        <translation>枪声</translation>
     </message>
     <message>
         <source>out of range</source>
-        <translation type="unfinished"></translation>
+        <translation>超出范围</translation>
     </message>
     <message>
         <source>Bank Select (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>音色库选择（MSB）</translation>
     </message>
     <message>
         <source>Modulation Wheel (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>调制轮（MSB）</translation>
     </message>
     <message>
         <source>Breath Controller (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>呼吸控制器（MSB）</translation>
     </message>
     <message>
         <source>Foot Controller (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>脚踏控制器（MSB）</translation>
     </message>
     <message>
         <source>Portamento Time (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>滑音时间（MSB）</translation>
     </message>
     <message>
         <source>Data Entry (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>数据输入（MSB）</translation>
     </message>
     <message>
         <source>Channel Volume (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通道音量（MSB）</translation>
     </message>
     <message>
         <source>Balance (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>平衡（MSB）</translation>
     </message>
     <message>
         <source>Pan (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>声像（MSB）</translation>
     </message>
     <message>
         <source>Expression (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>表情（MSB）</translation>
     </message>
     <message>
         <source>Effect Control 1 (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果控制 1（MSB）</translation>
     </message>
     <message>
         <source>Effect Control 2 (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果控制 2（MSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 1 (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 1（MSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 2 (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 2（MSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 3 (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 3（MSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 4 (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 4（MSB）</translation>
     </message>
     <message>
         <source>Bank Select (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>音色库选择（LSB）</translation>
     </message>
     <message>
         <source>Modulation Wheel (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>调制轮（LSB）</translation>
     </message>
     <message>
         <source>Breath Controller (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>呼吸控制器（LSB）</translation>
     </message>
     <message>
         <source>Foot Controller (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>脚踏控制器（LSB）</translation>
     </message>
     <message>
         <source>Portamento Time (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>滑音时间（LSB）</translation>
     </message>
     <message>
         <source>Channel Volume (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通道音量（LSB）</translation>
     </message>
     <message>
         <source>Balance (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>平衡（LSB）</translation>
     </message>
     <message>
         <source>Pan (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>声像（LSB）</translation>
     </message>
     <message>
         <source>Expression (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>表情（LSB）</translation>
     </message>
     <message>
         <source>Effect Control 1 (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果控制 1（LSB）</translation>
     </message>
     <message>
         <source>Effect Control 2 (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果控制 2（LSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 1 (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 1（LSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 2 (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 2（LSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 3 (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 3（LSB）</translation>
     </message>
     <message>
         <source>General Purpose Controller 4 (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 4（LSB）</translation>
     </message>
     <message>
         <source>Sustain Pedal</source>
-        <translation type="unfinished"></translation>
+        <translation>延音踏板</translation>
     </message>
     <message>
         <source>Portamento On/Off</source>
-        <translation type="unfinished"></translation>
+        <translation>滑音开/关</translation>
     </message>
     <message>
         <source>Sostenuto</source>
-        <translation type="unfinished"></translation>
+        <translation>持音踏板</translation>
     </message>
     <message>
         <source>Soft Pedal</source>
-        <translation type="unfinished"></translation>
+        <translation>弱音踏板</translation>
     </message>
     <message>
         <source>Legato Footswitch</source>
-        <translation type="unfinished"></translation>
+        <translation>连奏脚踏开关</translation>
     </message>
     <message>
         <source>Hold 2</source>
-        <translation type="unfinished"></translation>
+        <translation>保持 2</translation>
     </message>
     <message>
         <source>Sound Controller 1</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 1</translation>
     </message>
     <message>
         <source>Sound Controller 2</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 2</translation>
     </message>
     <message>
         <source>Sound Controller 3</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 3</translation>
     </message>
     <message>
         <source>Sound Controller 4</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 4</translation>
     </message>
     <message>
         <source>Sound Controller 5</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 5</translation>
     </message>
     <message>
         <source>Sound Controller 6</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 6</translation>
     </message>
     <message>
         <source>Sound Controller 7</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 7</translation>
     </message>
     <message>
         <source>Sound Controller 8</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 8</translation>
     </message>
     <message>
         <source>Sound Controller 9</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 9</translation>
     </message>
     <message>
         <source>Sound Controller 10 (GM2 default: Undefined)</source>
-        <translation type="unfinished"></translation>
+        <translation>音色控制器 10（GM2 默认：未定义）</translation>
     </message>
     <message>
         <source>General Purpose Controller 5</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 5</translation>
     </message>
     <message>
         <source>General Purpose Controller 6</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 6</translation>
     </message>
     <message>
         <source>General Purpose Controller 7</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 7</translation>
     </message>
     <message>
         <source>General Purpose Controller 8</source>
-        <translation type="unfinished"></translation>
+        <translation>通用控制器 8</translation>
     </message>
     <message>
         <source>Portamento Control</source>
-        <translation type="unfinished"></translation>
+        <translation>滑音控制</translation>
     </message>
     <message>
         <source>Effects 1 Depth (default: Reverb Send)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果 1 深度（默认：混响发送）</translation>
     </message>
     <message>
         <source>Effects 2 Depth (default: Tremolo Depth)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果 2 深度（默认：颤音深度）</translation>
     </message>
     <message>
         <source>Effects 3 Depth (default: Chorus Send)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果 3 深度（默认：合唱发送）</translation>
     </message>
     <message>
         <source>Effects 4 Depth (default: Celeste [Detune] Depth)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果 4 深度（默认：钢片琴[失谐]深度）</translation>
     </message>
     <message>
         <source>Effects 5 Depth (default: Phaser Depth)</source>
-        <translation type="unfinished"></translation>
+        <translation>效果 5 深度（默认：移相器深度）</translation>
     </message>
     <message>
         <source>Data Increment</source>
-        <translation type="unfinished"></translation>
+        <translation>数据递增</translation>
     </message>
     <message>
         <source>Data Decrement</source>
-        <translation type="unfinished"></translation>
+        <translation>数据递减</translation>
     </message>
     <message>
         <source>Non-Registered Parameter Number (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>非注册参数编号（LSB）</translation>
     </message>
     <message>
         <source>Registered Parameter Number (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>注册参数编号（LSB）</translation>
     </message>
     <message>
         <source>All Sound Off</source>
-        <translation type="unfinished"></translation>
+        <translation>全部声音关闭</translation>
     </message>
     <message>
         <source>Reset All Controllers</source>
-        <translation type="unfinished"></translation>
+        <translation>重置所有控制器</translation>
     </message>
     <message>
         <source>Local Control On/Off</source>
-        <translation type="unfinished"></translation>
+        <translation>本地控制开/关</translation>
     </message>
     <message>
         <source>All Notes Off</source>
-        <translation type="unfinished"></translation>
+        <translation>所有音符关闭</translation>
     </message>
     <message>
         <source>Omni Mode Off</source>
-        <translation type="unfinished"></translation>
+        <translation>全向模式关</translation>
     </message>
     <message>
         <source>Omni Mode On</source>
-        <translation type="unfinished"></translation>
+        <translation>全向模式开</translation>
     </message>
     <message>
         <source>Poly Mode Off</source>
-        <translation type="unfinished"></translation>
+        <translation>复音模式关</translation>
     </message>
     <message>
         <source>Poly Mode On</source>
-        <translation type="unfinished"></translation>
+        <translation>复音模式开</translation>
     </message>
     <message>
         <source>Acoustic Bass Drum</source>
-        <translation type="unfinished"></translation>
+        <translation>原声低音鼓</translation>
     </message>
     <message>
         <source>Bass Drum 1</source>
-        <translation type="unfinished"></translation>
+        <translation>低音鼓 1</translation>
     </message>
     <message>
         <source>Side Stick</source>
-        <translation type="unfinished"></translation>
+        <translation>边击</translation>
     </message>
     <message>
         <source>Acoustic Snare</source>
-        <translation type="unfinished"></translation>
+        <translation>原声军鼓</translation>
     </message>
     <message>
         <source>Hand Clap</source>
-        <translation type="unfinished"></translation>
+        <translation>拍手</translation>
     </message>
     <message>
         <source>Electric Snare</source>
-        <translation type="unfinished"></translation>
+        <translation>电军鼓</translation>
     </message>
     <message>
         <source>Low Floor Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>低落地通鼓</translation>
     </message>
     <message>
         <source>Closed Hi-Hat</source>
-        <translation type="unfinished"></translation>
+        <translation>闭镲</translation>
     </message>
     <message>
         <source>High Floor Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>高落地通鼓</translation>
     </message>
     <message>
         <source>Pedal Hi-Hat</source>
-        <translation type="unfinished"></translation>
+        <translation>踩镲踏板</translation>
     </message>
     <message>
         <source>Low Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>低通鼓</translation>
     </message>
     <message>
         <source>Open Hi-Hat</source>
-        <translation type="unfinished"></translation>
+        <translation>开镲</translation>
     </message>
     <message>
         <source>Low-Mid Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>中低通鼓</translation>
     </message>
     <message>
         <source>Hi-Mid Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>中高通鼓</translation>
     </message>
     <message>
         <source>Crash Cymbal 1</source>
-        <translation type="unfinished"></translation>
+        <translation>吊镲 1</translation>
     </message>
     <message>
         <source>High Tom</source>
-        <translation type="unfinished"></translation>
+        <translation>高通鼓</translation>
     </message>
     <message>
         <source>Ride Cymbal 1</source>
-        <translation type="unfinished"></translation>
+        <translation>打点镲 1</translation>
     </message>
     <message>
         <source>Chinese Cymbal</source>
-        <translation type="unfinished"></translation>
+        <translation>中国镲</translation>
     </message>
     <message>
         <source>Ride Bell</source>
-        <translation type="unfinished"></translation>
+        <translation>打点镲铃</translation>
     </message>
     <message>
         <source>Tambourine</source>
-        <translation type="unfinished"></translation>
+        <translation>铃鼓</translation>
     </message>
     <message>
         <source>Splash Cymbal</source>
-        <translation type="unfinished"></translation>
+        <translation>水镲</translation>
     </message>
     <message>
         <source>Cowbell</source>
-        <translation type="unfinished"></translation>
+        <translation>牛铃</translation>
     </message>
     <message>
         <source>Crash Cymbal 2</source>
-        <translation type="unfinished"></translation>
+        <translation>吊镲 2</translation>
     </message>
     <message>
         <source>Vibraslap</source>
-        <translation type="unfinished"></translation>
+        <translation>颤音板</translation>
     </message>
     <message>
         <source>Ride Cymbal 2</source>
-        <translation type="unfinished"></translation>
+        <translation>打点镲 2</translation>
     </message>
     <message>
         <source>Hi Bongo</source>
-        <translation type="unfinished"></translation>
+        <translation>高音邦戈鼓</translation>
     </message>
     <message>
         <source>Low Bongo</source>
-        <translation type="unfinished"></translation>
+        <translation>低音邦戈鼓</translation>
     </message>
     <message>
         <source>Mute Hi Conga</source>
-        <translation type="unfinished"></translation>
+        <translation>闷音高康加鼓</translation>
     </message>
     <message>
         <source>Open Hi Conga</source>
-        <translation type="unfinished"></translation>
+        <translation>开音高康加鼓</translation>
     </message>
     <message>
         <source>Low Conga</source>
-        <translation type="unfinished"></translation>
+        <translation>低音康加鼓</translation>
     </message>
     <message>
         <source>High Timbale</source>
-        <translation type="unfinished"></translation>
+        <translation>高音天巴鼓</translation>
     </message>
     <message>
         <source>Low Timbale</source>
-        <translation type="unfinished"></translation>
+        <translation>低音天巴鼓</translation>
     </message>
     <message>
         <source>High Agogo</source>
-        <translation type="unfinished"></translation>
+        <translation>高音阿戈戈</translation>
     </message>
     <message>
         <source>Low Agogo</source>
-        <translation type="unfinished"></translation>
+        <translation>低音阿戈戈</translation>
     </message>
     <message>
         <source>Cabasa</source>
-        <translation type="unfinished"></translation>
+        <translation>卡巴萨</translation>
     </message>
     <message>
         <source>Maracas</source>
-        <translation type="unfinished"></translation>
+        <translation>沙锤</translation>
     </message>
     <message>
         <source>Short Whistle</source>
-        <translation type="unfinished"></translation>
+        <translation>短哨</translation>
     </message>
     <message>
         <source>Long Whistle</source>
-        <translation type="unfinished"></translation>
+        <translation>长哨</translation>
     </message>
     <message>
         <source>Short Guiro</source>
-        <translation type="unfinished"></translation>
+        <translation>短刮瓜</translation>
     </message>
     <message>
         <source>Long Guiro</source>
-        <translation type="unfinished"></translation>
+        <translation>长刮瓜</translation>
     </message>
     <message>
         <source>Claves</source>
-        <translation type="unfinished"></translation>
+        <translation>响棒</translation>
     </message>
     <message>
         <source>Hi Wood Block</source>
-        <translation type="unfinished"></translation>
+        <translation>高音木鱼</translation>
     </message>
     <message>
         <source>Low Wood Block</source>
-        <translation type="unfinished"></translation>
+        <translation>低音木鱼</translation>
     </message>
     <message>
         <source>Mute Cuica</source>
-        <translation type="unfinished"></translation>
+        <translation>闷音库伊卡</translation>
     </message>
     <message>
         <source>Open Cuica</source>
-        <translation type="unfinished"></translation>
+        <translation>开音库伊卡</translation>
     </message>
     <message>
         <source>Mute Triangle</source>
-        <translation type="unfinished"></translation>
+        <translation>闷音三角铁</translation>
     </message>
     <message>
         <source>Open Triangle</source>
-        <translation type="unfinished"></translation>
+        <translation>开音三角铁</translation>
     </message>
     <message>
         <source>Data Entry (LSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>数据输入（LSB）</translation>
     </message>
     <message>
         <source>Non-Registered Parameter Number (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>非注册参数编号（MSB）</translation>
     </message>
     <message>
         <source>Registered Parameter Number (MSB)</source>
-        <translation type="unfinished"></translation>
+        <translation>注册参数编号（MSB）</translation>
     </message>
     <message>
         <source>New file</source>
-        <translation type="unfinished"></translation>
+        <translation>新文件</translation>
     </message>
 </context>
 <context>
@@ -12254,7 +12286,7 @@ The GPU quota of your Hugging Face account is used up for now.</source>
     </message>
     <message>
         <source>anonymous (%1 has no usable token)</source>
-        <translation type="unfinished"></translation>
+        <translation>匿名（%1 没有可用的令牌）</translation>
     </message>
 </context>
 <context>
@@ -12463,7 +12495,7 @@ Nobody: no token is sent and the runs are anonymous.</source>
     </message>
     <message>
         <source>The token entered for the provider &quot;Hugging Face&quot; on that page can be used as well. It goes to a Space only after you choose it here.</source>
-        <translation type="unfinished"></translation>
+        <translation>在该页为服务商“Hugging Face”输入的令牌也可以使用。只有你在此选择后，它才会发送到 Space。</translation>
     </message>
 </context>
 <context>
@@ -12471,46 +12503,46 @@ Nobody: no token is sent and the runs are anonymous.</source>
     <message>
         <source>Using ChatGPT plan - &lt;a href=&quot;%1&quot;&gt;Manage usage&lt;/a&gt;</source>
         <extracomment>%1 = an internal link target - keep the &lt;a href=&quot;%1&quot;&gt; markup as it is</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>正在使用 ChatGPT 套餐 - &lt;a href=&quot;%1&quot;&gt;管理用量&lt;/a&gt;</translation>
     </message>
     <message>
         <source>ChatGPT plan limit reached - &lt;a href=&quot;%1&quot;&gt;Manage usage&lt;/a&gt;</source>
         <extracomment>%1 = an internal link target - keep the &lt;a href=&quot;%1&quot;&gt; markup as it is</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>已到达 ChatGPT 套餐上限 - &lt;a href=&quot;%1&quot;&gt;管理用量&lt;/a&gt;</translation>
     </message>
     <message>
         <source>ChatGPT sign-in needed - &lt;a href=&quot;%1&quot;&gt;Sign in&lt;/a&gt;</source>
         <extracomment>%1 = an internal link target - keep the &lt;a href=&quot;%1&quot;&gt; markup as it is</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>需要登录 ChatGPT - &lt;a href=&quot;%1&quot;&gt;登录&lt;/a&gt;</translation>
     </message>
     <message>
         <source>ChatGPT plan not available - &lt;a href=&quot;%1&quot;&gt;Settings&lt;/a&gt;</source>
         <extracomment>%1 = an internal link target - keep the &lt;a href=&quot;%1&quot;&gt; markup as it is</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ChatGPT 套餐不可用 - &lt;a href=&quot;%1&quot;&gt;设置&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Using API key</source>
-        <translation type="unfinished"></translation>
+        <translation>正在使用 API 密钥</translation>
     </message>
     <message>
         <source>Local endpoint</source>
-        <translation type="unfinished"></translation>
+        <translation>本地端点</translation>
     </message>
     <message>
         <source>Your ChatGPT plan&apos;s usage for MidiEditor AI is used up for now.</source>
-        <translation type="unfinished"></translation>
+        <translation>你的 ChatGPT 套餐为 MidiEditor AI 提供的用量目前已用完。</translation>
     </message>
     <message>
         <source>This ChatGPT account or workspace can&apos;t use its plan in MidiEditor AI. Check your plan, or ask your workspace admin.</source>
-        <translation type="unfinished"></translation>
+        <translation>此 ChatGPT 账户或工作区无法在 MidiEditor AI 中使用其套餐。请检查你的套餐，或询问工作区管理员。</translation>
     </message>
     <message>
         <source>Your ChatGPT sign-in has expired. Sign in again to keep using your plan.</source>
-        <translation type="unfinished"></translation>
+        <translation>你的 ChatGPT 登录已过期。请重新登录以继续使用你的套餐。</translation>
     </message>
     <message>
         <source>MidiPilot now uses your OpenAI API key - requests are billed to your API account. This applies from your next request; nothing was resent.</source>
-        <translation type="unfinished"></translation>
+        <translation>MidiPilot 现在使用你的 OpenAI API 密钥 — 请求将计入你的 API 账户费用。此更改从下一次请求开始生效；之前的请求没有被重新发送。</translation>
     </message>
 </context>
 <context>
@@ -12889,36 +12921,36 @@ profile appears as its own entry.</source>
     </message>
     <message>
         <source>Pass either bpm or microsecondsPerQuarter, not both.</source>
-        <translation type="unfinished"></translation>
+        <translation>请只传 bpm 或 microsecondsPerQuarter 之一，不要同时传两者。</translation>
     </message>
     <message>
         <source>Invalid microsecondsPerQuarter (must be an integer 60060-16777215; 500000 = 120 BPM).</source>
-        <translation type="unfinished"></translation>
+        <translation>无效的 microsecondsPerQuarter（必须是 60060-16777215 的整数；500000 = 120 BPM）。</translation>
     </message>
     <message>
         <source>Invalid BPM value (must be 3.58-999).</source>
-        <translation type="unfinished"></translation>
+        <translation>无效的 BPM 值（必须在 3.58-999 之间）。</translation>
     </message>
     <message>
         <source>A tempo below 3.58 BPM cannot be stored in a MIDI file.</source>
-        <translation type="unfinished"></translation>
+        <translation>低于 3.58 BPM 的速度无法存入 MIDI 文件。</translation>
     </message>
     <message>
         <source>Give the tempo as bpm or as microsecondsPerQuarter.</source>
-        <translation type="unfinished"></translation>
+        <translation>请用 bpm 或 microsecondsPerQuarter 给出速度。</translation>
     </message>
     <message>
         <source>No events found in the specified range.</source>
-        <translation type="unfinished"></translation>
+        <translation>在指定范围内未找到事件。</translation>
     </message>
     <message>
         <source>No events of the requested types found in the specified range.</source>
-        <translation type="unfinished"></translation>
+        <translation>在指定范围内未找到所请求类型的事件。</translation>
     </message>
     <message numerus="yes">
         <source>Models updated (%n entry(ies))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>模型已更新（%n 项）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -12927,14 +12959,18 @@ profile appears as its own entry.</source>
 Pick a different model in Settings → AI (look for tool/function-calling support), or switch this chat to Simple mode.
 
 If you believe this model can call tools, choose &quot;Retry tool support for this model&quot; in the ⚙ menu below - the check is also repeated automatically after %n day(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠ 所选模型不支持工具调用，无法在代理模式下使用。
+
+请在 设置 → AI 中选择其他模型（寻找支持工具/函数调用的模型），或将此对话切换到简单模式。
+
+如果你认为此模型可以调用工具，请在下方 ⚙ 菜单中选择“重试此模型的工具支持”——该检查也会在 %n 天后自动重复。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n msg(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条消息</numerusform>
         </translation>
     </message>
     <message>
@@ -12947,15 +12983,15 @@ If you believe this model can call tools, choose &quot;Retry tool support for th
     </message>
     <message>
         <source>⚠ %1 (Simple+Agent)</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ %1（简单+代理）</translation>
     </message>
     <message>
         <source>⚠ %1 (Simple)</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ %1（简单）</translation>
     </message>
     <message>
         <source>⚠ %1 (Agent)</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ %1（代理）</translation>
     </message>
     <message>
         <source>No file loaded</source>
@@ -13016,340 +13052,343 @@ If you believe this model can call tools, choose &quot;Retry tool support for th
     <message>
         <source>%1 - waiting for your answer</source>
         <comment>agent step</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 — 等待你的回答</translation>
     </message>
     <message>
         <source>%1 - retrying</source>
         <comment>agent step</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 — 正在重试</translation>
     </message>
     <message>
         <source>%1 - failed</source>
         <comment>agent step</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 — 失败</translation>
     </message>
     <message>
         <source>Agent Steps</source>
-        <translation type="unfinished"></translation>
+        <translation>代理步骤</translation>
     </message>
     <message>
         <source>Steps (%1/%2)</source>
         <extracomment>header of the Agent Steps pane: %1 steps done of %2</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>步骤（%1/%2）</translation>
     </message>
     <message>
         <source>Agent self-healing retry %1/%2: %3</source>
         <extracomment>%1 = attempt, %2 = most attempts, %3 = the error</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>代理自愈重试 %1/%2：%3</translation>
     </message>
     <message>
         <source>Retrying (%1/%2)...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在重试（%1/%2）…</translation>
     </message>
     <message>
         <source>Ask MidiPilot... (Enter to send, Shift+Enter for newline)</source>
-        <translation type="unfinished"></translation>
+        <translation>询问 MidiPilot…（Enter 发送，Shift+Enter 换行）</translation>
     </message>
     <message>
         <source>Attach files - pictures, PDFs, text files and more
 (you can also drop them on the panel or paste a screenshot)</source>
-        <translation type="unfinished"></translation>
+        <translation>附加文件 — 图片、PDF、文本文件等
+（也可以将它们拖到面板上，或粘贴截图）</translation>
     </message>
     <message>
         <source>Token usage: last request | session total
 Scissors icon (✂) = output token limit active</source>
-        <translation type="unfinished"></translation>
+        <translation>Token 用量：上次请求 | 会话总计
+剪刀图标（✂）= 输出 token 上限已生效</translation>
     </message>
     <message>
         <source>Counting notes...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在数音符…</translation>
     </message>
     <message>
         <source>Analyzing chord progressions...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在分析和弦进行…</translation>
     </message>
     <message>
         <source>Tuning virtual instruments...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在调校虚拟乐器…</translation>
     </message>
     <message>
         <source>Checking harmony...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在检查和声…</translation>
     </message>
     <message>
         <source>Crunching MIDI data...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在处理 MIDI 数据…</translation>
     </message>
     <message>
         <source>Polishing melodies...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在打磨旋律…</translation>
     </message>
     <message>
         <source>Transposing stuff...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在移调…</translation>
     </message>
     <message>
         <source>Quantizing to the grid...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在量化到网格…</translation>
     </message>
     <message>
         <source>Calculating optimal velocity...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在计算最佳力度…</translation>
     </message>
     <message>
         <source>Arranging voices...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在编排声部…</translation>
     </message>
     <message>
         <source>Warming up the synths...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在预热合成器…</translation>
     </message>
     <message>
         <source>Double-checking the time signature...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在复核拍号…</translation>
     </message>
     <message>
         <source>Choosing the perfect octave...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在挑选最佳八度…</translation>
     </message>
     <message>
         <source>Resolving dissonances...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在解决不协和音…</translation>
     </message>
     <message>
         <source>Fine-tuning dynamics...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在微调力度变化…</translation>
     </message>
     <message>
         <source>Mixing channels...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在混合通道…</translation>
     </message>
     <message>
         <source>Balancing frequencies...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在平衡频率…</translation>
     </message>
     <message>
         <source>Aligning staccatos...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在对齐跳音…</translation>
     </message>
     <message>
         <source>Calibrating the sustain pedal...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在校准延音踏板…</translation>
     </message>
     <message>
         <source>Stacking harmonics...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在叠加泛音…</translation>
     </message>
     <message>
         <source>Adding musical rizz...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在添加音乐魅力…</translation>
     </message>
     <message>
         <source>Making it slap...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在让它抓耳…</translation>
     </message>
     <message>
         <source>Adding groove...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在加入律动…</translation>
     </message>
     <message>
         <source>Vibing with the tempo...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在与速度共鸣…</translation>
     </message>
     <message>
         <source>Generating fresh bars...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在生成新鲜小节…</translation>
     </message>
     <message>
         <source>Dropping the beat...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在放下节拍…</translation>
     </message>
     <message>
         <source>Cooking up a masterpiece...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在烹制杰作…</translation>
     </message>
     <message>
         <source>Sprinkling reverb...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在撒入混响…</translation>
     </message>
     <message>
         <source>Rolling out the red carpet for notes...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在为音符铺红毯…</translation>
     </message>
     <message>
         <source>Turning it up to eleven...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在把音量开到十一…</translation>
     </message>
     <message>
         <source>Making the bass go brrrr...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在让贝斯嗡嗡作响…</translation>
     </message>
     <message>
         <source>Yeeting bad notes...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在剔除坏音符…</translation>
     </message>
     <message>
         <source>Adding extra sauce...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在添加独家酱料…</translation>
     </message>
     <message>
         <source>Putting the lit in polyphonic literature...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在为复调文学注入火花…</translation>
     </message>
     <message>
         <source>Achieving maximum bop...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在达到最佳摇摆…</translation>
     </message>
     <message>
         <source>Composing like it&apos;s 1791...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在像 1791 年那样作曲…</translation>
     </message>
     <message>
         <source>Channeling inner Mozart...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在召唤内心的莫扎特…</translation>
     </message>
     <message>
         <source>Consulting the music theory gods...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在请教乐理诸神…</translation>
     </message>
     <message>
         <source>Summoning the ghost of Beethoven...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在召唤贝多芬之魂…</translation>
     </message>
     <message>
         <source>Asking Bach for permission...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在请求巴赫允许…</translation>
     </message>
     <message>
         <source>Borrowing Chopin&apos;s left hand...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在借用肖邦的左手…</translation>
     </message>
     <message>
         <source>Debussy would be proud...</source>
-        <translation type="unfinished"></translation>
+        <translation>德彪西会为你骄傲…</translation>
     </message>
     <message>
         <source>Vivaldi called, he wants his tempo back...</source>
-        <translation type="unfinished"></translation>
+        <translation>维瓦尔第来电，想要回他的速度…</translation>
     </message>
     <message>
         <source>Defragmenting the MIDI bus...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在整理 MIDI 总线碎片…</translation>
     </message>
     <message>
         <source>Reticulating musical splines...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在生成音乐样条…</translation>
     </message>
     <message>
         <source>Converting feelings to hex...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在把情感转换为十六进制…</translation>
     </message>
     <message>
         <source>Compiling emotions into bytecode...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在把情绪编译为字节码…</translation>
     </message>
     <message>
         <source>Running notes through the algorithm...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在让音符跑一遍算法…</translation>
     </message>
     <message>
         <source>Optimizing semibreve throughput...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在优化全音符吞吐量…</translation>
     </message>
     <message>
         <source>Garbage-collecting unused rests...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在回收未使用的休止符…</translation>
     </message>
     <message>
         <source>Allocating memory for vibes...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在为氛围分配内存…</translation>
     </message>
     <message>
         <source>Teaching the AI to feel rhythm...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在教 AI 感受节奏…</translation>
     </message>
     <message>
         <source>Bribing the metronome...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在贿赂节拍器…</translation>
     </message>
     <message>
         <source>Negotiating with middle C...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在与中央 C 谈判…</translation>
     </message>
     <message>
         <source>Convincing the sharps to be natural...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在说服升号变回本位音…</translation>
     </message>
     <message>
         <source>Apologizing to the neighbors...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在向邻居道歉…</translation>
     </message>
     <message>
         <source>Hiding the wrong notes...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在藏起错误音符…</translation>
     </message>
     <message>
         <source>Pretending to know music theory...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在假装懂乐理…</translation>
     </message>
     <message>
         <source>Googling what a fermata is...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在搜索延长记号是什么…</translation>
     </message>
     <message>
         <source>Telling the rests to be patient...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在告诉休止符要有耐心…</translation>
     </message>
     <message>
         <source>Feeding the MIDI hamster...</source>
-        <translation type="unfinished"></translation>
+        <translation>正在喂 MIDI 仓鼠…</translation>
     </message>
     <message>
         <source>Enable FFXIV Bard Performance mode — constrains output to game rules
 (C3-C6 range, monophonic, max 8 tracks, FFXIV instrument names)</source>
-        <translation type="unfinished"></translation>
+        <translation>启用 FFXIV 吟游诗人演奏模式 — 将输出限制为游戏规则
+（C3-C6 范围、单音、最多 8 条轨道、FFXIV 乐器名称）</translation>
     </message>
     <message>
         <source>off</source>
         <comment>reasoning effort, short</comment>
-        <translation type="unfinished"></translation>
+        <translation>关</translation>
     </message>
     <message>
         <source>low</source>
         <comment>reasoning effort, short</comment>
-        <translation type="unfinished"></translation>
+        <translation>低</translation>
     </message>
     <message>
         <source>med</source>
         <comment>reasoning effort, short for medium</comment>
-        <translation type="unfinished"></translation>
+        <translation>中</translation>
     </message>
     <message>
         <source>high</source>
         <comment>reasoning effort, short</comment>
-        <translation type="unfinished"></translation>
+        <translation>高</translation>
     </message>
     <message>
         <source>xhigh</source>
         <comment>reasoning effort, short for extra high</comment>
-        <translation type="unfinished"></translation>
+        <translation>超高</translation>
     </message>
     <message>
         <source>max</source>
         <comment>reasoning effort, short for maximum</comment>
-        <translation type="unfinished"></translation>
+        <translation>最大</translation>
     </message>
     <message>
         <source>MidiPilot Settings...</source>
-        <translation type="unfinished"></translation>
+        <translation>MidiPilot 设置…</translation>
     </message>
     <message>
         <source>Save AI preset for this file...</source>
-        <translation type="unfinished"></translation>
+        <translation>为此文件保存 AI 预设…</translation>
     </message>
     <message>
         <source>Not configured</source>
-        <translation type="unfinished"></translation>
+        <translation>未配置</translation>
     </message>
     <message>
         <source>Track %1</source>
@@ -13358,64 +13397,64 @@ Scissors icon (✂) = output token limit active</source>
     <message>
         <source>Ch %1</source>
         <comment>channel, short</comment>
-        <translation type="unfinished"></translation>
+        <translation>通道 %1</translation>
     </message>
     <message>
         <source>Measure %1</source>
-        <translation type="unfinished"></translation>
+        <translation>第 %1 小节</translation>
     </message>
     <message numerus="yes">
         <source>%n selected</source>
         <extracomment>number of selected events</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已选 %n 个</numerusform>
         </translation>
     </message>
     <message>
         <source>New Chat</source>
-        <translation type="unfinished"></translation>
+        <translation>新建对话</translation>
     </message>
     <message>
         <source>Start a new conversation?</source>
-        <translation type="unfinished"></translation>
+        <translation>要开始新对话吗？</translation>
     </message>
     <message>
         <source>This will clear the current chat history and token counters.</source>
-        <translation type="unfinished"></translation>
+        <translation>这将清除当前对话历史和 token 计数器。</translation>
     </message>
     <message>
         <source>&quot;%1&quot; is too large to attach.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”太大，无法附加。</translation>
     </message>
     <message numerus="yes">
         <source>≈ %Ln token(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>≈ %Ln 个 token</numerusform>
         </translation>
     </message>
     <message>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>处理中…</translation>
     </message>
     <message>
         <source>Agent running...</source>
-        <translation type="unfinished"></translation>
+        <translation>代理运行中…</translation>
     </message>
     <message>
         <source>Model does not support tools</source>
-        <translation type="unfinished"></translation>
+        <translation>模型不支持工具</translation>
     </message>
     <message>
         <source>Not during a live session</source>
-        <translation type="unfinished"></translation>
+        <translation>实时会话期间不可用</translation>
     </message>
     <message>
         <source>Note: Sending %1 surrounding events (~%2 tokens). Consider reducing the context range in Settings if responses are slow.</source>
-        <translation type="unfinished"></translation>
+        <translation>提示：正在发送 %1 个周围事件（约 %2 个 token）。如果响应缓慢，请考虑在设置中减小上下文范围。</translation>
     </message>
     <message>
         <source>Actions applied.</source>
-        <translation type="unfinished"></translation>
+        <translation>操作已应用。</translation>
     </message>
     <message>
         <source>Error: %1</source>
@@ -13427,16 +13466,16 @@ Scissors icon (✂) = output token limit active</source>
     </message>
     <message>
         <source>Response was truncated (output too large for Simple mode). Switch to **Agent** mode for complex compositions — it handles multi-step work like creating 8-track FFXIV songs.</source>
-        <translation type="unfinished"></translation>
+        <translation>响应被截断（输出对简单模式过大）。复杂作曲请切换到 **代理** 模式 — 它可以处理创建 8 轨 FFXIV 歌曲之类的多步工作。</translation>
     </message>
     <message>
         <source>Composing actions…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在组合操作…</translation>
     </message>
     <message>
         <source>Self-healing retry %1/%2: %3</source>
         <extracomment>%1 = attempt, %2 = most attempts, %3 = the error</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>自愈重试 %1/%2：%3</translation>
     </message>
     <message>
         <source>Error</source>
@@ -13444,105 +13483,107 @@ Scissors icon (✂) = output token limit active</source>
     </message>
     <message numerus="yes">
         <source>%1 (after %n retry attempt(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1（重试 %n 次后）</numerusform>
         </translation>
     </message>
     <message>
         <source>Switched to &apos;%1&apos; — the agent now reads and edits that tab. The view stays here; from now on its edits (and their undo steps) are in &apos;%1&apos;.</source>
         <extracomment>%1 = the title of the tab (twice)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>已切换到“%1” — 代理现在读取并编辑该标签页。视图仍留在这里；从现在起其编辑（及其撤销步骤）都在“%1”中。</translation>
     </message>
     <message>
         <source>(closed document)</source>
-        <translation type="unfinished"></translation>
+        <translation>（已关闭的文档）</translation>
     </message>
     <message>
         <source>Agent step %1: %2...</source>
-        <translation type="unfinished"></translation>
+        <translation>代理步骤 %1：%2…</translation>
     </message>
     <message>
         <source>Step %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>步骤 %1：%2</translation>
     </message>
     <message>
         <source>waiting for your answer</source>
         <comment>agent step</comment>
-        <translation type="unfinished"></translation>
+        <translation>等待你的回答</translation>
     </message>
     <message>
         <source>OK</source>
         <comment>agent step</comment>
-        <translation type="unfinished">确定</translation>
+        <translation>正常</translation>
     </message>
     <message>
         <source>retrying</source>
         <comment>agent step</comment>
-        <translation type="unfinished"></translation>
+        <translation>正在重试</translation>
     </message>
     <message>
         <source>failed</source>
         <comment>agent step</comment>
-        <translation type="unfinished">失败</translation>
+        <translation>失败</translation>
     </message>
     <message>
         <source>tool</source>
         <comment>a tool call without a name</comment>
-        <translation type="unfinished"></translation>
+        <translation>工具</translation>
     </message>
     <message>
         <source>Step %1 (%2): %3 - retrying with corrected instructions.</source>
         <extracomment>%1 = step number, %2 = tool name, %3 = the reason the tool gave</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>步骤 %1（%2）：%3 — 正在用修正后的指令重试。</translation>
     </message>
     <message>
         <source>Step %1 (%2): %3</source>
         <extracomment>%1 = step number, %2 = tool name, %3 = the reason the tool gave</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>步骤 %1（%2）：%3</translation>
     </message>
     <message>
         <source>Saved %1 — the file was overwritten, as you chose for this tab.</source>
-        <translation type="unfinished"></translation>
+        <translation>已保存 %1 — 文件已被覆盖，这是你为该标签页所做的选择。</translation>
     </message>
     <message>
         <source>Saved %1 — the tab continues on this file, the previous file is unchanged.</source>
-        <translation type="unfinished"></translation>
+        <translation>已保存 %1 — 标签页继续在此文件上工作，之前的文件未改动。</translation>
     </message>
     <message>
         <source>Saved %1</source>
         <extracomment>%1 = the path of the saved file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>已保存 %1</translation>
     </message>
     <message>
         <source>Thinking…</source>
-        <translation type="unfinished"></translation>
+        <translation>思考中…</translation>
     </message>
     <message numerus="yes">
         <source>This run worked on %n document(s): %1. Undo steps live in the document each edit was applied to - switch to that tab to undo its steps.</source>
         <extracomment>%1 = the list of tab titles</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>本次运行处理了 %n 个文档：%1。撤销步骤保存在应用各编辑的文档中 — 请切换到相应标签页撤销其步骤。</numerusform>
         </translation>
     </message>
     <message>
         <source>Agent error: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>代理错误：%1</translation>
     </message>
     <message>
         <source>MidiPilot Agent</source>
-        <translation type="unfinished"></translation>
+        <translation>MidiPilot 代理</translation>
     </message>
     <message numerus="yes">
         <source>The agent has reached the step limit (%n step(s)).
 
 The task may not be complete yet. Would you like to continue?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>代理已达到步数上限（%n 步）。
+
+任务可能尚未完成。要继续吗？</numerusform>
         </translation>
     </message>
     <message>
         <source>Continue</source>
-        <translation type="unfinished"></translation>
+        <translation>继续</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -13550,8 +13591,8 @@ The task may not be complete yet. Would you like to continue?</source>
     </message>
     <message numerus="yes">
         <source>Step limit reached (%n step(s)). Continuing...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已达到步数上限（%n 步）。正在继续…</numerusform>
         </translation>
     </message>
     <message>
@@ -13560,172 +13601,175 @@ The task may not be complete yet. Would you like to continue?</source>
     </message>
     <message>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>全选</translation>
     </message>
     <message>
         <source>Warning: Some events could not be applied.</source>
-        <translation type="unfinished"></translation>
+        <translation>警告：部分事件无法应用。</translation>
     </message>
     <message>
         <source>Invalid track index or name for rename.</source>
-        <translation type="unfinished"></translation>
+        <translation>用于重命名的轨道索引或名称无效。</translation>
     </message>
     <message>
         <source>Invalid track index for channel assignment.</source>
-        <translation type="unfinished"></translation>
+        <translation>用于分配通道的轨道索引无效。</translation>
     </message>
     <message>
         <source>Channel must be 0-15.</source>
-        <translation type="unfinished"></translation>
+        <translation>通道必须在 0-15 之间。</translation>
     </message>
     <message>
         <source>Invalid track index for remove.</source>
-        <translation type="unfinished"></translation>
+        <translation>用于移除的轨道索引无效。</translation>
     </message>
     <message>
         <source>Invalid target track index.</source>
-        <translation type="unfinished"></translation>
+        <translation>目标轨道索引无效。</translation>
     </message>
     <message>
         <source>No events found to move.</source>
-        <translation type="unfinished"></translation>
+        <translation>未找到可移动的事件。</translation>
     </message>
     <message>
         <source>Invalid numerator (must be 1-32).</source>
-        <translation type="unfinished"></translation>
+        <translation>无效的分子（必须为 1-32）。</translation>
     </message>
     <message>
         <source>Invalid denominator (must be 1, 2, 4, 8, 16, or 32).</source>
-        <translation type="unfinished"></translation>
+        <translation>无效的分母（必须为 1、2、4、8、16 或 32）。</translation>
     </message>
     <message>
         <source>Invalid track index for select_and_edit.</source>
-        <translation type="unfinished"></translation>
+        <translation>select_and_edit 的轨道索引无效。</translation>
     </message>
     <message>
         <source>Invalid tick range for select_and_edit.</source>
-        <translation type="unfinished"></translation>
+        <translation>select_and_edit 的 tick 范围无效。</translation>
     </message>
     <message>
         <source>No events provided for select_and_edit.</source>
-        <translation type="unfinished"></translation>
+        <translation>select_and_edit 未提供事件。</translation>
     </message>
     <message>
         <source>Invalid track index for select_and_delete.</source>
-        <translation type="unfinished"></translation>
+        <translation>select_and_delete 的轨道索引无效。</translation>
     </message>
     <message>
         <source>Invalid tick range for select_and_delete.</source>
-        <translation type="unfinished"></translation>
+        <translation>select_and_delete 的 tick 范围无效。</translation>
     </message>
     <message numerus="yes">
         <source>%n attachment(s) left the conversation, so the next message can be sent: %1. Attach them again for a model that reads them.</source>
         <extracomment>%1 = the file names</extracomment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>有 %n 个附件已移出对话，以便发送下一条消息：%1。如果模型能读取它们，请重新附加。</numerusform>
         </translation>
     </message>
     <message>
         <source>(untitled)</source>
-        <translation type="unfinished"></translation>
+        <translation>（未命名）</translation>
     </message>
     <message>
         <source>%1 [in %2]</source>
         <extracomment>a step under a reloaded answer, %2 = the title of the tab it worked in</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 [于 %2]</translation>
     </message>
     <message>
         <source>Steps: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>步骤：%1</translation>
     </message>
     <message>
         <source>Loaded AI preset for this file.</source>
-        <translation type="unfinished"></translation>
+        <translation>已加载此文件的 AI 预设。</translation>
     </message>
     <message>
         <source>Save AI Preset — choose MIDI file</source>
-        <translation type="unfinished"></translation>
+        <translation>保存 AI 预设 — 选择 MIDI 文件</translation>
     </message>
     <message>
         <source>MIDI Files (*.mid *.midi *.kar);;All Files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>MIDI 文件 (*.mid *.midi *.kar);;所有文件 (*)</translation>
     </message>
     <message>
         <source>Custom instructions for this file (optional):</source>
-        <translation type="unfinished"></translation>
+        <translation>此文件的自定义指令（可选）：</translation>
     </message>
     <message>
         <source>Could not write preset file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>无法写入预设文件：
+%1</translation>
     </message>
     <message>
         <source>AI preset saved for this file.</source>
-        <translation type="unfinished"></translation>
+        <translation>已为此文件保存 AI 预设。</translation>
     </message>
     <message>
         <source>%1: Agent insert events - %2 (%3)</source>
         <extracomment>undo step; %1 = who made it (MidiPilot / an MCP client), %2 = a track name, %3 = a number of events</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理插入事件 — %2（%3）</translation>
     </message>
     <message>
         <source>%1: Agent delete events (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理删除事件（%2）</translation>
     </message>
     <message>
         <source>%1: Agent create track - %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理创建轨道 — %2</translation>
     </message>
     <message>
         <source>%1: Agent rename track %2 - %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理重命名轨道 %2 — %3</translation>
     </message>
     <message>
         <source>%1: Agent set channel - Track %2 - Ch %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理设置通道 — 轨道 %2 — 通道 %3</translation>
     </message>
     <message>
         <source>%1: Agent remove track %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理移除轨道 %2</translation>
     </message>
     <message>
         <source>%1: Agent move events - %2 (%3)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理移动事件 — %2（%3）</translation>
     </message>
     <message>
         <source>%1: Agent set tempo - %2 BPM</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理设置速度 — %2 BPM</translation>
     </message>
     <message>
         <source>%1: Agent set time sig - %2/%3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理设置拍号 — %2/%3</translation>
     </message>
     <message>
         <source>%1: Agent edit events - %2 (%3)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理编辑事件 — %2（%3）</translation>
     </message>
     <message>
         <source>%1: Agent delete events - %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理删除事件 — %2</translation>
     </message>
     <message>
         <source>image</source>
         <comment>an attached picture without a name</comment>
-        <translation type="unfinished"></translation>
+        <translation>图片</translation>
     </message>
     <message>
         <source>Task: None</source>
-        <translation type="unfinished"></translation>
+        <translation>任务：无</translation>
     </message>
     <message>
         <source>(unnamed)</source>
-        <translation type="unfinished">（未命名）</translation>
+        <translation>（未命名）</translation>
     </message>
     <message>
         <source>Task: instructions you write once for a recurring job. Choose one, and from then on
 a short request is enough - MidiPilot and connected MCP clients know the rest.
 Applies from the next message.</source>
-        <translation type="unfinished"></translation>
+        <translation>任务：为反复出现的任务一次写好的指令。选择一个任务后，从此
+只需简短请求即可 — MidiPilot 和已连接的 MCP 客户端知道其余细节。
+从下一条消息开始生效。</translation>
     </message>
     <message>
         <source>⚠ The Hugging Face model list reports no inference provider with tool calling for the selected model, so it cannot be used in Agent mode.
@@ -13733,7 +13777,11 @@ Applies from the next message.</source>
 Pick a different model, or switch this chat to Simple mode.
 
 If you believe this model can call tools, choose &quot;Retry tool support for this model&quot; in the ⚙ menu below. The check is made again whenever the model list is refreshed.</source>
-        <translation type="unfinished"></translation>
+        <translation>⚠ Hugging Face 模型列表显示所选模型没有支持工具调用的推理提供商，因此无法在代理模式下使用。
+
+请选择其他模型，或将此对话切换到简单模式。
+
+如果你认为此模型可以调用工具，请在下方 ⚙ 菜单中选择“重试此模型的工具支持”。每次刷新模型列表时都会重新检查。</translation>
     </message>
 </context>
 <context>
@@ -13960,7 +14008,7 @@ Please check your audio setup.</source>
     </message>
     <message>
         <source>FluidSynth (Built-in Synthesizer)</source>
-        <translation type="unfinished"></translation>
+        <translation>FluidSynth（内置合成器）</translation>
     </message>
     <message>
         <source>Midi I/O</source>
@@ -13987,14 +14035,14 @@ Please check your audio setup.</source>
     </message>
     <message numerus="yes">
         <source>The prompt is too dense: the last bar alone has more than %n event(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>提示过于密集：仅最后一个小节就超过 %n 个事件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>The prompt is too dense: its bars with notes have more than %n event(s), and the bars after them are empty.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>提示过于密集：其中带音符的小节合计超过 %n 个事件，且其后的各小节为空。</numerusform>
         </translation>
     </message>
 </context>
@@ -14237,14 +14285,14 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     </message>
     <message numerus="yes">
         <source>&quot;%1&quot;: %n chat model(s) cached.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>“%1”：已缓存 %n 个对话模型。</numerusform>
         </translation>
     </message>
     <message>
         <source>%1  — %L2 ctx</source>
         <comment>a model and its context window in tokens</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1  — %L2 上下文</translation>
     </message>
 </context>
 <context>
@@ -14295,197 +14343,197 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     <message>
         <source>%1 must be a positive number</source>
         <extracomment>why a model&apos;s muscriptor.json is refused - quoted after a colon; %1 an entry of that file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 必须是正数</translation>
     </message>
     <message>
         <source>%1 leaves no room for the frames and the tokens</source>
         <extracomment>why a model&apos;s muscriptor.json is refused - quoted after a colon; %1 an entry of that file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 没有为帧和 token 留出空间</translation>
     </message>
     <message>
         <source>No transcription model in &quot;%1&quot; (it needs frontend.onnx, decoder.onnx and muscriptor.json).</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中没有转录模型（需要 frontend.onnx、decoder.onnx 和 muscriptor.json）。</translation>
     </message>
     <message>
         <source>&quot;%1&quot; does not describe a MuScriptor export for the editor.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”不是编辑器用的 MuScriptor 导出。</translation>
     </message>
     <message>
         <source>&quot;%1&quot; does not describe a MuScriptor export for the editor: %2.</source>
         <extracomment>%1 the file muscriptor.json, %2 what is wrong in it (&quot;frames must be a positive number&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>“%1”不是编辑器用的 MuScriptor 导出：%2。</translation>
     </message>
     <message>
         <source>The model in &quot;%1&quot; is not a MuScriptor export for the editor.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中的模型不是编辑器用的 MuScriptor 导出。</translation>
     </message>
     <message>
         <source>No model loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>未加载模型。</translation>
     </message>
     <message>
         <source>The recording is empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>录音为空。</translation>
     </message>
     <message>
         <source>None of the listed instruments is one the model knows.</source>
-        <translation type="unfinished"></translation>
+        <translation>列出的乐器中没有模型认识的。</translation>
     </message>
     <message>
         <source>Too many instruments for the model&apos;s context.</source>
-        <translation type="unfinished"></translation>
+        <translation>乐器太多，超出模型上下文。</translation>
     </message>
     <message>
         <source>Too many notes sound at once for the model (%1 at %2 s).</source>
         <extracomment>%1 how many notes, %2 where in the recording (seconds)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>同时发声的音符太多，超出模型处理能力（%1，位于 %2 秒）。</translation>
     </message>
     <message>
         <source>The model&apos;s front end gave %1 rows where %2 were expected: the export does not match its muscriptor.json.</source>
-        <translation type="unfinished"></translation>
+        <translation>模型前端给出了 %1 行，而预期为 %2 行：该导出与其 muscriptor.json 不匹配。</translation>
     </message>
 </context>
 <context>
     <name>MuScriptorTokens</name>
     <message>
         <source>Acoustic piano</source>
-        <translation type="unfinished"></translation>
+        <translation>原声钢琴</translation>
     </message>
     <message>
         <source>Electric piano</source>
-        <translation type="unfinished"></translation>
+        <translation>电钢琴</translation>
     </message>
     <message>
         <source>Chromatic percussion</source>
-        <translation type="unfinished"></translation>
+        <translation>有调打击乐</translation>
     </message>
     <message>
         <source>Organ</source>
-        <translation type="unfinished"></translation>
+        <translation>风琴</translation>
     </message>
     <message>
         <source>Acoustic guitar</source>
-        <translation type="unfinished"></translation>
+        <translation>原声吉他</translation>
     </message>
     <message>
         <source>Clean electric guitar</source>
-        <translation type="unfinished"></translation>
+        <translation>清音电吉他</translation>
     </message>
     <message>
         <source>Distorted electric guitar</source>
-        <translation type="unfinished"></translation>
+        <translation>失真电吉他</translation>
     </message>
     <message>
         <source>Acoustic bass</source>
-        <translation type="unfinished"></translation>
+        <translation>原声贝斯</translation>
     </message>
     <message>
         <source>Electric bass</source>
-        <translation type="unfinished"></translation>
+        <translation>电贝斯</translation>
     </message>
     <message>
         <source>Violin</source>
-        <translation type="unfinished"></translation>
+        <translation>小提琴</translation>
     </message>
     <message>
         <source>Viola</source>
-        <translation type="unfinished"></translation>
+        <translation>中提琴</translation>
     </message>
     <message>
         <source>Cello</source>
-        <translation type="unfinished"></translation>
+        <translation>大提琴</translation>
     </message>
     <message>
         <source>Contrabass</source>
-        <translation type="unfinished"></translation>
+        <translation>低音提琴</translation>
     </message>
     <message>
         <source>Orchestral harp</source>
-        <translation type="unfinished"></translation>
+        <translation>管弦竖琴</translation>
     </message>
     <message>
         <source>Timpani</source>
-        <translation type="unfinished"></translation>
+        <translation>定音鼓</translation>
     </message>
     <message>
         <source>String ensemble</source>
-        <translation type="unfinished"></translation>
+        <translation>弦乐合奏</translation>
     </message>
     <message>
         <source>Synth strings</source>
-        <translation type="unfinished"></translation>
+        <translation>合成弦乐</translation>
     </message>
     <message>
         <source>Voice</source>
-        <translation type="unfinished"></translation>
+        <translation>人声</translation>
     </message>
     <message>
         <source>Orchestra hit</source>
-        <translation type="unfinished"></translation>
+        <translation>管弦乐重击</translation>
     </message>
     <message>
         <source>Trumpet</source>
-        <translation type="unfinished"></translation>
+        <translation>小号</translation>
     </message>
     <message>
         <source>Trombone</source>
-        <translation type="unfinished"></translation>
+        <translation>长号</translation>
     </message>
     <message>
         <source>Tuba</source>
-        <translation type="unfinished"></translation>
+        <translation>大号</translation>
     </message>
     <message>
         <source>French horn</source>
-        <translation type="unfinished"></translation>
+        <translation>圆号</translation>
     </message>
     <message>
         <source>Brass section</source>
-        <translation type="unfinished"></translation>
+        <translation>铜管组</translation>
     </message>
     <message>
         <source>Soprano and alto sax</source>
-        <translation type="unfinished"></translation>
+        <translation>高音与中音萨克斯</translation>
     </message>
     <message>
         <source>Tenor sax</source>
-        <translation type="unfinished"></translation>
+        <translation>次中音萨克斯</translation>
     </message>
     <message>
         <source>Baritone sax</source>
-        <translation type="unfinished"></translation>
+        <translation>上低音萨克斯</translation>
     </message>
     <message>
         <source>Oboe</source>
-        <translation type="unfinished"></translation>
+        <translation>双簧管</translation>
     </message>
     <message>
         <source>English horn</source>
-        <translation type="unfinished"></translation>
+        <translation>英国管</translation>
     </message>
     <message>
         <source>Bassoon</source>
-        <translation type="unfinished"></translation>
+        <translation>巴松管</translation>
     </message>
     <message>
         <source>Clarinet</source>
-        <translation type="unfinished"></translation>
+        <translation>单簧管</translation>
     </message>
     <message>
         <source>Flutes</source>
-        <translation type="unfinished"></translation>
+        <translation>长笛组</translation>
     </message>
     <message>
         <source>Synth lead</source>
-        <translation type="unfinished"></translation>
+        <translation>合成主音</translation>
     </message>
     <message>
         <source>Synth pad</source>
-        <translation type="unfinished"></translation>
+        <translation>合成铺底</translation>
     </message>
     <message>
         <source>Drums</source>
-        <translation type="unfinished">鼓</translation>
+        <translation>鼓组</translation>
     </message>
 </context>
 <context>
@@ -14524,7 +14572,7 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     </message>
     <message>
         <source>%1th note</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 分音符</translation>
     </message>
 </context>
 <context>
@@ -14559,40 +14607,40 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     </message>
     <message numerus="yes">
         <source>Generating on the graphics card (%n variant(s))...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在显卡上生成（%n 个变体）…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Generating on this PC (%n variant(s))...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在本机生成（%n 个变体）…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 of %n variant(s) stopped at the end of the bars asked for, after %2 of up to %3.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个变体中有 %1 个在请求的小节末尾处停止，在最多 %3 中用了 %2。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n event(s)</source>
         <comment>stopped ... after %2 of up to %3</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个事件</numerusform>
         </translation>
     </message>
     <message>
         <source>The model cannot be given the meter &quot;%1&quot; or the key &quot;%2&quot; - it chooses that itself.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法为模型指定拍号“%1”或调性“%2” — 它自行选择。</translation>
     </message>
     <message>
         <source>The model cannot be given the meter &quot;%1&quot; - it chooses that itself.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法为模型指定拍号“%1” — 它自行选择。</translation>
     </message>
     <message>
         <source>The model cannot be given the key &quot;%1&quot; - it chooses that itself.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法为模型指定调性“%1” — 它自行选择。</translation>
     </message>
 </context>
 <context>
@@ -14670,11 +14718,11 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     <name>NativeGenerator</name>
     <message>
         <source>No model in &quot;%1&quot; (it needs model_base.onnx and model_token.onnx).</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中没有模型（需要 model_base.onnx 和 model_token.onnx）。</translation>
     </message>
     <message>
         <source>The model in &quot;%1&quot; is not a midi-composer (v2) export.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中的模型不是 midi-composer (v2) 导出。</translation>
     </message>
     <message>
         <source>This build has no ONNX Runtime - the native generator is not available.</source>
@@ -14682,19 +14730,19 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     </message>
     <message>
         <source>No model loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>未加载模型。</translation>
     </message>
     <message>
         <source>The prompt is empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>提示为空。</translation>
     </message>
     <message>
         <source>The model in &quot;%1&quot; gives hidden states of another size than a midi-composer (v2) export.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中的模型给出的隐藏状态尺寸与 midi-composer (v2) 导出不同。</translation>
     </message>
     <message>
         <source>The model in &quot;%1&quot; gives logits of another size than a midi-composer (v2) export.</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中的模型给出的 logits 尺寸与 midi-composer (v2) 导出不同。</translation>
     </message>
 </context>
 <context>
@@ -14769,42 +14817,42 @@ Uses no plan usage. The connection MidiPilot uses is not changed.</source>
     </message>
     <message>
         <source>midi-composer (native, on this PC)</source>
-        <translation type="unfinished"></translation>
+        <translation>midi-composer（本机原生）</translation>
     </message>
     <message>
         <source>%1 (native, own)</source>
         <extracomment>a model folder of the user&apos;s own that runs in the editor; %1 = its name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1（原生，自定义）</translation>
     </message>
     <message>
         <source>%1 (native)</source>
         <extracomment>a model that runs in the editor; %1 = its name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1（原生）</translation>
     </message>
     <message>
         <source>%1 is missing</source>
         <extracomment>a downloaded file&apos;s check; %1 is the file name; inserted into &quot;not the expected file (%1) - ...&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>缺少 %1</translation>
     </message>
     <message>
         <source>%1 has %2 bytes instead of %3</source>
         <extracomment>a downloaded file&apos;s check; %1 is the file name; inserted into &quot;not the expected file (%1) - ...&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 为 %2 字节，而非 %3</translation>
     </message>
     <message>
         <source>%1 cannot be read</source>
         <extracomment>a downloaded file&apos;s check; %1 is the file name; inserted into &quot;not the expected file (%1) - ...&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法读取 %1</translation>
     </message>
     <message>
         <source>the check of %1 was stopped</source>
         <extracomment>a downloaded file&apos;s check, given up by Cancel; %1 is the file name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 的检查已中止</translation>
     </message>
     <message>
         <source>%1 is not the published file</source>
         <extracomment>a downloaded file&apos;s check; %1 is the file name; inserted into &quot;not the expected file (%1) - ...&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 不是已发布的文件</translation>
     </message>
 </context>
 <context>
@@ -15508,7 +15556,7 @@ Off: on the processor.</source>
     <message>
         <source>&lt; %1</source>
         <comment>less than a size</comment>
-        <translation type="unfinished"></translation>
+        <translation>&lt; %1</translation>
     </message>
 </context>
 <context>
@@ -15516,134 +15564,134 @@ Off: on the processor.</source>
     <message>
         <source>it is not ONNX Runtime</source>
         <extracomment>why an onnxruntime.dll cannot be used - quoted after a colon or in parentheses; &quot;it&quot; is the DLL</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>它不是 ONNX Runtime</translation>
     </message>
     <message>
         <source>it does not answer</source>
         <extracomment>why an onnxruntime.dll cannot be used - quoted after a colon or in parentheses; &quot;it&quot; is the DLL</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>它没有响应</translation>
     </message>
     <message>
         <source>it is version %1, the editor needs %2</source>
         <extracomment>why an onnxruntime.dll cannot be used - quoted after a colon or in parentheses; %1 its version, %2 the one needed</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>它是版本 %1，而编辑器需要 %2</translation>
     </message>
     <message>
         <source>no package</source>
         <extracomment>why a downloaded runtime failed its check - quoted in parentheses: there is no list of files to check it against</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>没有包</translation>
     </message>
     <message>
         <source>%1 is missing</source>
         <extracomment>why a downloaded runtime failed its check - quoted in parentheses; %1 is a file name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>缺少 %1</translation>
     </message>
     <message>
         <source>%1 has the wrong size</source>
         <extracomment>why a downloaded runtime failed its check - quoted in parentheses; %1 is a file name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 的大小不正确</translation>
     </message>
     <message>
         <source>%1 is not the expected file</source>
         <extracomment>why a downloaded runtime failed its check - quoted in parentheses; %1 is a file name</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 不是预期的文件</translation>
     </message>
     <message>
         <source>Close other programs, or choose a smaller model.</source>
-        <translation type="unfinished"></translation>
+        <translation>请关闭其他程序，或选择更小的模型。</translation>
     </message>
     <message>
         <source>Close what else uses the graphics card - a game, a video or stream, another model or another MidiEditor AI window (the %1 tab shows who holds video memory; %2 there releases what a window holds) - or run on the processor (%3 &gt; %4 &gt; %5).</source>
         <extracomment>%1 the resource monitor&apos;s tab, %2 its button that releases the models, %3 &gt; %4 &gt; %5 the settings page and section of the device</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>请关闭其他使用显卡的程序 — 游戏、视频或直播、其他模型或另一个 MidiEditor AI 窗口（%1 标签页显示谁占用了显存；其中的 %2 可释放窗口占用的显存）— 或改用处理器运行（%3 &gt; %4 &gt; %5）。</translation>
     </message>
     <message>
         <source>Generation failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>生成失败：%1</translation>
     </message>
     <message>
         <source>Re-pitching failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>重新音高失败：%1</translation>
     </message>
     <message>
         <source>Transcription failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>转录失败：%1</translation>
     </message>
     <message>
         <source>Tempo detection failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>速度检测失败：%1</translation>
     </message>
     <message>
         <source>Loading the model failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>加载模型失败：%1</translation>
     </message>
     <message>
         <source>Generation stopped: the graphics card ran out of memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>生成已停止：显卡内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Generation stopped: there is not enough free memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>生成已停止：可用内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Re-pitching stopped: the graphics card ran out of memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>重新音高已停止：显卡内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Re-pitching stopped: there is not enough free memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>重新音高已停止：可用内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Transcription stopped: the graphics card ran out of memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>转录已停止：显卡内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Transcription stopped: there is not enough free memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>转录已停止：可用内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Tempo detection stopped: the graphics card ran out of memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>速度检测已停止：显卡内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Tempo detection stopped: there is not enough free memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>速度检测已停止：可用内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Loading the model stopped: the graphics card ran out of memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>加载模型已停止：显卡内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>Loading the model stopped: there is not enough free memory. %1 (ONNX Runtime: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>加载模型已停止：可用内存不足。%1（ONNX Runtime：%2）</translation>
     </message>
     <message>
         <source>This build has no ONNX Runtime - models on this PC are not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>此版本没有 ONNX Runtime — 本机模型不可用。</translation>
     </message>
     <message>
         <source>Another ONNX Runtime is already loaded in the editor (%1): %2. Restart the editor - if this comes back, remove that onnxruntime.dll or the program that puts it into other programs.</source>
         <extracomment>%1 a folder, %2 why that DLL cannot be used (&quot;it is version 1.17.0, the editor needs 1.24.4&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>编辑器中已加载了另一个 ONNX Runtime（%1）：%2。请重启编辑器 — 如果问题再次出现，请移除那个 onnxruntime.dll 或将它注入其他程序的程序。</translation>
     </message>
     <message>
         <source>The runtime for models on this PC could not be loaded: the runtime in %1 is not usable (%2). &quot;Models...&quot; downloads it again.</source>
         <extracomment>%1 a folder, %2 why its files failed the check (&quot;onnxruntime.dll is missing&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法加载本机模型所需的运行时：%1 中的运行时不可用（%2）。「模型…」可重新下载它。</translation>
     </message>
     <message>
         <source>The runtime for models on this PC could not be loaded: %1 does not load (Windows error %2). &quot;Models...&quot; downloads it again.</source>
         <extracomment>%1 the DLL&apos;s path, %2 the number of the Windows error</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法加载本机模型所需的运行时：%1 无法加载（Windows 错误 %2）。「模型…」可重新下载它。</translation>
     </message>
     <message>
         <source>The runtime for models on this PC could not be loaded: %1 is not usable (%2). &quot;Models...&quot; downloads it again.</source>
         <extracomment>%1 the DLL&apos;s path, %2 why it cannot be used (&quot;it is version 1.17.0, the editor needs 1.24.4&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法加载本机模型所需的运行时：%1 不可用（%2）。「模型…」可重新下载它。</translation>
     </message>
     <message>
         <source>The runtime for models on this PC is not installed - &quot;Models...&quot; downloads it.</source>
-        <translation type="unfinished"></translation>
+        <translation>本机模型所需的运行时尚未安装 — 「模型…」可下载它。</translation>
     </message>
 </context>
 <context>
@@ -15694,7 +15742,7 @@ Off: on the processor.</source>
     </message>
     <message>
         <source>Create Pitch Bend Event</source>
-        <translation type="unfinished"></translation>
+        <translation>创建弯音事件</translation>
     </message>
 </context>
 <context>
@@ -15825,45 +15873,45 @@ Off: on the processor.</source>
     </message>
     <message numerus="yes">
         <source>One run writes about %n note(s) at most - %1 were asked for, the rest is left out.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>单次运行最多写入约 %n 个音符 — 请求了 %1 个，其余已略去。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Downloading %n variant(s)...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在下载 %n 个变体…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 of %n variant(s) could not be downloaded (%2) - the other %3 are kept.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个变体中有 %1 个无法下载（%2）— 其余 %3 个已保留。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Orpheus is composing on the graphics card (%n variant(s))...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Orpheus 正在显卡上作曲（%n 个变体）…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Orpheus is composing on this PC (%n variant(s))...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Orpheus 正在本机作曲（%n 个变体）…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 of %n variant(s) stopped at the end of the bars asked for, after %2 of up to %3.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个变体中有 %1 个在请求的小节末尾处停止，在最多 %3 中用了 %2。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n token(s)</source>
         <comment>stopped ... after %2 of up to %3</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个 token</numerusform>
         </translation>
     </message>
 </context>
@@ -15871,19 +15919,19 @@ Off: on the processor.</source>
     <name>OrpheusConvert</name>
     <message>
         <source>Not a MIDI file.</source>
-        <translation type="unfinished"></translation>
+        <translation>不是 MIDI 文件。</translation>
     </message>
     <message>
         <source>SMPTE timing is not supported.</source>
-        <translation type="unfinished"></translation>
+        <translation>不支持 SMPTE 时值。</translation>
     </message>
     <message>
         <source>The variant does not repeat the end of the prompt - it cannot be placed.</source>
-        <translation type="unfinished"></translation>
+        <translation>该变体没有重复提示的结尾 — 无法放置。</translation>
     </message>
     <message>
         <source>The variant does not repeat the seed - it cannot be placed.</source>
-        <translation type="unfinished"></translation>
+        <translation>该变体没有重复种子 — 无法放置。</translation>
     </message>
 </context>
 <context>
@@ -15891,15 +15939,15 @@ Off: on the processor.</source>
     <message>
         <source>Not enough graphics card memory: the cache of %1 variants takes %2 MB, and the run needs about %3 MB beside it, but only %4 MB are left. A shorter prompt would fit. %5</source>
         <extracomment>%1 the variants, %2-%4 sizes in MB, %5 what to do (a whole sentence)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>显卡内存不足：%1 个变体的缓存占用 %2 MB，运行还需约 %3 MB，但仅剩 %4 MB。更短的提示可能放得下。%5</translation>
     </message>
     <message>
         <source>No Orpheus model in &quot;%1&quot; (it needs orpheus.onnx).</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中没有 Orpheus 模型（需要 orpheus.onnx）。</translation>
     </message>
     <message>
         <source>The model in &quot;%1&quot; is not an Orpheus export for the editor (GroupQueryAttention with a cache buffer).</source>
-        <translation type="unfinished"></translation>
+        <translation>“%1”中的模型不是编辑器用的 Orpheus 导出（带缓存缓冲区的 GroupQueryAttention）。</translation>
     </message>
     <message>
         <source>This build has no ONNX Runtime - the native generator is not available.</source>
@@ -15907,11 +15955,11 @@ Off: on the processor.</source>
     </message>
     <message>
         <source>No model loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>未加载模型。</translation>
     </message>
     <message>
         <source>The passage is too long for the model (%1 tokens, at most %2).</source>
-        <translation type="unfinished"></translation>
+        <translation>片段对模型来说太长（%1 个 token，最多 %2 个）。</translation>
     </message>
 </context>
 <context>
@@ -15919,11 +15967,11 @@ Off: on the processor.</source>
     <message>
         <source>The graphics card could not be used (%1) - running on the processor.</source>
         <extracomment>%1 is ONNX Runtime&apos;s error message</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法使用显卡（%1）— 已改用处理器运行。</translation>
     </message>
     <message>
         <source>The graphics card has not enough memory for the model&apos;s cache (%1 MB) - running on the processor.</source>
-        <translation type="unfinished"></translation>
+        <translation>显卡内存不足以容纳模型缓存（%1 MB）— 已改用处理器运行。</translation>
     </message>
     <message>
         <source>Cancelled.</source>
@@ -15932,37 +15980,37 @@ Off: on the processor.</source>
     <message>
         <source>ONNX Runtime does not start: %1</source>
         <extracomment>%1 is ONNX Runtime&apos;s error message</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>ONNX Runtime 无法启动：%1</translation>
     </message>
     <message>
         <source>The beat tracker could not be loaded: %1</source>
         <extracomment>%1 is ONNX Runtime&apos;s error message</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法加载节拍跟踪器：%1</translation>
     </message>
     <message>
         <source>The model could not be loaded: %1</source>
         <extracomment>%1 is ONNX Runtime&apos;s error message</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无法加载模型：%1</translation>
     </message>
     <message>
         <source>Not enough graphics card memory for the model&apos;s cache (%1 MB) - a shorter prompt would fit. %2</source>
         <extracomment>%1 the cache&apos;s size, %2 what to do (a whole sentence)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>显卡内存不足以容纳模型缓存（%1 MB）— 更短的提示可能放得下。%2</translation>
     </message>
     <message>
         <source>Not enough graphics card memory for the model&apos;s cache (%1 MB). %2</source>
         <extracomment>%1 the cache&apos;s size, %2 what to do (a whole sentence)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>显卡内存不足以容纳模型缓存（%1 MB）。%2</translation>
     </message>
     <message>
         <source>Not enough main memory for the model&apos;s cache (%1 MB) - a shorter prompt would fit. %2</source>
         <extracomment>%1 the cache&apos;s size, %2 what to do (a whole sentence)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>主内存不足以容纳模型缓存（%1 MB）— 更短的提示可能放得下。%2</translation>
     </message>
     <message>
         <source>Not enough main memory for the model&apos;s cache (%1 MB). %2</source>
         <extracomment>%1 the cache&apos;s size, %2 what to do (a whole sentence)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>主内存不足以容纳模型缓存（%1 MB）。%2</translation>
     </message>
 </context>
 <context>
@@ -16021,28 +16069,28 @@ Off: on the processor.</source>
     </message>
     <message numerus="yes">
         <source>Clipboard: %n event(s), %1 (%2), %3 (%4), %5 of music.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>剪贴板：%n 个事件，%1（%2），%3（%4），%5 的音乐。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n source track(s)</source>
         <comment>Clipboard: %n event(s), %1 (%2), %3 (%4), %5 of music.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条源轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n channel(s)</source>
         <comment>Clipboard: %n event(s), %1 (%2), %3 (%4), %5 of music.</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个通道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>⚠  %n of these notes are already present here (they were pasted to this spot before). Paste again anyway?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠  这些音符中有 %n 个已在此处存在（之前已粘贴到此处）。仍要再次粘贴吗？</numerusform>
         </translation>
     </message>
 </context>
@@ -16327,30 +16375,30 @@ On: panels are read-only during playback (matches MidiEditor 1.4.1 and earlier).
     </message>
     <message>
         <source>&lt;a href=&apos;%1&apos;&gt;Full Changelog&lt;/a&gt; &amp;nbsp; | &amp;nbsp; &lt;a href=&apos;%2&apos;&gt;Website&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href='%1'&gt;完整更新日志&lt;/a&gt; &amp;nbsp; | &amp;nbsp; &lt;a href='%2'&gt;网站&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;i&gt;Could not load patch notes. Check the &lt;a href=&apos;%1&apos;&gt;website&lt;/a&gt; for details.&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;无法加载更新说明。详情请查看&lt;a href='%1'&gt;网站&lt;/a&gt;。&lt;/i&gt;</translation>
     </message>
 </context>
 <context>
     <name>PrApply</name>
     <message>
         <source>Merge PR: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>合并 PR：%1</translation>
     </message>
     <message>
         <source>Merge PR from %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>合并来自 %1 的 PR：%2</translation>
     </message>
     <message>
         <source>Revert: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>还原：%1</translation>
     </message>
     <message>
         <source>Revert from %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>还原来自 %1 的更改：%2</translation>
     </message>
 </context>
 <context>
@@ -16437,15 +16485,15 @@ On: panels are read-only during playback (matches MidiEditor 1.4.1 and earlier).
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;From session&lt;/b&gt; &lt;code&gt;%1…&lt;/code&gt; &amp;nbsp; &lt;b&gt;Author:&lt;/b&gt; %2&lt;br&gt;&lt;b&gt;%n commit(s) since last share &amp;nbsp;·&amp;nbsp; %3:&lt;/b&gt; +%4 added &amp;nbsp; ⋅%5 removed &amp;nbsp; ~%6 modified</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;来自会话&lt;/b&gt; &lt;code&gt;%1…&lt;/code&gt; &amp;nbsp; &lt;b&gt;作者：&lt;/b&gt;%2&lt;br&gt;&lt;b&gt;自上次分享以来的 %n 个提交 &amp;nbsp;·&amp;nbsp; %3：&lt;/b&gt; +%4 新增 &amp;nbsp; ⋅%5 移除 &amp;nbsp; ~%6 修改</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n hunk(s)</source>
         <comment>%n commit(s) since last share - %3:</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个差异块</numerusform>
         </translation>
     </message>
 </context>
@@ -16581,43 +16629,43 @@ On: panels are read-only during playback (matches MidiEditor 1.4.1 and earlier).
     </message>
     <message numerus="yes">
         <source>Kept all %n hunk(s). The AI&apos;s changes remain in the file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已保留全部 %n 个差异块。AI 的更改仍留在文件中。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>rejected %1 of %n hunk(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>拒绝了 %n 个差异块中的 %1 个</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Kept %1 of %n hunk(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已保留 %n 个差异块中的 %1 个。</numerusform>
         </translation>
     </message>
     <message>
         <source>%1 Reverted: -%2 added, +%3 removed, ~%4 modified (%5 skipped)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 已还原：-%2 新增，+%3 移除，~%4 修改（跳过 %5）</translation>
     </message>
     <message>
         <source>%1 Reverted: -%2 added, +%3 removed, ~%4 modified</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 已还原：-%2 新增，+%3 移除，~%4 修改</translation>
     </message>
     <message>
         <source>Merged: +%1 added, ⋅%2 removed, ~%3 modified (%4 skipped — see details below)</source>
-        <translation type="unfinished"></translation>
+        <translation>已合并：+%1 新增，⋅%2 移除，~%3 修改（跳过 %4 — 详见下方）</translation>
     </message>
     <message>
         <source>ch %1  trk %2  %3   +%4  ⋅%5  ~%6</source>
         <comment>a change in a list: channel, track, bars, notes added / removed / changed</comment>
-        <translation type="unfinished"></translation>
+        <translation>通道 %1  轨道 %2  %3   +%4  ⋅%5  ~%6</translation>
     </message>
     <message>
         <source>⚠ %1/%2 found</source>
         <comment>PR review: of the events the change expects, this many are in the file</comment>
-        <translation type="unfinished"></translation>
+        <translation>⚠ 找到 %1/%2</translation>
     </message>
 </context>
 <context>
@@ -16720,15 +16768,15 @@ Tip: keep it short and rule-based. The AI sees this on every turn.</source>
     </message>
     <message numerus="yes">
         <source>%n char(s) / ~%1</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个字符 / ~%1</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n token(s)</source>
         <comment>%n char(s) / ~%1</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个 token</numerusform>
         </translation>
     </message>
     <message>
@@ -16737,7 +16785,7 @@ Tip: keep it short and rule-based. The AI sees this on every turn.</source>
     </message>
     <message>
         <source>%1  (custom)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1（自定义）</translation>
     </message>
     <message>
         <source>%1 (copy)</source>
@@ -16753,40 +16801,42 @@ Tip: keep it short and rule-based. The AI sees this on every turn.</source>
     </message>
     <message>
         <source>A profile can also be a task: instructions for a job that comes up again and again. Choose the task in the MidiPilot panel, and from then on a short request is enough. The text may tell the AI to ask you something first.</source>
-        <translation type="unfinished"></translation>
+        <translation>配置文件也可以是一个任务：为反复出现的工作编写指令。在 MidiPilot 面板中选择该任务，从此只需简短请求即可。文本可以要求 AI 先向你询问某些事情。</translation>
     </message>
     <message>
         <source>Applies:</source>
-        <translation type="unfinished"></translation>
+        <translation>适用范围：</translation>
     </message>
     <message>
         <source>For the chosen models</source>
         <extracomment>prompt profile, &quot;Applies: ...&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>用于所选模型</translation>
     </message>
     <message>
         <source>When I choose it as the task</source>
         <extracomment>prompt profile, &quot;Applies: ...&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>当我将其选作任务时</translation>
     </message>
     <message>
         <source>For the chosen models: added on its own whenever one of them is used.
 When I choose it as the task: added while it is the chosen task, whatever
 the model - for MidiPilot and for connected MCP clients.</source>
-        <translation type="unfinished"></translation>
+        <translation>用于所选模型：每当使用其中任一模型时自动添加。
+当我将其选作任务时：在它作为所选任务期间添加，无论使用
+哪个模型 — 对 MidiPilot 和已连接的 MCP 客户端都生效。</translation>
     </message>
     <message>
         <source>Turn on FFXIV mode when this task is chosen</source>
-        <translation type="unfinished"></translation>
+        <translation>选择此任务时开启 FFXIV 模式</translation>
     </message>
     <message>
         <source>Leaving the task does not turn FFXIV mode off again.</source>
-        <translation type="unfinished"></translation>
+        <translation>离开该任务不会再次关闭 FFXIV 模式。</translation>
     </message>
     <message>
         <source>(task)</source>
         <comment>mark behind a prompt profile&apos;s name</comment>
-        <translation type="unfinished"></translation>
+        <translation>（任务）</translation>
     </message>
 </context>
 <context>
@@ -16885,8 +16935,8 @@ the model - for MidiPilot and for connected MCP clients.</source>
     </message>
     <message numerus="yes">
         <source>Add %n recorded event(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>添加 %n 个录制的事件</numerusform>
         </translation>
     </message>
     <message>
@@ -16895,7 +16945,7 @@ the model - for MidiPilot and for connected MCP clients.</source>
     </message>
     <message>
         <source>Add to channel: </source>
-        <translation type="unfinished"></translation>
+        <translation>添加到通道： </translation>
     </message>
     <message>
         <source>Channel %1</source>
@@ -17112,12 +17162,12 @@ the model - for MidiPilot and for connected MCP clients.</source>
     </message>
     <message>
         <source>Graphics card: %1, %2 video memory (also: %3 - the video memory by process counts every card; the graphs show the card that holds most of the models&apos; memory)</source>
-        <translation type="unfinished"></translation>
+        <translation>显卡：%1，%2 显存（另有：%3 — 按进程统计的显存会计入所有显卡；图表显示持有模型内存最多的显卡）</translation>
     </message>
     <message numerus="yes">
         <source>%1, PID %2 + %n child process(es)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1，PID %2 + %n 个子进程</numerusform>
         </translation>
     </message>
 </context>
@@ -17161,8 +17211,8 @@ the model - for MidiPilot and for connected MCP clients.</source>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;%1 wants to merge their changes into your session.&lt;/b&gt;&lt;br&gt;While they were away they made changes that you don&apos;t have:&lt;br&gt;&lt;b&gt;%n hunk(s)&lt;/b&gt; across the file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;%1 想将他们的更改合并到你的会话中。&lt;/b&gt;&lt;br&gt;他们离开期间做出了你还没有的更改：&lt;br&gt;整个文件中共 &lt;b&gt;%n 个差异块&lt;/b&gt;。</numerusform>
         </translation>
     </message>
 </context>
@@ -17236,14 +17286,14 @@ the model - for MidiPilot and for connected MCP clients.</source>
     <name>SelectTool</name>
     <message>
         <source>Selection changed</source>
-        <translation type="unfinished"></translation>
+        <translation>选区已更改</translation>
     </message>
 </context>
 <context>
     <name>SelectionNavigator</name>
     <message>
         <source>Tweak selection</source>
-        <translation type="unfinished"></translation>
+        <translation>调整选区</translation>
     </message>
 </context>
 <context>
@@ -17581,208 +17631,208 @@ Tip: you can read the length from your SID player.</source>
     </message>
     <message numerus="yes">
         <source>the last %n bar(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>最后 %n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Building &quot;%1&quot; for %2: %n section(s), %3 (weirdness %4%, accuracy %5%, %6).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在构建“%1”（%2）：%n 个段落，%3（怪诞度 %4%，贴合度 %5%，%6）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>Building &quot;%1&quot; for %2: %n section(s), %3</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Section %1/%2: %3 (%n bar(s))...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>段落 %1/%2：%3（%n 小节）…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Section %1/%2: %3 - one run of the model writes about %4 of its %n bar(s) for %5; more runs continue it to the end.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>段落 %1/%2：%3 — 模型单次运行会为 %5 写入其 %n 小节中的约 %4；更多运行会将其续写到结尾。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n voice(s)</source>
         <comment>one run of the model writes about %4 of its %n bar(s) for %5</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个声部</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Section %1/%2: %3 - one run of the model writes about %4 of its %n bar(s) for %5; the last bars may stay empty (shorter sections or fewer instruments fill them).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>段落 %1/%2：%3 — 模型单次运行会为 %5 写入其 %n 小节中的约 %4；最后几小节可能保持空白（更短的段落或更少的乐器可以填满它们）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Section %1/%2: %3 - its last %n bar(s) stayed empty; %4 continues it from bar %5 with %6...</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>段落 %1/%2：%3 — 其最后 %n 小节保持空白；%4 将从第 %5 小节用 %6 续写…</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 filled %2 of its %n empty bar(s) at the end</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 填补了其末尾 %n 个空白小节中的 %2 个</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Section %1/%2: %3 - %n variant(s) wait for your pick (listen to them in the pick window).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>段落 %1/%2：%3 — %n 个变体等待你挑选（在选择窗口中试听）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;Section %1/%2: %3&lt;/b&gt; - %n bar(s) from bar %4, %5. Listen to the variants, then use one.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;段落 %1/%2：%3&lt;/b&gt; — 从第 %4 小节起共 %n 小节，%5。请试听变体，然后采用一个。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1. %2 (bars %3-%4, %n note(s)): %5</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1。%2（第 %3-%4 小节，%n 个音符）：%5</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&quot;%1&quot; is done: %n section(s), %2, about %3:%4.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>“%1”已完成：%n 个段落，%2，约 %3:%4。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>&quot;%1&quot; is done: %n section(s), %2</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message>
         <source>from its bar %1 (count-in skipped), %2</source>
-        <translation type="unfinished"></translation>
+        <translation>从其第 %1 小节开始（跳过预备拍），%2</translation>
     </message>
     <message>
         <source>compose (%1) v%2 - %3</source>
-        <translation type="unfinished"></translation>
+        <translation>作曲（%1）v%2 — %3</translation>
     </message>
     <message>
         <source>variation of %1 (%2) v%3 - %4</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 的变奏（%2）v%3 — %4</translation>
     </message>
     <message>
         <source>continue (%1) v%2 - %3</source>
-        <translation type="unfinished"></translation>
+        <translation>续写（%1）v%2 — %3</translation>
     </message>
     <message>
         <source>%1 - left out (no track of the band for it): %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — 已略去（乐队中没有对应轨道）：%2</translation>
     </message>
     <message>
         <source>%1 (an undo step of its own: the song was edited meanwhile)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1（单独的撤销步骤：期间歌曲被编辑过）</translation>
     </message>
     <message>
         <source>%1 - filled %2 with %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — 用 %3 填补了 %2</translation>
     </message>
     <message numerus="yes">
         <source>%1 - %2 filled %n more bar(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 — %2 又填补了 %n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 - the last %2 of its %n bar(s) are empty: one run of the model writes about %3 for this band</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 — 其 %n 小节中的最后 %2 小节为空：模型单次运行会为该乐队写入约 %3</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>one run of the model writes about %3 for this band</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 - the last %2 of its %n bar(s) are empty</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 — 其 %n 小节中的最后 %2 小节为空</numerusform>
         </translation>
     </message>
     <message>
         <source>your pick - the language model&apos;s too: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>你的选择 — 语言模型的选择也是：%1</translation>
     </message>
     <message>
         <source>your pick (the language model suggested v%1: %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>你的选择（语言模型建议 v%1：%2）</translation>
     </message>
     <message>
         <source>your pick (the score&apos;s: v%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>你的选择（评分为 v%1）</translation>
     </message>
     <message numerus="yes">
         <source>%n section(s) were filled to their end by more runs.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个段落已通过更多运行填满至结尾。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n section(s) end with empty bars - the list says which.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个段落以空白小节结尾 — 列表中标明了是哪些。</numerusform>
         </translation>
     </message>
     <message>
         <source>repeat of %1 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 的重复（%2）</translation>
     </message>
 </context>
 <context>
     <name>SongPlan</name>
     <message>
         <source>no notes</source>
-        <translation type="unfinished"></translation>
+        <translation>没有音符</translation>
     </message>
     <message>
         <source>no notes for the section&apos;s instruments</source>
-        <translation type="unfinished"></translation>
+        <translation>段落乐器没有音符</translation>
     </message>
     <message>
         <source>drums no</source>
-        <translation type="unfinished"></translation>
+        <translation>鼓：无</translation>
     </message>
     <message>
         <source>no kick</source>
         <extracomment>one thing the drums of a variant lack; these items form the list in &quot;drums %1&quot;</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>无底鼓</translation>
     </message>
     <message>
         <source>no snare</source>
-        <translation type="unfinished"></translation>
+        <translation>无军鼓</translation>
     </message>
     <message>
         <source>no hats/cymbals</source>
-        <translation type="unfinished"></translation>
+        <translation>无踩镲/镲片</translation>
     </message>
     <message>
         <source>drums yes</source>
-        <translation type="unfinished"></translation>
+        <translation>鼓：有</translation>
     </message>
     <message>
         <source>drums %1</source>
         <comment>what the drums of a variant lack: a list</comment>
-        <translation type="unfinished"></translation>
+        <translation>鼓 %1</translation>
     </message>
     <message>
         <source>channel %1</source>
@@ -17790,209 +17840,209 @@ Tip: you can read the length from your SID player.</source>
     </message>
     <message>
         <source>%1 doubles %2 %3%</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 重复 %2 %3%</translation>
     </message>
     <message>
         <source>lead missing</source>
         <extracomment>the requested lead instrument plays nothing; one item of a variant&apos;s score summary (the list that starts with &quot;covers %1/%2 bars, %3/%4 instruments&quot;)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>缺少主奏</translation>
     </message>
     <message>
         <source>no lead</source>
-        <translation type="unfinished"></translation>
+        <translation>无主奏</translation>
     </message>
     <message>
         <source>lead plays chords, in %1/%2 bars</source>
-        <translation type="unfinished"></translation>
+        <translation>主奏演奏和弦，位于 %1/%2 小节</translation>
     </message>
     <message>
         <source>lead plays chords</source>
-        <translation type="unfinished"></translation>
+        <translation>主奏演奏和弦</translation>
     </message>
     <message numerus="yes">
         <source>lead tune %1% (%n pitch(es), loops a %2-note figure, in %3/%4 bars)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏旋律 %1%（%n 个音高，循环 %2 个音符的乐句，位于 %3/%4 小节）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead tune %1% (%n pitch(es), loops a %2-note figure)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏旋律 %1%（%n 个音高，循环 %2 个音符的乐句）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead tune %1% (%n pitch(es), in %2/%3 bars)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏旋律 %1%（%n 个音高，位于 %2/%3 小节）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead tune %1% (%n pitch(es))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏旋律 %1%（%n 个音高）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead %n pitch(es), repetitive, loops a %1-note figure</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏 %n 个音高，重复，循环 %1 个音符的乐句</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead %n pitch(es), repetitive</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏 %n 个音高，重复</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead %n pitch(es), loops a %1-note figure</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏 %n 个音高，循环 %1 个音符的乐句</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>lead %n pitch(es)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>主奏 %n 个音高</numerusform>
         </translation>
     </message>
     <message>
         <source>first section: the lead is missing</source>
-        <translation type="unfinished"></translation>
+        <translation>第一段：缺少主奏</translation>
     </message>
     <message>
         <source>first section: the lead plays chords</source>
-        <translation type="unfinished"></translation>
+        <translation>第一段：主奏演奏和弦</translation>
     </message>
     <message numerus="yes">
         <source>first section: the lead has only %n pitch(es)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>第一段：主奏只有 %n 个音高</numerusform>
         </translation>
     </message>
     <message>
         <source>covers %1/%2 bars, %3/%4 instruments</source>
-        <translation type="unfinished"></translation>
+        <translation>覆盖 %1/%2 小节，%3/%4 种乐器</translation>
     </message>
     <message>
         <source>%1% in key</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% 符合调性</translation>
     </message>
     <message>
         <source>fits the song %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>与歌曲契合度 %1%</translation>
     </message>
     <message>
         <source>%1% off the grid</source>
-        <translation type="unfinished"></translation>
+        <translation>%1% 偏离网格</translation>
     </message>
     <message>
         <source>a list</source>
         <extracomment>a value of the plan that was a list (in &quot;... is not a number&quot; corrections)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>列表</translation>
     </message>
     <message>
         <source>an object</source>
         <extracomment>a value of the plan that was an object (in &quot;... is not a number&quot; corrections)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>对象</translation>
     </message>
     <message>
         <source>%1 %2 is not a number - %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2 不是数字 — %3</translation>
     </message>
     <message>
         <source>%1 %2 read as %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2 被读取为 %3</translation>
     </message>
     <message>
         <source>%1 %2 is not true or false - %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2 不是 true 或 false — %3</translation>
     </message>
     <message>
         <source>%1 %2 clamped to %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2 被限制为 %3</translation>
     </message>
     <message>
         <source>No JSON object found in the plan.</source>
-        <translation type="unfinished"></translation>
+        <translation>计划中未找到 JSON 对象。</translation>
     </message>
     <message>
         <source>The plan is not valid JSON: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>计划不是有效的 JSON：%1</translation>
     </message>
     <message>
         <source>time signature &quot;%1&quot; not available - 4/4</source>
-        <translation type="unfinished"></translation>
+        <translation>拍号“%1”不可用 — 使用 4/4</translation>
     </message>
     <message>
         <source>key &quot;%1&quot; not understood - auto</source>
-        <translation type="unfinished"></translation>
+        <translation>无法识别的调性“%1” — 自动</translation>
     </message>
     <message>
         <source>band entry %1 is not a GM program 0-127 - dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>乐队条目 %1 不是 0-127 的 GM 音色 — 已丢弃</translation>
     </message>
     <message>
         <source>instrument %1 listed twice - once is kept</source>
-        <translation type="unfinished"></translation>
+        <translation>乐器 %1 重复列出 — 只保留一个</translation>
     </message>
     <message>
         <source>more than %1 band instruments - the rest dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>乐队乐器超过 %1 种 — 其余已丢弃</translation>
     </message>
     <message>
         <source>The plan needs a band: &quot;band&quot;: [GM program numbers].</source>
-        <translation type="unfinished"></translation>
+        <translation>计划需要一个乐队：&quot;band&quot;: [GM 音色编号]。</translation>
     </message>
     <message>
         <source>lead %1 is not a GM program 0-127 - no lead</source>
-        <translation type="unfinished"></translation>
+        <translation>主奏 %1 不是 0-127 的 GM 音色 — 无主奏</translation>
     </message>
     <message>
         <source>lead %1 was not in the band - added</source>
-        <translation type="unfinished"></translation>
+        <translation>主奏 %1 不在乐队中 — 已添加</translation>
     </message>
     <message>
         <source>lead %1 is not in the full band - no lead</source>
-        <translation type="unfinished"></translation>
+        <translation>主奏 %1 不在完整乐队中 — 无主奏</translation>
     </message>
     <message>
         <source>drum kit &quot;%1&quot; not available - Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>鼓组“%1”不可用 — 使用标准鼓组</translation>
     </message>
     <message>
         <source>The plan has no sections.</source>
-        <translation type="unfinished"></translation>
+        <translation>计划没有段落。</translation>
     </message>
     <message>
         <source>more than %1 sections - the rest dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>段落超过 %1 个 — 其余已丢弃</translation>
     </message>
     <message>
         <source>%1: source &quot;%2&quot; unknown - compose</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：来源“%2”未知 — 使用作曲</translation>
     </message>
     <message>
         <source>%1: instrument %2 is not in the band - dropped</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：乐器 %2 不在乐队中 — 已丢弃</translation>
     </message>
     <message>
         <source>%1 repeats &quot;%2&quot;, which is no earlier section - continue</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 重复“%2”，但它不是更早的段落 — 使用续写</translation>
     </message>
     <message>
         <source>%1 varies &quot;%2&quot;, which is no earlier section - continue</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 变奏“%2”，但它不是更早的段落 — 使用续写</translation>
     </message>
     <message>
         <source>%1 is the first section - compose (nothing to continue yet)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 是第一段 — 使用作曲（还没有可续写的内容）</translation>
     </message>
     <message numerus="yes">
         <source>the plan has %1 bars - at most %2: the last %n section(s) dropped</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>计划有 %1 小节 — 最多 %2：已丢弃最后 %n 个段落</numerusform>
         </translation>
     </message>
 </context>
@@ -18418,186 +18468,186 @@ The GPU quota of your Hugging Face account is used up for now. Resume goes on on
     </message>
     <message numerus="yes">
         <source>Planner: plan ready - %n section(s), %1; kept in the recent plans while the build runs.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>规划器：计划就绪 — %n 个段落，%1；构建期间保留在最近计划中。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>Planner: plan ready - %n section(s), %1</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Planner: plan ready - %n section(s), %1.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>规划器：计划就绪 — %n 个段落，%1。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>MIDI model: %n variant(s) in %1 s (seed %2).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>MIDI 模型：%n 个变体，用时 %1 秒（种子 %2）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 - %n section(s), %2</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 — %n 个段落，%2</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>%1 - %n section(s), %2</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>bars %1-%2, %n note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>第 %1-%2 小节，%n 个音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n generator run(s) (one per compose, continue and vary section) - repeats are copied.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 次生成器运行（每个作曲、续写和变奏段落各一次）— 重复段落直接复制。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>vary %1 (first %n bar(s))</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>变奏 %1（前 %n 小节）</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;Writing the plan...&lt;/b&gt; %1 - %2 BPM, %3, key %4, %n section(s) so far&lt;br&gt;Band: %5</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;正在编写计划…&lt;/b&gt; %1 — %2 BPM，%3，调性 %4，目前 %n 个段落&lt;br&gt;乐队：%5</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;%1&lt;/b&gt; - %2 BPM, %3, key %4, %n bar(s), about %5:%6&lt;br&gt;Band: %7</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;%1&lt;/b&gt; — %2 BPM，%3，调性 %4，%n 小节，约 %5:%6&lt;br&gt;乐队：%7</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n bar(s)</source>
         <comment>Plan ready - %n section(s), %1</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小节</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Writing the changed plan - %n section(s) so far... %1 s</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在编写修改后的计划 — 目前 %n 个段落… %1 秒</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Writing the plan - %n section(s) so far... %1 s</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在编写计划 — 目前 %n 个段落… %1 秒</numerusform>
         </translation>
     </message>
     <message>
         <source>%1 + drums (%2) - lead: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 鼓（%2）— 主奏：%3</translation>
     </message>
     <message>
         <source>%1 + drums (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 鼓（%2）</translation>
     </message>
     <message>
         <source>%1 - lead: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — 主奏：%2</translation>
     </message>
     <message>
         <source>%1 Play it - every section is one undo step.</source>
         <comment>%1: what was built</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 播放它 — 每个段落是一个撤销步骤。</translation>
     </message>
     <message>
         <source>repeat %1 (%2)</source>
-        <translation type="unfinished"></translation>
+        <translation>重复 %1（%2）</translation>
     </message>
     <message>
         <source>continue: %1 + drums</source>
-        <translation type="unfinished"></translation>
+        <translation>续写：%1 + 鼓</translation>
     </message>
     <message>
         <source>continue: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>续写：%1</translation>
     </message>
     <message numerus="yes">
         <source>vary %1 (first %n bar(s)): %2 + drums</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>变奏 %1（前 %n 小节）：%2 + 鼓</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>vary %1 (first %n bar(s)): %2</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>变奏 %1（前 %n 小节）：%2</numerusform>
         </translation>
     </message>
     <message>
         <source>compose: %1 + drums</source>
-        <translation type="unfinished"></translation>
+        <translation>作曲：%1 + 鼓</translation>
     </message>
     <message>
         <source>compose: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>作曲：%1</translation>
     </message>
     <message>
         <source>&lt;b&gt;%1&lt;/b&gt; - %2 BPM, %3, key %4&lt;br&gt;Band: %5</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt; — %2 BPM，%3，调性 %4&lt;br&gt;乐队：%5</translation>
     </message>
     <message numerus="yes">
         <source>%1. &lt;b&gt;%2&lt;/b&gt; - %n bar(s), %3</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1。&lt;b&gt;%2&lt;/b&gt; — %n 小节，%3</numerusform>
         </translation>
     </message>
     <message>
         <source>changed: %1</source>
         <comment>a section of the plan</comment>
-        <translation type="unfinished"></translation>
+        <translation>已更改：%1</translation>
     </message>
     <message>
         <source>new: %1</source>
         <comment>a section of the plan</comment>
-        <translation type="unfinished"></translation>
+        <translation>新建：%1</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cancelled&lt;/b&gt; (%1 s)</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;已取消&lt;/b&gt;（%1 秒）</translation>
     </message>
     <message>
         <source>&lt;b&gt;Cancelled&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;已取消&lt;/b&gt;</translation>
     </message>
     <message>
         <source>&lt;b&gt;Failed:&lt;/b&gt; %1 (%2 s)</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;失败：&lt;/b&gt;%1（%2 秒）</translation>
     </message>
     <message>
         <source>&lt;b&gt;Failed:&lt;/b&gt; %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;失败：&lt;/b&gt;%1</translation>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;Plan ready&lt;/b&gt; - %n section(s), %1, about %2:%3 (%4 s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;计划就绪&lt;/b&gt; — %n 个段落，%1，约 %2:%3（%4 秒）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;b&gt;Plan ready&lt;/b&gt; - %n section(s), %1, about %2:%3.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;b&gt;计划就绪&lt;/b&gt; — %n 个段落，%1，约 %2:%3。</numerusform>
         </translation>
     </message>
 </context>
@@ -18691,7 +18741,7 @@ Track names are derived from GM Program Change events.</source>
     <name>StandardTool</name>
     <message>
         <source>Selection changed</source>
-        <translation type="unfinished"></translation>
+        <translation>选区已更改</translation>
     </message>
 </context>
 <context>
@@ -18898,7 +18948,7 @@ Notes keep their original track assignment.</source>
     </message>
     <message>
         <source>System Prompt Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>系统提示词编辑器</translation>
     </message>
     <message>
         <source>Simple</source>
@@ -18910,33 +18960,35 @@ Notes keep their original track assignment.</source>
     </message>
     <message>
         <source>FFXIV Compact</source>
-        <translation type="unfinished"></translation>
+        <translation>FFXIV 精简</translation>
     </message>
     <message>
         <source>Custom prompts active from: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>自定义提示词生效自：%1</translation>
     </message>
     <message>
         <source>Using hardcoded default prompts. Edit and save to create a custom system_prompts.json.</source>
-        <translation type="unfinished"></translation>
+        <translation>正在使用硬编码的默认提示词。编辑并保存即可创建自定义的 system_prompts.json。</translation>
     </message>
     <message>
         <source>This will restore all prompts to hardcoded defaults and delete the custom JSON file.
 
 Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>这将把所有提示词恢复为硬编码默认值，并删除自定义 JSON 文件。
+
+要继续吗？</translation>
     </message>
     <message>
         <source>Reset to defaults. Custom prompts file removed.</source>
-        <translation type="unfinished"></translation>
+        <translation>已重置为默认值。自定义提示词文件已移除。</translation>
     </message>
     <message>
         <source>Export System Prompts</source>
-        <translation type="unfinished"></translation>
+        <translation>导出系统提示词</translation>
     </message>
     <message>
         <source>JSON Files (*.json)</source>
-        <translation type="unfinished"></translation>
+        <translation>JSON 文件 (*.json)</translation>
     </message>
     <message>
         <source>Could not write to:
@@ -18946,34 +18998,40 @@ Continue?</source>
     </message>
     <message>
         <source>Exported to: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已导出到：%1</translation>
     </message>
     <message>
         <source>Import System Prompts</source>
-        <translation type="unfinished"></translation>
+        <translation>导入系统提示词</translation>
     </message>
     <message>
         <source>Imported from: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已从以下位置导入：%1</translation>
     </message>
     <message>
         <source>Could not load the JSON file. Make sure it has:
 - Valid JSON syntax
 - &quot;version&quot;: 1
 - &quot;prompts&quot; object with prompt keys</source>
-        <translation type="unfinished"></translation>
+        <translation>无法加载该 JSON 文件。请确保它包含：
+- 有效的 JSON 语法
+- &quot;version&quot;: 1
+- 带有提示词键的 &quot;prompts&quot; 对象</translation>
     </message>
     <message>
         <source>All prompts must be non-empty. Use &apos;Load Default&apos; to restore a default prompt.</source>
         <extracomment>&apos;Load Default&apos; is the button of this dialog</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>所有提示词都不能为空。请使用「加载默认」恢复默认提示词。</translation>
     </message>
     <message>
         <source>Could not write to:
 %1
 
 Check file permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法写入：
+%1
+
+请检查文件权限。</translation>
     </message>
 </context>
 <context>
@@ -19062,15 +19120,16 @@ Tempo events: −%1 / +%2</source>
     </message>
     <message numerus="yes">
         <source>Pre-filled with %n selected event(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已预填 %n 个选中的事件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Scale: %1× — %n event(s) affected
 Duration: %2 → %3</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>缩放：%1× — 影响 %n 个事件
+时值：%2 → %3</numerusform>
         </translation>
     </message>
 </context>
@@ -19078,7 +19137,7 @@ Duration: %2 → %3</source>
     <name>TempoConversionService</name>
     <message>
         <source>The tempo map is shared, so changing it from a partial scope would retime everything outside the scope. Use &quot;%1&quot; for partial scopes.</source>
-        <translation type="unfinished"></translation>
+        <translation>速度映射是共享的，因此从部分范围更改它会重新调整范围之外的所有内容的时间。部分范围请使用“%1”。</translation>
     </message>
     <message>
         <source>No file loaded.</source>
@@ -19086,32 +19145,32 @@ Duration: %2 → %3</source>
     </message>
     <message>
         <source>Source and target BPM must be &gt; 0.</source>
-        <translation type="unfinished"></translation>
+        <translation>源 BPM 和目标 BPM 必须 &gt; 0。</translation>
     </message>
     <message>
         <source>Source and target BPM must be between 1 and 999.</source>
-        <translation type="unfinished"></translation>
+        <translation>源 BPM 和目标 BPM 必须在 1 到 999 之间。</translation>
     </message>
     <message>
         <source>Source and target BPM are identical — nothing to convert.</source>
-        <translation type="unfinished"></translation>
+        <translation>源 BPM 与目标 BPM 相同 — 无需转换。</translation>
     </message>
     <message>
         <source>The scaled tick positions would leave the representable range. Use a smaller target BPM.</source>
-        <translation type="unfinished"></translation>
+        <translation>缩放后的 tick 位置将超出可表示范围。请使用更小的目标 BPM。</translation>
     </message>
     <message>
         <source>The tempo map stores whole BPM values: converting to %1 BPM instead of %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>速度映射只存储整数 BPM 值：改为转换到 %1 BPM，而不是 %2。</translation>
     </message>
     <message>
         <source>Convert tempo (preserve duration): %1 → %2 BPM</source>
-        <translation type="unfinished"></translation>
+        <translation>转换速度（保持时值）：%1 → %2 BPM</translation>
     </message>
     <message numerus="yes">
         <source>%n tempo event(s) would scale beyond the 1-999 BPM range and are clamped, so those passages do NOT keep their duration.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>有 %n 个速度事件缩放后会超出 1-999 BPM 范围并被钳制，因此这些段落不会保持原时值。</numerusform>
         </translation>
     </message>
 </context>
@@ -19178,12 +19237,12 @@ Duration: %2 → %3</source>
     </message>
     <message>
         <source>This file has no tempo channel.</source>
-        <translation type="unfinished"></translation>
+        <translation>此文件没有速度通道。</translation>
     </message>
     <message numerus="yes">
         <source>Thin tempo map: %1 -&gt; %2 event(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>精简速度映射：%1 -&gt; %2 个事件</numerusform>
         </translation>
     </message>
 </context>
@@ -19202,15 +19261,15 @@ Duration: %2 → %3</source>
     </message>
     <message>
         <source>Trying to set Input Port to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>正在尝试将输入端口设为 %1</translation>
     </message>
     <message>
         <source>Found port %1</source>
-        <translation type="unfinished"></translation>
+        <translation>找到端口 %1</translation>
     </message>
     <message>
         <source>Trying to set Output Port to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>正在尝试将输出端口设为 %1</translation>
     </message>
     <message>
         <source>Giving up: MIDI port not found</source>
@@ -19253,27 +19312,27 @@ Duration: %2 → %3</source>
     <message>
         <source>POS</source>
         <extracomment>time display tag, at most 3-4 letters: the playback position</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>位置</translation>
     </message>
     <message>
         <source>LEN</source>
         <extracomment>time display tag, at most 3-4 letters: the length of the song</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>长度</translation>
     </message>
     <message>
         <source>REM</source>
         <extracomment>time display tag, at most 3-4 letters: the time remaining</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>剩余</translation>
     </message>
     <message>
         <source>BPM</source>
         <extracomment>time display tag, at most 3-4 letters: beats per minute</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>BPM</translation>
     </message>
     <message>
         <source>BAR</source>
         <extracomment>time display tag, at most 3-4 letters: the bar (measure) and beat</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>小节</translation>
     </message>
 </context>
 <context>
@@ -19339,7 +19398,7 @@ Right-click: cycle colour theme.</source>
     </message>
     <message>
         <source>Change Time Signature</source>
-        <translation type="unfinished"></translation>
+        <translation>更改拍号</translation>
     </message>
 </context>
 <context>
@@ -19347,23 +19406,23 @@ Right-click: cycle colour theme.</source>
     <message>
         <source>%1: Delete colliding notes</source>
         <extracomment>undo step; %1 = who made it (MidiPilot / an MCP client)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1：删除冲突音符</translation>
     </message>
     <message>
         <source>%1: Agent setup channel pattern</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理设置通道模式</translation>
     </message>
     <message>
         <source>%1: Agent transpose notes - %2 semitones</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理移调音符 — %2 个半音</translation>
     </message>
     <message>
         <source>%1: Agent split chords to tracks - Track %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理拆分和弦到轨道 — 轨道 %2</translation>
     </message>
     <message>
         <source>%1: Agent copy notes to track - Track %2 to Track %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：代理复制音符到轨道 — 轨道 %2 到轨道 %3</translation>
     </message>
 </context>
 <context>
@@ -19414,15 +19473,15 @@ Right-click: cycle colour theme.</source>
     </message>
     <message>
         <source>Insert or delete measures</source>
-        <translation type="unfinished"></translation>
+        <translation>插入或删除小节</translation>
     </message>
     <message>
         <source>Edit time signatures</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑拍号</translation>
     </message>
     <message>
         <source>Edit tempo</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑速度</translation>
     </message>
     <message>
         <source>Glue notes</source>
@@ -19434,7 +19493,7 @@ Right-click: cycle colour theme.</source>
     </message>
     <message>
         <source>Delete overlapping notes</source>
-        <translation type="unfinished"></translation>
+        <translation>删除重叠音符</translation>
     </message>
     <message>
         <source>Strummer</source>
@@ -19572,28 +19631,28 @@ Right-click: cycle colour theme.</source>
     </message>
     <message>
         <source>There is no reading of the recording to compare with.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有可与之一比较的录音识别结果。</translation>
     </message>
     <message>
         <source>The document has no notes.</source>
-        <translation type="unfinished"></translation>
+        <translation>文档中没有音符。</translation>
     </message>
     <message>
         <source>%1: Check against the recording - %2 removed, %3 added</source>
-        <translation type="unfinished"></translation>
+        <translation>%1：对照录音检查 — 移除 %2 个，添加 %3 个</translation>
     </message>
     <message>
         <source>Nothing was changed: the document has no marker of its shift against the recording, and the shift that fits best (%1 s) fits hardly better than another one - music that repeats every beat or bar does that.</source>
-        <translation type="unfinished"></translation>
+        <translation>未做任何更改：文档没有记录它与录音之间偏移量的标记，而最佳拟合偏移（%1 秒）并不比其他偏移好多少 — 每隔一拍或一小节就重复的音乐会出现这种情况。</translation>
     </message>
     <message>
         <source>Nothing was changed: none of the document&apos;s notes is of an instrument every reading could write, so nothing tells whether it lines up with the recording.</source>
-        <translation type="unfinished"></translation>
+        <translation>未做任何更改：文档中没有任何音符属于所有识别结果都能写出的乐器，因此无法判断它是否与录音对齐。</translation>
     </message>
     <message numerus="yes">
         <source>Nothing was changed: %1 of this document&apos;s %n note(s) are in no reading, so it is not a transcription of this recording as it stands (the wrong document, or it does not line up).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>未做任何更改：此文档的 %n 个音符中有 %1 个不在任何识别结果中，因此它目前不是这段录音的转录（文档不对，或未对齐）。</numerusform>
         </translation>
     </message>
 </context>
@@ -19853,21 +19912,21 @@ Right-click: cycle colour theme.</source>
     <message>
         <source>argument</source>
         <extracomment>where the shift of the document came from: given in the dialog (or by the AI)</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>参数</translation>
     </message>
     <message>
         <source>the file&apos;s marker</source>
         <extracomment>where the shift of the document came from: a marker stored in the MIDI file</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>文件的标记</translation>
     </message>
     <message>
         <source>estimated from the notes</source>
         <extracomment>where the shift of the document came from</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>根据音符估算</translation>
     </message>
     <message>
         <source>(untitled)</source>
-        <translation type="unfinished"></translation>
+        <translation>（未命名）</translation>
     </message>
     <message>
         <source>program %1</source>
@@ -19875,48 +19934,48 @@ Right-click: cycle colour theme.</source>
     </message>
     <message numerus="yes">
         <source>&lt;p&gt;&lt;b&gt;%1&lt;/b&gt; checked against &lt;b&gt;%2&lt;/b&gt; - %n reading(s), used again.&lt;/p&gt;</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;p&gt;&lt;b&gt;%1&lt;/b&gt; 已对照 &lt;b&gt;%2&lt;/b&gt; 检查 — %n 个识别结果，沿用上次。&lt;/p&gt;</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;p&gt;&lt;b&gt;%1&lt;/b&gt; checked against &lt;b&gt;%2&lt;/b&gt; - %n reading(s).&lt;/p&gt;</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;p&gt;&lt;b&gt;%1&lt;/b&gt; 已对照 &lt;b&gt;%2&lt;/b&gt; 检查 — %n 个识别结果。&lt;/p&gt;</numerusform>
         </translation>
     </message>
     <message>
         <source>%1; %2</source>
         <comment>notes in a list: the ones so far, the next one</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1；%2</translation>
     </message>
     <message>
         <source>measure %1, %2 (track %3)</source>
-        <translation type="unfinished"></translation>
+        <translation>第 %1 小节，%2（轨道 %3）</translation>
     </message>
     <message numerus="yes">
         <source>&lt;p&gt;&lt;b&gt;Notes no reading has&lt;/b&gt; (first ones): %1 - and %n more&lt;/p&gt;</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;p&gt;&lt;b&gt;没有任何识别结果包含的音符&lt;/b&gt;（前几个）：%1 — 以及另外 %n 个&lt;/p&gt;</numerusform>
         </translation>
     </message>
     <message>
         <source>&lt;p&gt;&lt;b&gt;Notes no reading has&lt;/b&gt; (first ones): %1&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;&lt;b&gt;没有任何识别结果包含的音符&lt;/b&gt;（前几个）：%1&lt;/p&gt;</translation>
     </message>
     <message>
         <source>measure %1, %2 (%3, heard by %4)</source>
-        <translation type="unfinished"></translation>
+        <translation>第 %1 小节，%2（%3，%4 听到）</translation>
     </message>
     <message numerus="yes">
         <source>&lt;p&gt;&lt;b&gt;Missing notes&lt;/b&gt; (most readings first): %1 - and %n more&lt;/p&gt;</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;p&gt;&lt;b&gt;缺少的音符&lt;/b&gt;（按识别结果数量最多在前）：%1 — 以及另外 %n 个&lt;/p&gt;</numerusform>
         </translation>
     </message>
     <message>
         <source>&lt;p&gt;&lt;b&gt;Missing notes&lt;/b&gt; (most readings first): %1&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;&lt;b&gt;缺少的音符&lt;/b&gt;（按识别结果数量最多在前）：%1&lt;/p&gt;</translation>
     </message>
 </context>
 <context>
@@ -20049,27 +20108,27 @@ Right-click: cycle colour theme.</source>
     </message>
     <message numerus="yes">
         <source>The recording is longer than %n minute(s).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>录音超过 %n 分钟。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Transcribing %1: %2 of %3 s, %n note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>正在转录 %1：%3 秒中的 %2，%n 个音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Reading %1 of %2 - transcribing %3: %4 of %5 s, %n note(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>读取 %1/%2 — 正在转录 %3：%5 秒中的 %4，%n 个音符</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 and %n more</source>
         <comment>bars in a list: the listed ones, how many are not listed</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 以及另外 %n 个</numerusform>
         </translation>
     </message>
 </context>
@@ -20077,11 +20136,11 @@ Right-click: cycle colour theme.</source>
     <name>TranscribeTools</name>
     <message>
         <source>No recording was transcribed or compared in this session yet: choose the recording to compare with.</source>
-        <translation type="unfinished"></translation>
+        <translation>本次会话尚未转录或比较任何录音：请选择要比较的录音。</translation>
     </message>
     <message>
         <source>The document was closed meanwhile.</source>
-        <translation type="unfinished"></translation>
+        <translation>文档在此期间已关闭。</translation>
     </message>
     <message>
         <source>Listening to the recording was cancelled.</source>
@@ -20604,45 +20663,45 @@ Right-click: cycle colour theme.</source>
     </message>
     <message numerus="yes">
         <source>Listened to %1 (%n reading(s)) for a comparison.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已监听 %1（%n 个识别结果）以进行比较。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n note(s) on %1 in %2 s (%3 s of audio, %4): %5</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个音符，位于 %1，用时 %2 秒（音频 %3 秒，%4）：%5</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n track(s)</source>
         <comment>%n note(s) on %1 in %2 s</comment>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 条轨道</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 BPM on average, %2; the tempo follows the performance (%n change(s)).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>平均 %1 BPM，%2；速度跟随演奏变化（%n 次变化）。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n reading(s) merged, kept what at least %1 of them heard: %2.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已合并 %n 个识别结果，保留至少 %1 个识别结果听到的内容：%2。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n reading(s) merged, kept what at least %1 of them heard (drum hits: %2): %3.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已合并 %n 个识别结果，保留至少 %1 个识别结果听到的内容（鼓击：%2）：%3。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%1 - up to %n minute(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 — 最长 %n 分钟</numerusform>
         </translation>
     </message>
 </context>
@@ -20682,7 +20741,7 @@ Right-click: cycle colour theme.</source>
     <message>
         <source>Tweak</source>
         <comment>undo step: a value changed by the tweak keys</comment>
-        <translation type="unfinished"></translation>
+        <translation>调整</translation>
     </message>
 </context>
 <context>
@@ -20690,18 +20749,19 @@ Right-click: cycle colour theme.</source>
     <message>
         <source>%1, %2</source>
         <comment>a list: the parts so far, the next part</comment>
-        <translation type="unfinished">%1，%2</translation>
+        <translation>%1，%2</translation>
     </message>
     <message>
         <source>%1 %2</source>
         <comment>two sentences in a row</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1 %2</translation>
     </message>
     <message>
         <source>%1
 %2</source>
         <comment>two messages on two lines</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1
+%2</translation>
     </message>
 </context>
 <context>
@@ -20748,11 +20808,11 @@ Right-click: cycle colour theme.</source>
     </message>
     <message>
         <source>&lt;a href=&apos;%1&apos;&gt;Full Changelog&lt;/a&gt; &amp;nbsp; | &amp;nbsp; &lt;a href=&apos;%2&apos;&gt;Website&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href='%1'&gt;完整更新日志&lt;/a&gt; &amp;nbsp; | &amp;nbsp; &lt;a href='%2'&gt;网站&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;i&gt;Could not load changelog. Check the &lt;a href=&apos;%1&apos;&gt;website&lt;/a&gt; for details.&lt;/i&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;i&gt;无法加载更新日志。详情请查看&lt;a href='%1'&gt;网站&lt;/a&gt;。&lt;/i&gt;</translation>
     </message>
 </context>
 <context>
@@ -20924,20 +20984,20 @@ Right-click: cycle colour theme.</source>
     </message>
     <message numerus="yes">
         <source>v%1 is in the document for listening: %n note(s). &quot;Use This Variant&quot; keeps it.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>v%1 已在文档中供试听：%n 个音符。点击「使用此变体」即可保留它。</numerusform>
         </translation>
     </message>
     <message>
         <source>score + language model</source>
-        <translation type="unfinished"></translation>
+        <translation>评分 + 语言模型</translation>
     </message>
 </context>
 <context>
     <name>VariantPicker</name>
     <message>
         <source>Not available here.</source>
-        <translation type="unfinished"></translation>
+        <translation>此处不可用。</translation>
     </message>
 </context>
 <context>
@@ -21023,31 +21083,31 @@ Right-click: cycle colour theme.</source>
     </message>
     <message>
         <source>timeout</source>
-        <translation type="unfinished"></translation>
+        <translation>超时</translation>
     </message>
     <message>
         <source>rendezvous (health)</source>
-        <translation type="unfinished"></translation>
+        <translation>集合（健康检查）</translation>
     </message>
     <message>
         <source>rendezvous (host %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>集合（主机 %1）</translation>
     </message>
     <message>
         <source>rendezvous (peer %1)</source>
-        <translation type="unfinished"></translation>
+        <translation>集合（对端 %1）</translation>
     </message>
     <message>
         <source>transport (host)</source>
-        <translation type="unfinished"></translation>
+        <translation>传输（主机）</translation>
     </message>
     <message>
         <source>transport (peer)</source>
-        <translation type="unfinished"></translation>
+        <translation>传输（对端）</translation>
     </message>
     <message>
         <source>aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>已中止</translation>
     </message>
 </context>
 <context>
@@ -21090,8 +21150,8 @@ Right-click: cycle colour theme.</source>
     </message>
     <message numerus="yes">
         <source>⚠ Could not connect within %n second(s). Double-check the code, or have your peer click Start again to mint a fresh one.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>⚠ 在 %n 秒内无法连接。请核对代码，或让你的对端再次点击“开始”生成新的代码。</numerusform>
         </translation>
     </message>
 </context>
@@ -21207,14 +21267,14 @@ Code: %1
     </message>
     <message numerus="yes">
         <source>Applied &lt;b&gt;%n change(s)&lt;/b&gt; from the host into your file.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>已将主机的 &lt;b&gt;%n 项更改&lt;/b&gt;应用到你的文件。</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>&lt;span style=&apos;color:#c66;&apos;&gt;The host turned down %n of your commit(s).&lt;/span&gt; Your pre-merge state has been saved to the same folder so you can recover any rejected work manually:</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&lt;span style='color:#c66;'&gt;主机拒绝了你的 %n 个提交。&lt;/span&gt; 合并前的状态已保存到同一文件夹，以便你手动恢复任何被拒绝的工作：</numerusform>
         </translation>
     </message>
 </context>
